@@ -65,5 +65,5 @@ categoryMenus.forEach(menu=>menu.addEventListener('toggle',()=>{if(menu.open)clo
 document.addEventListener('click',event=>{if(event.target.closest('#menu-toggle'))return;if(!event.target.closest('.topbar'))closeMainNav();else if(!event.target.closest('.category-dropdown'))closeCategoryMenus()});
 document.addEventListener('focusin',event=>{if(!event.target.closest('.category-dropdown'))closeCategoryMenus()});
 document.addEventListener('keydown',event=>{if(event.key!=='Escape')return;const menu=categoryMenus.find(menu=>menu.open);if(menu){event.preventDefault();menu.open=false;menu.querySelector('summary').focus()}else if(mainNav.classList.contains('is-open')){closeMainNav();menuToggle.focus()}});
-window.matchMedia('(min-width:1051px)').addEventListener('change',closeMainNav);
+window.matchMedia('(min-width:1401px)').addEventListener('change',closeMainNav);
 })();

@@ -133,7 +133,7 @@ footer{flex-wrap:wrap}.site-family{display:flex;flex-wrap:wrap;gap:12px 22px;fle
 .topbar .studio-utility-nav a{display:block;padding:9px 12px;font-size:14px;color:#40576c;border-radius:3px;text-decoration:none}
 .topbar .studio-utility-nav a:hover{background:#f2f6f9}
 .topbar .menu-toggle{display:none}
-@media(max-width:1050px){
+@media(max-width:1400px){
  .topbar{min-height:76px;flex-wrap:nowrap;padding-block:0;gap:15px}
  .topbar .menu-toggle{display:block;margin-left:auto}
  .topbar .studio-main-nav{display:none;position:absolute;top:100%;left:0;right:0;width:auto;flex-direction:column;align-items:stretch;gap:12px;padding:12px 20px 20px;background:#fff;border-bottom:1px solid #d5e0ec;max-height:calc(100dvh - 76px);overflow-y:auto;font-size:14px}
@@ -158,8 +158,8 @@ img[src*="subject-numerical-methods-v2.png"],img[src*="subject-physics-optimizat
 .topbar .studio-main-nav>.studio-page-link{display:block;white-space:nowrap;padding:14px 0;font-size:13px;font-weight:500;line-height:1.5;color:#40576c;text-decoration:none}
 .topbar .studio-main-nav>.studio-page-link:hover,.topbar .studio-main-nav>.studio-page-link[aria-current="page"]{color:#236b86}
 .topbar .studio-main-nav>.studio-page-link:focus-visible{outline:2px solid #236b86;outline-offset:4px}
-@media(min-width:1051px){.topbar .studio-main-nav{gap:18px}.category-navigation{gap:20px}}
-@media(max-width:1050px){.topbar .studio-main-nav>.studio-page-link{padding:10px 0;font-size:14px}}
+@media(min-width:1401px){.topbar .studio-main-nav{gap:18px}.category-navigation{gap:20px}}
+@media(max-width:1400px){.topbar .studio-main-nav>.studio-page-link{padding:10px 0;font-size:14px}}
 
 /* Studio-only planned mathematics collections. */
 .math-ai{--pillar:#aa5078}[data-theme="math"]{--subject-accent:#a44b75;--subject-line:#ed96b4}
