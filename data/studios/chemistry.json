@@ -1,0 +1,974 @@
+{
+  "reference_reviews": {
+    "reviewed": "2026-12-04",
+    "scope": "Every current external citation has retrieved primary-source identity and high-level scope review. Not a full-text implementation audit or scientific reproduction.",
+    "sources": {
+      "https://arxiv.org/abs/1008.3477": {
+        "title": "The density-matrix renormalization group in the age of matrix product states",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1008.3477",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "2bb4dba5ac74f8bf7188b018353179c99b628f438b1df487f420727c1d52c28e"
+      },
+      "https://arxiv.org/abs/1204.5783": {
+        "title": "Density matrix embedding: A simple alternative to dynamical mean-field theory",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1204.5783",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "025d1844a3ddb8619b3d33bb6921b5775dd069167900b2910cfbb59f65561925"
+      },
+      "https://arxiv.org/abs/1304.3061": {
+        "title": "A variational eigenvalue solver on a quantum processor",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1304.3061",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "1975167e74ff52f23f5cc27a3885001d57a0279354c714aa791f1c5073009f33"
+      },
+      "https://arxiv.org/abs/1602.03835": {
+        "title": "Automated Selection of Active Orbital Spaces",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1602.03835",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "094f8867a70dc9f03f9fc715d7c1295d51c1b7a24822e20bcf831f86995ad923"
+      },
+      "https://arxiv.org/abs/1603.05681": {
+        "title": "Hybrid Quantum-Classical Hierarchy for Mitigation of Decoherence and Determination of Excited States",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1603.05681",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "e3bf29333f9c9df1cbd750c681f4f56504f95f555d7aa85d4df86316b700427c"
+      },
+      "https://arxiv.org/abs/1605.03590": {
+        "title": "Elucidating Reaction Mechanisms on Quantum Computers",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1605.03590",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "c92ef8e4982d3da4d0c1dcf42b42bd211ff7e4b36011576fd337b9c208de4596"
+      },
+      "https://arxiv.org/abs/1610.06546": {
+        "title": "Hamiltonian Simulation by Qubitization",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1610.06546",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "720b11be01387099063046bd6c0a3039f82840e8221e2e2d590815e8be160c44"
+      },
+      "https://arxiv.org/abs/1610.06660": {
+        "title": "Semistochastic Heat-bath Configuration Interaction method: selected configuration interaction with semistochastic perturbation theory",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1610.06660",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "5bc415e0497ad87cabe2863a4464a5b44fc60a2e9dfa7c695b1828a3eebf5eb3"
+      },
+      "https://arxiv.org/abs/1701.08213": {
+        "title": "Tapering off qubits to simulate fermionic Hamiltonians",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1701.08213",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "858225530e13b72f7aca70292ea1ed61e152bef19e5bcd3413d7e00850cb5539"
+      },
+      "https://arxiv.org/abs/1805.08138": {
+        "title": "Variational Quantum Computation of Excited States",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1805.08138",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "ca490d3806fc0880130b3423c196390359c7bb816bd759a1e146d8c7372f3934"
+      },
+      "https://arxiv.org/abs/1808.02625": {
+        "title": "Low rank representations for quantum simulation of electronic structure",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1808.02625",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "18b424aeb15674886ca88939e40ca44a10f0a41284b2aaeb6652d17891079f18"
+      },
+      "https://arxiv.org/abs/1811.04069": {
+        "title": "Digital quantum simulation of molecular vibrations",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1811.04069",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "fe1171a17bb50047c9d44605fbb68ca20bcead17481a5fd11e02686a5c19ad9d"
+      },
+      "https://arxiv.org/abs/1812.11173": {
+        "title": "An adaptive variational algorithm for exact molecular simulations on a quantum computer",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1812.11173",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "caa39b952661c16cab293ece4ce1736bd8ed6f6e1c785463f92b6397b81fab26"
+      },
+      "https://arxiv.org/abs/1901.07653": {
+        "title": "Determining eigenstates and thermal states on a quantum computer using quantum imaginary time evolution",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1901.07653",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "0f17013f310dcb738bae926e10640d94922b979bc8fb2962e265c74bb7087e2d"
+      },
+      "https://arxiv.org/abs/1905.03742": {
+        "title": "Calculating energy derivatives for quantum chemistry on a quantum computer",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1905.03742",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "ef1ef6fe3a71daed4553e16fd2866e68f2d3527533602ce00f00b9aca679c272"
+      },
+      "https://arxiv.org/abs/1909.08423": {
+        "title": "Deep neural network solution of the electronic Schrödinger equation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1909.08423",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "27d67dfae2b9d9f55a963716c7e4abd70b9195db02fff771de3651aacffda5e2"
+      },
+      "https://arxiv.org/abs/2002.08953": {
+        "title": "Predicting Many Properties of a Quantum System from Very Few Measurements",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/2002.08953",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "762d4f550e90b6db11e2e9c7eb8ddda667a2234e1fb6545d20c918a3c5526153"
+      },
+      "https://arxiv.org/abs/2006.09405": {
+        "title": "Non-adiabatic molecular quantum dynamics with quantum computers",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/2006.09405",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "10ceae537b20cb5718caff340d2821c166d31d81e8db9cb407e857fb471edc70"
+      },
+      "https://arxiv.org/abs/2011.03494": {
+        "title": "Even more efficient quantum computations of chemistry through tensor hypercontraction",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/2011.03494",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "dcdab3a054a62fbac172602d408683097e5df328af89ba2161c950d48b670aea"
+      },
+      "https://arxiv.org/abs/2105.12767": {
+        "title": "Fault-Tolerant Quantum Simulations of Chemistry in First Quantization",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/2105.12767",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "a45a18cb43bbcf4485fd8fad5a4e13b60dfd97931ac1f9ecfb741bd9810fc6ec"
+      },
+      "https://arxiv.org/abs/2205.09438": {
+        "title": "Gold-standard solutions to the Schrödinger equation using deep learning: How much physics do we need?",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/2205.09438",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "472ee7920b4aa153bda73b9d7cfb6f22a75e563f46b73086e251bf8e362beae3"
+      },
+      "https://arxiv.org/abs/2211.13672": {
+        "title": "A Self-Attention Ansatz for Ab-initio Quantum Chemistry",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/2211.13672",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "b538393f69b5f78d0a5f7e4c47e6254d12d73549429270bd512c899d7fdfdd51"
+      },
+      "https://arxiv.org/abs/2401.09253": {
+        "title": "The generative quantum eigensolver (GQE) and its application for ground state search",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/2401.09253",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "11775acae8768fbd4ab86cfe4ce96777e4ee2f09c7aa28d0c83426fb0383489f"
+      },
+      "https://arxiv.org/abs/2405.05068": {
+        "title": "Chemistry Beyond the Scale of Exact Diagonalization on a Quantum-Centric Supercomputer",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/2405.05068",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "f81c0af4d8d614eea20e818221813cf136dacc4d2d8bf8cd228d6ad8b6b19fe3"
+      },
+      "https://arxiv.org/abs/2503.19847": {
+        "title": "Ab-initio simulation of excited-state potential energy surfaces with transferable deep quantum Monte Carlo",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/2503.19847",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "509c5ec668d15c481006c152651b5edb32ccbb738e92b0a3b47b649eb531f69c"
+      },
+      "https://arxiv.org/abs/quant-ph/0003137": {
+        "title": "Fermionic quantum computation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/quant-ph/0003137",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "1089e387a0296a74a599b275b402f0510db64c7da991bc32b329fdbd4974080e"
+      },
+      "https://arxiv.org/abs/quant-ph/9511026": {
+        "title": "Quantum measurements and the Abelian Stabilizer Problem",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/quant-ph/9511026",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "5dc0f3eb9ccc15ae0e06d787be214ba68956c9d5b4e54bfbeed160ba1b00eba1"
+      },
+      "https://github.com/ACEsuit/mace": {
+        "title": "GitHub - ACEsuit/mace: MACE - Fast and accurate machine learning interatomic potentials with higher order equivariant message passing. · GitHub",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://github.com/ACEsuit/mace",
+        "fragment_present": null,
+        "note": "Author implementation of equivariant interatomic potentials; energies/forces are not electronic wavefunctions. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "d5607b30c217a81e003b3793b727cae0b1c001d115e3e6a89fac9beb4b55f07c"
+      },
+      "https://github.com/atomistic-machine-learning/schnetpack": {
+        "title": "GitHub - atomistic-machine-learning/schnetpack: SchNetPack - Deep Neural Networks for Atomistic Systems · GitHub",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://github.com/atomistic-machine-learning/schnetpack",
+        "fragment_present": null,
+        "note": "Author atomistic-learning implementation; structural and chemical domain support must be validated. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "ab9c0d3c050ee0dfcfce4b7c04dfce2a0933ca4496cfd87523cf6407a6acff3c"
+      },
+      "https://github.com/bytedance/LapNet": {
+        "title": "GitHub - bytedance/LapNet: Efficient and Accurate Neural-Network Ansatz for Quantum Monte Carlo · GitHub",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://github.com/bytedance/LapNet",
+        "fragment_present": null,
+        "note": "Author implementation of neural wavefunctions and Forward Laplacian computation; selected architecture and numerical estimator need independent validation. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "7a6212d86433fc773cea1fa2f56914ceca5ee337c8f02ae0bcecc932b984502e"
+      },
+      "https://github.com/deepqmc/deepqmc": {
+        "title": "GitHub - deepqmc/deepqmc: Deep learning quantum Monte Carlo for electrons in real space · GitHub",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://github.com/deepqmc/deepqmc",
+        "fragment_present": null,
+        "note": "Author software for deep-learning variational quantum Monte Carlo; architecture/configuration must be specified. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "c1f6a18b6385a1f1569abf4f97e9e20176133b78f6ca426fcac371b41220cd0e"
+      },
+      "https://github.com/google-deepmind/ferminet": {
+        "title": "GitHub - google-deepmind/ferminet: An implementation of the Fermionic Neural Network for ab-initio electronic structure calculations · GitHub",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://github.com/google-deepmind/ferminet",
+        "fragment_present": null,
+        "note": "Author implementation of antisymmetric neural wavefunctions with variational Monte Carlo; no local fitted model implied. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "83f60a532927219641b0f430635efa7d22a081d42bc9ff96c838a86361eaeac1"
+      },
+      "https://pyscf.org/user/adc.html": {
+        "title": "Algebraic diagrammatic construction (ADC) — PySCF",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://pyscf.org/user/adc.html",
+        "fragment_present": null,
+        "note": "Official method implementation documentation; basis, convergence and variant must be instantiated separately. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "f845c91483832d6ca8efaf056bf762d2c8b20dadfaad05fe72a5e29f2d6c1eb7"
+      },
+      "https://pyscf.org/user/cc.html": {
+        "title": "Coupled-cluster theory — PySCF",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://pyscf.org/user/cc.html",
+        "fragment_present": null,
+        "note": "Official method implementation documentation; basis, convergence and variant must be instantiated separately. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "dc9f0433e98b77ff2303c0a0bfd70ebf33f8ad1e9bef49b22f733ff87aca1b64"
+      },
+      "https://pyscf.org/user/ci.html": {
+        "title": "Configuration interaction (CISD and FCI) — PySCF",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://pyscf.org/user/ci.html",
+        "fragment_present": null,
+        "note": "Official method implementation documentation; basis, convergence and variant must be instantiated separately. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "845b8f7c6ffae6e2f4384e375cb4aa329dadbe6399f1a28b2f30baeb54aecbe2"
+      },
+      "https://pyscf.org/user/df.html": {
+        "title": "Density fitting (DF) — PySCF",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://pyscf.org/user/df.html",
+        "fragment_present": null,
+        "note": "Official method implementation documentation; basis, convergence and variant must be instantiated separately. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "60a4b568b93bbbd5d2c6e8b7e3e6d90889ff53848c3fc18e6b68d8800b30f584"
+      },
+      "https://pyscf.org/user/dft.html": {
+        "title": "Density functional theory (DFT) — PySCF",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://pyscf.org/user/dft.html",
+        "fragment_present": null,
+        "note": "Official method implementation documentation; basis, convergence and variant must be instantiated separately. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "d156e64bcd9fa8e90128bcd787dcd1d37da2b368eb81703278c59af5029da038"
+      },
+      "https://pyscf.org/user/mcscf.html": {
+        "title": "Multi-configuration self-consistent field (MCSCF) — PySCF",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://pyscf.org/user/mcscf.html",
+        "fragment_present": null,
+        "note": "Official method implementation documentation; basis, convergence and variant must be instantiated separately. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "9d5af366675173f3f0372ffdd8316ce6fa191e9ea7f03d64a45cd57564e93feb"
+      },
+      "https://pyscf.org/user/mp.html": {
+        "title": "Second-order Møller–Plesset perturbation theory (MP2) — PySCF",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://pyscf.org/user/mp.html",
+        "fragment_present": null,
+        "note": "Official method implementation documentation; basis, convergence and variant must be instantiated separately. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "ae6c037407a2995eaa4382615a83e02b37deaa17ba41fc14b73259099fd85f43"
+      },
+      "https://pyscf.org/user/mrpt.html": {
+        "title": "Multi-reference perturbation theory (MRPT) — PySCF",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://pyscf.org/user/mrpt.html",
+        "fragment_present": null,
+        "note": "Official method implementation documentation; basis, convergence and variant must be instantiated separately. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "8aa03cbf9aa9ab74acd32698a13ad701c594d0f359e8f6dba12539be825f4ca7"
+      },
+      "https://pyscf.org/user/scf.html": {
+        "title": "Self-consistent field (SCF) methods — PySCF",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://pyscf.org/user/scf.html",
+        "fragment_present": null,
+        "note": "Official method implementation documentation; basis, convergence and variant must be instantiated separately. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "1b8ca8709fee73f5cf84d2b6dd2119ba76597d51ddc3da2826f1247670656c9c"
+      },
+      "https://pyscf.org/user/tddft.html": {
+        "title": "Time-dependent Hartree-Fock and density functional theory — PySCF",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://pyscf.org/user/tddft.html",
+        "fragment_present": null,
+        "note": "Official method implementation documentation; basis, convergence and variant must be instantiated separately. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "038d89d26b218adbd963537d90c195965d45994ff66959e0018ce5e994f890dd"
+      },
+      "https://quantumai.google/openfermion/tutorials/intro_to_openfermion": {
+        "title": "Introduction to OpenFermion  |  Google Quantum AI",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://quantumai.google/openfermion/tutorials/intro_to_openfermion",
+        "fragment_present": null,
+        "note": "Official fermion-operator and qubit-transform interfaces; orbital ordering and sector checks remain essential. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "accfbaaa8199350dc038486041180a715f1005ca4ac6ff7123ced047483f47fc"
+      }
+    }
+  },
+  "sources": [
+    {
+      "title": "Electronic-structure methods — PySCF",
+      "url": "https://pyscf.org/user.html",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Classification and method identity; no local replication or readiness promotion."
+    },
+    {
+      "title": "Quantum singular value transformation — Gilyén et al.",
+      "url": "https://arxiv.org/abs/1806.01838",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Classification and method identity; no local replication or readiness promotion."
+    }
+  ],
+  "research": [],
+  "resources": [
+    {
+      "title": "Electronic-structure methods — PySCF",
+      "href": "https://pyscf.org/user.html",
+      "description": "Classification and method identity; no local replication or readiness promotion.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Quantum singular value transformation — Gilyén et al.",
+      "href": "https://arxiv.org/abs/1806.01838",
+      "description": "Classification and method identity; no local replication or readiness promotion.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "The generative quantum eigensolver (GQE) and its application for ground state search",
+      "href": "https://arxiv.org/abs/2401.09253",
+      "description": "Classical generative circuit proposals evaluated against electronic Hamiltonians; distinct from a pretrained universal chemistry model.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "MACE foundation models: official documentation",
+      "href": "https://mace-docs.readthedocs.io/en/latest/guide/foundation_models.html",
+      "description": "Distinguishes MACE-OFF23 organic models from materials checkpoints and release-specific deployment interfaces.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "MACE-OFF: Transferable Short Range Machine Learning Force Fields for Organic Molecules",
+      "href": "https://arxiv.org/abs/2312.15211",
+      "description": "Organic-molecule force-field family, local interactions and reference-level scope.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "MACE-OFF: Short-Range Transferable Machine Learning Force Fields for Organic Molecules",
+      "href": "https://pubs.acs.org/doi/10.1021/jacs.4c07099",
+      "description": "MACE-OFF23 neutral-organic scope, short-range interactions and distinction from MACE-OFF24 results.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "UMA: A Family of Universal Models for Atoms",
+      "href": "https://proceedings.nips.cc/paper_files/paper/2025/hash/bbf23e81b0ad7637fe9a731d0b676ca6-Abstract-Conference.html",
+      "description": "Cross-domain atomistic graph models and mixture-of-linear-experts scaling; checkpoint-specific domains matter.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "UMA: official model card",
+      "href": "https://huggingface.co/facebook/UMA/blob/main/README.md",
+      "description": "Task selection, current checkpoints and model-specific access/usage conditions; code and weight licenses are not interchangeable.",
+      "kind": "Research paper or official method documentation"
+    }
+  ],
+  "config": {},
+  "use_cases": [
+    {
+      "name": "Electronic reference methods",
+      "question": "Which electronic approximation matches the accuracy target?",
+      "scope": "Fix geometry, basis, charge, spin and active space before comparing energies.",
+      "checks": [
+        "Check basis/active-space convergence and independently verified small spectra.",
+        "Assess dissociation, multireference character, state identity and total cost."
+      ],
+      "entries": [
+        {
+          "id": "autocas",
+          "role": "Representation / operator transform",
+          "fit": "Use the cited entanglement-based automated orbital-selection procedure.",
+          "limit": "This card follows Stein–Reiher entanglement selection; it is not the atomic-valence active-space method sharing the AVAS acronym."
+        },
+        {
+          "id": "casci",
+          "role": "Finite subspace / spectral solver",
+          "fit": "Diagonalize the electronic Hamiltonian within a frozen active orbital space.",
+          "limit": "Results depend on active-space selection and omit external dynamic correlation."
+        },
+        {
+          "id": "casscf",
+          "role": "Iterative reference solver",
+          "fit": "Optimize orbital rotations and active-space wavefunction together.",
+          "limit": "Local minima, root tracking and missing dynamic correlation need assessment."
+        },
+        {
+          "id": "ccsd-t",
+          "role": "Iterative reference solver",
+          "fit": "Add a perturbative triples correction to a CCSD reference.",
+          "limit": "Not reliable for all bond-breaking or strongly multireference problems."
+        },
+        {
+          "id": "ccsd",
+          "role": "Iterative reference solver",
+          "fit": "Solve projected nonlinear equations using an exponential excitation ansatz.",
+          "limit": "Nonvariational energy and single-reference failure differ from optimizer tolerance."
+        },
+        {
+          "id": "cisd",
+          "role": "Finite subspace / spectral solver",
+          "fit": "Diagonalize in the reference plus single/double excitation space.",
+          "limit": "Truncated CI is not size extensive and is not full configuration interaction."
+        },
+        {
+          "id": "density-fitting",
+          "role": "Representation / operator transform",
+          "fit": "Approximate electron repulsion through auxiliary-basis factors.",
+          "limit": "Auxiliary basis and fitting metric add an approximation independent of the correlation solver."
+        },
+        {
+          "id": "dmet",
+          "role": "Fragment embedding loop",
+          "fit": "Fit an embedding potential and solve fragment-plus-bath impurity problems.",
+          "limit": "Fragment partition, bath truncation and consistency conditions determine accuracy."
+        },
+        {
+          "id": "dmrg",
+          "role": "Variational tensor-network solver",
+          "fit": "Optimize a matrix-product representation of an electronic active-space state.",
+          "limit": "Bond dimension, orbital ordering and discarded-weight convergence matter."
+        },
+        {
+          "id": "fci",
+          "role": "Finite subspace / spectral solver",
+          "fit": "Use finite-basis exact diagonalization as a small-system reference.",
+          "limit": "Exact within a finite basis is not the complete-basis or relativistic answer; dimension grows combinatorially."
+        },
+        {
+          "id": "ks-dft",
+          "role": "Iterative reference solver",
+          "fit": "Solve the self-consistent Kohn–Sham equations with a named functional.",
+          "limit": "Functional, quadrature and self-interaction errors are separate from SCF convergence."
+        },
+        {
+          "id": "low-rank",
+          "role": "Representation / operator transform",
+          "fit": "Compress interactions for quantum simulation and measurement workflows.",
+          "limit": "Factorization rank trades resource cost against Hamiltonian approximation error."
+        },
+        {
+          "id": "mp2",
+          "role": "Iterative reference solver",
+          "fit": "Apply perturbative correlation to a mean-field reference.",
+          "limit": "Near degeneracy and small orbital gaps can invalidate perturbation theory."
+        },
+        {
+          "id": "nevpt2",
+          "role": "Iterative reference solver",
+          "fit": "Add a named NEVPT2 correction to an active-space reference.",
+          "limit": "Contraction variant and quality of the reference remain part of the result."
+        },
+        {
+          "id": "rhf",
+          "role": "Iterative reference solver",
+          "fit": "Optimize a spin-restricted single determinant as a reference for correlation methods.",
+          "limit": "Single-reference mean field omits correlation; test orbital stability and basis convergence."
+        },
+        {
+          "id": "rohf",
+          "role": "Iterative reference solver",
+          "fit": "Construct a spin-restricted open-shell reference.",
+          "limit": "Downstream correlation conventions and orbital canonicalization must match."
+        },
+        {
+          "id": "shci",
+          "role": "Iterative reference solver",
+          "fit": "Select important determinants and estimate residual correlation semistochastically.",
+          "limit": "Selection bias, stochastic uncertainty and extrapolation require separate reporting."
+        },
+        {
+          "id": "thc",
+          "role": "Representation / operator transform",
+          "fit": "Factorize integrals to reduce fault-tolerant chemistry costs.",
+          "limit": "End-to-end resources depend on target precision, ranks and state preparation."
+        },
+        {
+          "id": "uhf",
+          "role": "Iterative reference solver",
+          "fit": "Allow distinct spin orbitals for open-shell reference calculations.",
+          "limit": "Spin contamination and symmetry breaking require explicit diagnosis."
+        }
+      ]
+    },
+    {
+      "name": "Qubit algorithms & state preparation",
+      "question": "How will the electronic problem become a verified quantum computation?",
+      "scope": "Hamiltonian mappings, state preparation and measured objectives are separate contracts.",
+      "checks": [
+        "Verify qubit ordering, particle/symmetry sectors and small mapped spectra.",
+        "Report shots, teacher data, optimization calls and independent energy errors."
+      ],
+      "entries": [
+        {
+          "id": "adapt-vqe",
+          "role": "Variational circuit optimizer",
+          "fit": "Grow a variational ansatz using operator-gradient selection.",
+          "limit": "Pool completeness, gradient measurement cost and stopping criteria must be reported."
+        },
+        {
+          "id": "bravyi-kitaev",
+          "role": "Representation / operator transform",
+          "fit": "Redistribute parity and occupation information in the qubit representation.",
+          "limit": "Do not confuse encoding locality with a guarantee of lower compiled circuit cost."
+        },
+        {
+          "id": "gpt-qe",
+          "role": "Circuit proposal generator for energy search",
+          "fit": "Use a classical transformer to propose quantum ground-state circuits.",
+          "limit": "A generated circuit still requires verification and optimization/evaluation cost; no molecular source-paper reproduction is asserted."
+        },
+        {
+          "id": "jordan-wigner",
+          "role": "Representation / operator transform",
+          "fit": "Represent fermion parity with occupation-ordered Pauli strings.",
+          "limit": "Orbital order, endianness and the physical particle sector must be verified."
+        },
+        {
+          "id": "qite",
+          "role": "Quantum/classical algorithm",
+          "fit": "Approximate nonunitary evolution through locally fitted unitary updates.",
+          "limit": "Domain size, linear-system conditioning and state access determine the approximation."
+        },
+        {
+          "id": "sqd",
+          "role": "Sampled-configuration subspace solver",
+          "fit": "Recover configurations from samples and diagonalize the induced subspace.",
+          "limit": "Classical diagonalization cost and sample correction are essential; no local quantum processor result is claimed."
+        },
+        {
+          "id": "symmetry-tapering",
+          "role": "Representation / operator transform",
+          "fit": "Remove symmetry-fixed qubit degrees of freedom.",
+          "limit": "A wrong symmetry sector changes the physical problem; validate a small spectrum before use."
+        },
+        {
+          "id": "vqe",
+          "role": "Variational state-preparation baseline",
+          "fit": "Minimize a measured variational energy with a classical optimizer.",
+          "limit": "Finite shots, ansatz bias and optimization cost do not imply a quantum advantage."
+        }
+      ]
+    },
+    {
+      "name": "Excitations, measurement & dynamics",
+      "question": "Which state or response quantity does the experiment need?",
+      "scope": "Excited-state energies, forces and nuclear dynamics require distinct references and tolerances.",
+      "checks": [
+        "Track state identity, overlap conditioning and derivative/time-step convergence.",
+        "Compare with finite-basis reference spectra and uncertainty from finite measurements."
+      ],
+      "entries": [
+        {
+          "id": "adc",
+          "role": "Finite subspace / spectral solver",
+          "fit": "Build a perturbative propagator representation for spectroscopy.",
+          "limit": "The ADC order and electron-addition/removal convention must be named."
+        },
+        {
+          "id": "energy-derivatives",
+          "role": "Quantum/classical algorithm",
+          "fit": "Compute chemistry energy derivatives using the cited quantum measurement approach.",
+          "limit": "Pulay terms, basis dependence and state-response approximations require explicit accounting."
+        },
+        {
+          "id": "eom-ccsd",
+          "role": "Finite subspace / spectral solver",
+          "fit": "Solve the similarity-transformed eigenproblem in a declared EOM sector.",
+          "limit": "Excitation truncation and reference quality limit state coverage."
+        },
+        {
+          "id": "fermionic-shadows",
+          "role": "Observable estimator / calibration",
+          "fit": "Estimate multiple observables from randomized quantum measurements.",
+          "limit": "Measurement ensemble and observable norm control sample complexity; this general paper is not a specific fermionic protocol implementation."
+        },
+        {
+          "id": "nonadiabatic",
+          "role": "State / density time evolution",
+          "fit": "Simulate beyond a single Born–Oppenheimer electronic surface.",
+          "limit": "State preparation, nuclear truncation and coupling accuracy require convergence studies."
+        },
+        {
+          "id": "qse",
+          "role": "Finite subspace / spectral solver",
+          "fit": "Solve a generalized eigenproblem around a reference state.",
+          "limit": "Noisy overlap matrices, subspace choice and conditioning can destabilize estimates."
+        },
+        {
+          "id": "tddft",
+          "role": "Iterative reference solver",
+          "fit": "Compute linear electronic response for a specified reference.",
+          "limit": "Adiabatic kernels and single-excitation response can miss double excitations and charge transfer."
+        },
+        {
+          "id": "vibrational-simulation",
+          "role": "State / density time evolution",
+          "fit": "Encode and simulate coupled molecular vibrational modes.",
+          "limit": "Mode truncation and anharmonic potential quality limit physical accuracy."
+        },
+        {
+          "id": "vqd",
+          "role": "Variational circuit optimizer",
+          "fit": "Penalize overlap with already prepared lower-energy states.",
+          "limit": "Penalty selection, overlap estimation and root ordering must be validated."
+        }
+      ]
+    },
+    {
+      "name": "Fault-tolerant chemistry",
+      "question": "What resources follow from a declared chemical accuracy target?",
+      "scope": "Logical algorithms and resource estimates are conditional plans, not local hardware experiments.",
+      "checks": [
+        "Include state preparation, oracle synthesis and Hamiltonian approximation budgets.",
+        "Separate logical counts, physical assumptions and measured runtime."
+      ],
+      "entries": [
+        {
+          "id": "first-quantization",
+          "role": "Quantum/classical algorithm",
+          "fit": "Represent particle coordinates directly for chemistry simulation.",
+          "limit": "Preparation, antisymmetry, basis and error budgets are not free resources."
+        },
+        {
+          "id": "phase-estimation",
+          "role": "Coherent eigenphase estimator",
+          "fit": "Estimate phases using coherent controlled evolution.",
+          "limit": "State overlap, aliasing, phase precision and fault-tolerant overhead must be counted."
+        },
+        {
+          "id": "qubitization",
+          "role": "Quantum/classical algorithm",
+          "fit": "Use block-encoded Hamiltonians for controlled quantum simulation.",
+          "limit": "Oracle construction and normalization dominate end-to-end resources; no executable hardware implementation is registered."
+        },
+        {
+          "id": "resource-estimation",
+          "role": "Quantum/classical algorithm",
+          "fit": "Connect chemistry accuracy targets to fault-tolerant computation costs.",
+          "limit": "Scenario-dependent estimates are not measured runtimes or a hardware delivery forecast."
+        }
+      ]
+    },
+    {
+      "name": "Neural electronic & atomistic models",
+      "question": "Do you need a wavefunction or an energy/force surrogate?",
+      "scope": "Neural wavefunctions and interatomic potentials predict different objects and require different validation.",
+      "checks": [
+        "Hold out geometries, species or regimes before fitting; check energies, forces and independent estimators.",
+        "Check antisymmetry/nodal/sampling issues for wavefunctions and stability for potential-driven trajectories."
+      ],
+      "entries": [
+        {
+          "id": "deeperwin",
+          "role": "Antisymmetric neural-wavefunction ansatz",
+          "fit": "Optimize a deep electronic ansatz with architecture and physical-prior choices studied in the cited work.",
+          "limit": "Source benchmark improvements do not transfer automatically; preserve ablations, compute budgets and independent energy estimates."
+        },
+        {
+          "id": "deepqmc",
+          "role": "Neural-wavefunction optimization framework",
+          "fit": "Construct and optimize deep electronic wavefunctions with declared software settings.",
+          "limit": "The software framework is distinct from any one architecture or fitted checkpoint."
+        },
+        {
+          "id": "ferminet",
+          "role": "Antisymmetric wavefunction ansatz",
+          "fit": "Learn correlated molecular wavefunctions through determinant-based neural orbitals.",
+          "limit": "MCMC mixing, nodal structure, optimization and independent energy estimation remain essential."
+        },
+        {
+          "id": "lapnet",
+          "role": "Antisymmetric neural-wavefunction ansatz",
+          "fit": "Use the author neural-wavefunction and Forward Laplacian computational framework for VMC.",
+          "limit": "Derivative accuracy and implementation cost need independent checks; a faster derivative primitive is not proof of a more accurate physical model."
+        },
+        {
+          "id": "mace",
+          "role": "Interatomic energy/force surrogate",
+          "fit": "Use equivariant many-body messages for interatomic potential learning.",
+          "limit": "A potential is not an electronic wavefunction; chemical and thermodynamic transfer need held-out tests."
+        },
+        {
+          "id": "paulinet",
+          "role": "Antisymmetric neural-wavefunction ansatz",
+          "fit": "Combine a physically structured multireference baseline with learned electronic correlations.",
+          "limit": "Baseline orbitals, cusp treatment, nodal structure and independent VMC convergence require validation for each molecular configuration."
+        },
+        {
+          "id": "psiformer",
+          "role": "Antisymmetric neural-wavefunction ansatz",
+          "fit": "Use self-attention to model electron interactions in a variational molecular wavefunction.",
+          "limit": "MCMC, antisymmetry, local-energy evaluation and optimization determine accuracy; the name does not imply a universal pretrained chemistry checkpoint."
+        },
+        {
+          "id": "schnet",
+          "role": "Atomistic representation and property head",
+          "fit": "Use continuous-filter atomistic interactions for property prediction.",
+          "limit": "Training labels, cutoff and energy/force consistency define the prediction contract."
+        },
+        {
+          "id": "transpsiformer",
+          "role": "Antisymmetric neural-wavefunction ansatz",
+          "fit": "Share a deep wavefunction representation across molecular geometries and electronic states.",
+          "limit": "State ordering, intersections, geometry holdout and transfer scope must be validated; no local pretrained or excited-state artifact is registered."
+        }
+      ]
+    },
+    {
+      "id": "foundation-force-fields",
+      "name": "Molecular force-field selection",
+      "question": "Which pretrained atomistic surrogate matches the selected chemistry and reference level?",
+      "scope": "Organic or domain-conditioned atomistic calculations.",
+      "checks": [
+        "Check species, charge/state and reference method.",
+        "Hold out scaffolds and conformers.",
+        "Measure forces and trajectory behavior as well as energies."
+      ],
+      "limitation": "Force-field fidelity does not replace correlated electronic-structure validation.",
+      "entries": [
+        {
+          "id": "uma",
+          "role": "Task-conditioned atomic energy/force surrogate",
+          "fit": "Atomic species, positions, periodic cell where relevant, and the checkpoint’s domain/task identifier.",
+          "limit": "Transfer depends on chemistry, task and training domain; it is not a correlated-electron wavefunction solver."
+        },
+        {
+          "id": "mace-off23",
+          "role": "Neutral-organic short-range force field",
+          "fit": "Neutral organic systems containing the supported H, C, N, O, F, P, S, Cl, Br and I species, with atomic coordinates.",
+          "limit": "Short-range model trained primarily on neutral organic reference data; charged, radical, reactive and long-range electrostatic regimes require separate validation. MACE-OFF24 results must not be attributed to OFF23."
+        }
+      ]
+    }
+  ],
+  "context": {
+    "lpm": "Electronic references, qubit methods, molecular states and learned chemical representations."
+  },
+  "studio_path": "C-Quantum/Chemistry/studio/index.html",
+  "studio_sha256": "ff9e8c0908fbfa1651f45f1647e553edb47d899369a853e1b9a2643f11213f72"
+}

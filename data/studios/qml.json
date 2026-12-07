@@ -1,0 +1,487 @@
+{
+  "reference_reviews": {
+    "reviewed": "2026-12-04",
+    "scope": "Every current external citation has retrieved primary-source identity and high-level scope review. Not a full-text implementation audit or scientific reproduction.",
+    "sources": {
+      "https://arxiv.org/abs/0811.3171": {
+        "title": "Quantum algorithm for solving linear systems of equations",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/0811.3171",
+        "fragment_present": null,
+        "note": "Primary quantum linear-systems algorithm; output-state access, conditioning and matrix input assumptions are essential. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper",
+        "retrieval_sha256": "ce97a17cda1d39e58f750df45bbf64534d3d2c248438fbc02af4da0018bccbf1"
+      },
+      "https://arxiv.org/abs/1402.7359": {
+        "title": "Quantum Inference on Bayesian Networks",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1402.7359",
+        "fragment_present": null,
+        "note": "Primary inference in supplied Bayesian networks using coherent q-sampling and evidence amplification; this is not learning conditional tables or fitting a QNN. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper",
+        "retrieval_sha256": "234fd52bf17bdcbddbbb30f6b8b0cafddbc0a34ddbc3ce2e22fdbb7af3ca9e1b"
+      },
+      "https://arxiv.org/abs/1612.02806": {
+        "title": "Quantum autoencoders for efficient compression of quantum data",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1612.02806",
+        "fragment_present": null,
+        "note": "Primary quantum autoencoder compression framework; state-ensemble and reconstruction fidelity define the target. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper",
+        "retrieval_sha256": "ac2679e4457c1796cfc2622ec2946cb8a78ccd078b918e69ae75fa5624fc8a46"
+      },
+      "https://arxiv.org/abs/1803.07128": {
+        "title": "Quantum machine learning in feature Hilbert spaces",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1803.07128",
+        "fragment_present": null,
+        "note": "Primary feature-Hilbert-space perspective on quantum learning; representation and information-access assumptions determine the learning problem. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper",
+        "retrieval_sha256": "f87c3067be59f5fccd84dc262ccf63b90b907d8652b11874029e1541b48fe842"
+      },
+      "https://arxiv.org/abs/1803.11173": {
+        "title": "Barren plateaus in quantum neural network training landscapes",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1803.11173",
+        "fragment_present": null,
+        "note": "Primary barren-plateau analysis of parameterized quantum circuits; assumptions do not imply every ansatz always has vanishing gradients. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper",
+        "retrieval_sha256": "4ad3289416de212c616f7d8a4dc37014075ab85e9c96ebb7390fd48448a7e47f"
+      },
+      "https://arxiv.org/abs/1804.04168": {
+        "title": "Differentiable Learning of Quantum Circuit Born Machine",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1804.04168",
+        "fragment_present": null,
+        "note": "Primary circuit-centric quantum generative modeling record; fitted Born distributions require sampling and classical controls. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper",
+        "retrieval_sha256": "b2e14b363762d8dfce89c0a9aaab8cc108f4c5eae7ac99bb38545acd653cacf2"
+      },
+      "https://arxiv.org/abs/1804.09139": {
+        "title": "Quantum generative adversarial learning",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1804.09139",
+        "fragment_present": null,
+        "note": "Primary quantum generative adversarial learning record; quantum-state and classical-data access settings must be distinguished. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper",
+        "retrieval_sha256": "c3e95a0b7b6aae05198b73c0414a0f120cd1c3d80f48af134dcce132ba1b3a8c"
+      },
+      "https://arxiv.org/abs/1804.11326": {
+        "title": "Supervised learning with quantum enhanced feature spaces",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1804.11326",
+        "fragment_present": null,
+        "note": "Primary supervised learning with quantum-enhanced feature spaces record; dataset-specific experiments do not establish universal advantage. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper",
+        "retrieval_sha256": "30e4813bf072c953d59d287868f40f316f7c44e1ab78ee836b47d7d58b35562e"
+      },
+      "https://arxiv.org/abs/1810.03787": {
+        "title": "Quantum Convolutional Neural Networks",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1810.03787",
+        "fragment_present": null,
+        "note": "Primary quantum convolutional neural-network architecture; quantum state access and pooling/readout assumptions differ from classical-image learning. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper",
+        "retrieval_sha256": "f4904f399be541f5e96cef3d265ee8a5d9966c562d89e866788ecc4a65a0b8a4"
+      },
+      "https://arxiv.org/abs/1811.11184": {
+        "title": "Evaluating analytic gradients on quantum hardware",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1811.11184",
+        "fragment_present": null,
+        "note": "Primary analytic-gradient framework for quantum expectations; applicable generator spectra and measurement budgets must be declared. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper",
+        "retrieval_sha256": "3c93992d16dcf1b72d5a7683aeaa95abbfb2646866cb09c19f6fb6f0c944415e"
+      },
+      "https://arxiv.org/abs/1907.02085": {
+        "title": "Data re-uploading for a universal quantum classifier",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1907.02085",
+        "fragment_present": null,
+        "note": "Primary data re-uploading classifier record; encoding repetitions and trainable rotations determine expressive capacity. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper",
+        "retrieval_sha256": "1d62b4f96e5047fca735d0cf9326fafc3a9d547dacb87e86e080144e99291d62"
+      },
+      "https://arxiv.org/abs/1909.02108": {
+        "title": "Quantum Natural Gradient",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1909.02108",
+        "fragment_present": null,
+        "note": "Primary quantum natural-gradient method; metric estimation, regularization and measurement overhead are required. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper",
+        "retrieval_sha256": "eba9a922247c0dcfdff230f6494304a7a77adae5dbcb24063f3cbbbcfbb04f45"
+      },
+      "https://arxiv.org/abs/2002.08953": {
+        "title": "Predicting Many Properties of a Quantum System from Very Few Measurements",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/2002.08953",
+        "fragment_present": null,
+        "note": "Primary randomized-measurement classical-shadow framework; prediction guarantees depend on observables and measurement ensembles. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper",
+        "retrieval_sha256": "762d4f550e90b6db11e2e9c7eb8ddda667a2234e1fb6545d20c918a3c5526153"
+      },
+      "https://arxiv.org/abs/2011.00027": {
+        "title": "The power of quantum neural networks",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/2011.00027",
+        "fragment_present": null,
+        "note": "Primary effective-dimension study of quantum neural networks; geometry metrics and data-specific performance are distinct. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper",
+        "retrieval_sha256": "d9e39f5388d181119d7723d45703bfa28f0bc0c080aca2912e78410ac850a03d"
+      },
+      "https://arxiv.org/abs/2011.01938": {
+        "title": "Power of data in quantum machine learning",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/2011.01938",
+        "fragment_present": null,
+        "note": "Primary data-geometry perspective on quantum learning; compare strong classical baselines and disclose data access. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper",
+        "retrieval_sha256": "8f8b813085c359b4535e094bbf0909caa079fe3e39cccb5bec1c36415ff5360a"
+      },
+      "https://qiskit-community.github.io/qiskit-algorithms/stubs/qiskit_algorithms.optimizers.SPSA.html": {
+        "title": "SPSA - Qiskit Algorithms 0.4.0",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://qiskit-community.github.io/qiskit-algorithms/stubs/qiskit_algorithms.optimizers.SPSA.html",
+        "fragment_present": null,
+        "note": "Official SPSA implementation reference; two perturbed objective evaluations estimate an update direction, not a quantum Fisher metric. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "45332c18262e9c01a13c90e6e0ac67a99747bc9d1483e386738f5923523b5764"
+      },
+      "https://stfc.github.io/qiskit-machine-learning/": {
+        "title": "Qiskit Machine Learning 0.9.1",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://stfc.github.io/qiskit-machine-learning/",
+        "fragment_present": null,
+        "note": "Official quantum-kernel and neural-network software documentation; interfaces do not establish generalization or quantum advantage. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "23b0b0e551b4866fbbfc89e1c61a3247603dbafd4e10f585f29bf75cd5b4558b"
+      }
+    }
+  },
+  "sources": [
+    {
+      "title": "Quantum neural networks and kernels — Qiskit Machine Learning",
+      "url": "https://stfc.github.io/qiskit-machine-learning/",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Classification and method identity; no local replication or readiness promotion."
+    }
+  ],
+  "research": [],
+  "resources": [
+    {
+      "title": "Quantum neural networks and kernels — Qiskit Machine Learning",
+      "href": "https://stfc.github.io/qiskit-machine-learning/",
+      "description": "Classification and method identity; no local replication or readiness promotion.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "NVIDIA Ising: model-family documentation",
+      "href": "https://developer.nvidia.com/ising",
+      "description": "Calibration and decoding model families and version-specific resources.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "NVIDIA Ising introduces AI-powered workflows to build fault-tolerant quantum systems",
+      "href": "https://developer.nvidia.com/blog/nvidia-ising-introduces-ai-powered-workflows-to-build-fault-tolerant-quantum-systems",
+      "description": "Separate calibration vision-language models and neural pre-decoding workflows; release claims are provider-reported.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "QCalEval: Benchmarking Vision-Language Models for Quantum Calibration Plot Understanding",
+      "href": "https://research.nvidia.com/publication/2026-04_qcaleval-benchmarking-vision-language-models-quantum-calibration-plot",
+      "description": "Calibration-plot interpretation benchmark; does not establish autonomous hardware-control success.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Supervised learning with quantum-enhanced feature spaces",
+      "href": "https://www.nature.com/articles/s41586-019-0980-2",
+      "description": "Quantum feature maps and kernel-based supervised classification; not a general advantage claim.",
+      "kind": "Research paper or official method documentation"
+    }
+  ],
+  "config": {},
+  "use_cases": [
+    {
+      "name": "Encodings, kernels and probabilistic inference",
+      "question": "Which information does the representation preserve?",
+      "scope": "Kernel learning and inference in supplied probabilistic models have different targets. Preparing a joint state does not fit conditional tables.",
+      "checks": [
+        "Freeze preprocessing and learned choices; for inference verify joint normalization, evidence probability and exact tiny posteriors.",
+        "Use held-out learning checks or independent posterior checks as appropriate, with complete preparation and measurement costs."
+      ],
+      "entries": [
+        {
+          "id": "amplitude-encoding",
+          "role": "Representation",
+          "fit": "Represent a vector in state amplitudes.",
+          "limit": "Loading arbitrary classical vectors can cost linear work; full output readout is not free."
+        },
+        {
+          "id": "angle-encoding",
+          "role": "Representation",
+          "fit": "Map features into rotation angles with an explicit information contract.",
+          "limit": "Preprocessing, periodic aliasing and qubit count affect the representation."
+        },
+        {
+          "id": "basis-encoding",
+          "role": "Representation",
+          "fit": "Encode discrete features in a register basis.",
+          "limit": "A basis state alone does not create a useful learning advantage."
+        },
+        {
+          "id": "bayesian-network-inference",
+          "role": "Inference in a supplied probabilistic model",
+          "fit": "Encode the supplied joint distribution and amplify evidence before estimating a conditional query.",
+          "limit": "The tables are supplied, not trained; rare or impossible evidence, oracle/preparation cost and nonconverged returns limit the conclusion."
+        },
+        {
+          "id": "fidelity-kernel",
+          "role": "Kernel method",
+          "fit": "Use prepared-state overlap as a learning kernel.",
+          "limit": "Shot/noise estimates may be indefinite; the embedding must be assessed against classical kernels."
+        },
+        {
+          "id": "kernel-pca",
+          "role": "Statistical model",
+          "fit": "Use a quantum-derived Gram matrix in classical spectral preprocessing.",
+          "limit": "Training centering, PSD handling and out-of-sample extension must be frozen."
+        },
+        {
+          "id": "projected-kernel",
+          "role": "Kernel method",
+          "fit": "Learn using measured summaries of quantum states.",
+          "limit": "Measured projections and full-state fidelity kernels encode different information."
+        },
+        {
+          "id": "qsvc",
+          "role": "Statistical model",
+          "fit": "Fit a classical SVM using quantum-estimated similarities.",
+          "limit": "The optimization is classical and kernel construction costs grow with sample pairs."
+        },
+        {
+          "id": "qsvr",
+          "role": "Statistical model",
+          "fit": "Combine a quantum kernel with classical support-vector regression.",
+          "limit": "Target scaling, pairwise cost and extrapolation limits must be reported."
+        },
+        {
+          "id": "trainable-kernel",
+          "role": "Statistical model",
+          "fit": "Tune a quantum feature representation within the allowed training split.",
+          "limit": "Kernel tuning on test labels leaks information; optimization adds circuit cost."
+        }
+      ]
+    },
+    {
+      "name": "Variational and hybrid predictors",
+      "question": "What measured output supports the prediction?",
+      "scope": "Parameterized circuits may return expectations or class probabilities, with different losses.",
+      "checks": [
+        "Check gradient chain rules, observable ranges, outcome aggregation and label controls.",
+        "Report quantum/classical parameters, circuit calls and held-out uncertainty."
+      ],
+      "entries": [
+        {
+          "id": "data-reupload",
+          "role": "Neural architecture",
+          "fit": "Alternate data-dependent and trainable single/multiqubit operations.",
+          "limit": "Capacity, regularization, shots and held-out data determine performance."
+        },
+        {
+          "id": "estimator-qnn",
+          "role": "Neural architecture",
+          "fit": "Construct a differentiable expectation-based predictor.",
+          "limit": "Observable range and shot resolution constrain output interpretation."
+        },
+        {
+          "id": "hybrid-network",
+          "role": "Neural architecture",
+          "fit": "Compose a quantum layer with classical preprocessing/postprocessing.",
+          "limit": "Count classical parameters, circuit calls and optimization costs separately."
+        },
+        {
+          "id": "sampler-qnn",
+          "role": "Neural architecture",
+          "fit": "Aggregate Born samples into declared output categories.",
+          "limit": "Interpretation must preserve normalization and avoid hidden postselection bias."
+        },
+        {
+          "id": "vqc",
+          "role": "Statistical model",
+          "fit": "Fit a parameterized circuit for supervised classification.",
+          "limit": "Training accuracy does not establish generalization or advantage over strong classical controls."
+        },
+        {
+          "id": "vqr",
+          "role": "Statistical model",
+          "fit": "Train circuit expectations against continuous targets.",
+          "limit": "An observable's bounded range must match target scaling and extrapolation claims."
+        }
+      ]
+    },
+    {
+      "name": "Learning from quantum states",
+      "question": "What state copies and measurements can the learner access?",
+      "scope": "State discrimination, compression and observable learning require distinct information resources.",
+      "checks": [
+        "Hold out state families and check independent fidelity or decision risk.",
+        "Include preparation/copy access, pooling, measurement and reconstruction cost."
+      ],
+      "entries": [
+        {
+          "id": "autoencoder",
+          "role": "Neural architecture",
+          "fit": "Learn a compact representation of a specified state ensemble.",
+          "limit": "A compressed subsystem is not a classical latent vector; reconstruction must be independently checked."
+        },
+        {
+          "id": "classical-shadows",
+          "role": "Estimator",
+          "fit": "Use measurement-efficient summaries for specified downstream targets.",
+          "limit": "Sample requirements depend on measurement and target classes; arbitrary state reconstruction is not implied."
+        },
+        {
+          "id": "learned-measurement",
+          "role": "Statistical model",
+          "fit": "Fit a readout transformation for a state-discrimination task.",
+          "limit": "Training-state access and complete held-out state families must be disclosed."
+        },
+        {
+          "id": "qcnn",
+          "role": "Neural architecture",
+          "fit": "Use structured unitary and pooling layers on quantum data.",
+          "limit": "Quantum state preparation/copy access is a substantive resource."
+        }
+      ]
+    },
+    {
+      "name": "Generative distributions",
+      "question": "Is the target classical samples or quantum states?",
+      "scope": "Born and adversarial learners use different objectives and access assumptions.",
+      "checks": [
+        "Check normalization, distributional metrics, mode coverage and held-out targets.",
+        "Use strong classical generators and include all discriminator/teacher/sampling calls."
+      ],
+      "entries": [
+        {
+          "id": "born-machine",
+          "role": "Generative model",
+          "fit": "Fit the Born distribution of a parameterized circuit.",
+          "limit": "Finite-sample distribution quality and classical generative controls are necessary."
+        },
+        {
+          "id": "qgan",
+          "role": "Generative model",
+          "fit": "Train adversarial quantum learning components under a declared access model.",
+          "limit": "Classical-data and quantum-state adversarial tasks must not be conflated."
+        }
+      ]
+    },
+    {
+      "name": "Training, controls and software",
+      "question": "What would establish useful generalization?",
+      "scope": "Trainability diagnostics, frameworks and predictive results are different evidence types.",
+      "checks": [
+        "Check gradient variance against shot resolution and complete held-out instance splits.",
+        "Pin software versions and compare cost-matched controls; no blanket advantage claim."
+      ],
+      "entries": [
+        {
+          "id": "parameter-shift",
+          "role": "Estimator",
+          "fit": "Compute derivatives using a valid shift rule.",
+          "limit": "The familiar two-shift formula is not universal for arbitrary generator spectra."
+        },
+        {
+          "id": "qng",
+          "role": "Optimizer",
+          "fit": "Precondition updates with a circuit-state metric.",
+          "limit": "Metric estimation, singularity handling and added shots can dominate training."
+        },
+        {
+          "id": "spsa",
+          "role": "Perturbation-based classical optimizer",
+          "fit": "Estimate an update direction from two perturbed objective acquisitions.",
+          "limit": "Each objective may use many circuits/shots; calibration and validation cost count. SPSA is not a quantum natural-gradient metric update."
+        }
+      ]
+    },
+    {
+      "id": "calibration-assistance",
+      "name": "Quantum calibration assistance",
+      "question": "Can a classical model help interpret and plan the selected calibration task?",
+      "scope": "Controlled quantum-device calibration research.",
+      "checks": [
+        "Separate plot interpretation from device actuation.",
+        "Validate proposed settings experimentally.",
+        "Retain tool access and hardware configuration."
+      ],
+      "limitation": "Classical AI calibration assistance is not quantum-ML advantage.",
+      "entries": [
+        {
+          "id": "ising-calibration",
+          "role": "Classical calibration-plot interpretation assistant",
+          "fit": "Calibration plots/measurements and supported textual task or tool context.",
+          "limit": "A classical vision-language model, not a quantum neural network. Plot understanding and suggested tool actions do not establish correct or autonomous QPU control."
+        }
+      ]
+    }
+  ],
+  "context": {
+    "lpm": "Encodings, kernels, measured predictors, quantum data and honest generalization."
+  },
+  "studio_path": "B-Quantum-AI/QML/studio/index.html",
+  "studio_sha256": "2acd4662e6659b7870add4ea8db6ec5fa3fded3ddc6e9ce1f4cf984128b4adc5"
+}

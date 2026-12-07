@@ -1,0 +1,1026 @@
+{
+  "schema_version": 1,
+  "title": "Derivative Pricing model registry",
+  "coverage_reviewed": "2026-12-05",
+  "references_reviewed": "2026-12-05",
+  "coverage_claim": "Research methods and explicitly typed literature resources; original implementation evidence and dated Studio literature reviews remain separate.",
+  "classification_sources": [
+    {
+      "title": "Pricing-engine implementations — QuantLib",
+      "url": "https://github.com/lballabio/QuantLib/tree/master/ql/pricingengines",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Classification and method identity; no local replication or readiness promotion."
+    },
+    {
+      "title": "Statistical and machine learning methods — scikit-learn",
+      "url": "https://scikit-learn.org/stable/supervised_learning.html",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Classification and method identity; no local replication or readiness promotion."
+    }
+  ],
+  "models": [
+    {
+      "id": "bsm-reference",
+      "name": "Black–Scholes–Merton",
+      "family": "analytical",
+      "tasks": [
+        "european_pricing"
+      ],
+      "description": "Analytical constant-volatility European spot-option reference. Delta/gamma and declared-unit Greeks are included.",
+      "source_url": "https://www.optionseducation.org/advancedconcepts/black-scholes-formula",
+      "readiness": "runnable_synthetic",
+      "local_recipe": "LQM/algorithms.py",
+      "pretrained_weights": false,
+      "qualified_for_live_trading": false,
+      "origin": "Existing Agentome catalog",
+      "source_review": "Inherited primary/reference link from the local catalog; not individually revalidated in this website revision.",
+      "inputs": "Underlying/forward convention, strike, expiry, exercise style, discounting, yield and volatility.",
+      "outputs": "An analytical reference price and any declared-unit Greeks supported by that method.",
+      "evaluation": "Check independent formula/limits, compatible parity/bounds and sensitivity units.",
+      "limitations": "Local vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.",
+      "local_sources": [
+        "agentome/LQM/catalog.json",
+        "agentome/LQM/ALGORITHMS.md",
+        "agentome/LQM/algorithms.py",
+        "agentome/LQM/synthetic.py",
+        "agentome/records/numerical-qualification.json"
+      ],
+      "evidence": "Local catalog and saved qualification record inspected; no new execution or result revalidation.",
+      "entry_type": "method",
+      "summary": "Analytical constant-volatility European spot-option reference. Delta/gamma and declared-unit Greeks are included.",
+      "input_signature": "Underlying/forward convention, strike, expiry, exercise style, discounting, yield and volatility.",
+      "output_signature": "An analytical reference price and any declared-unit Greeks supported by that method.",
+      "fitting_kind": "Not separately recorded; inspect the source contract.",
+      "inference_kind": "Not separately recorded; inspect the source contract.",
+      "local_readiness": "runnable_synthetic",
+      "local_readiness_basis": "Local catalog and saved qualification record inspected; no new execution or result revalidation.",
+      "references": [
+        {
+          "title": "Inherited registry reference",
+          "url": "https://www.optionseducation.org/advancedconcepts/black-scholes-formula",
+          "status": "inherited_not_rechecked",
+          "accessed": null,
+          "supports": "Inherited primary/reference link from the local catalog; not individually revalidated in this website revision."
+        }
+      ],
+      "artifact": {
+        "status": "not_registered",
+        "parameter_count": null,
+        "checkpoint_bytes": null,
+        "license": null
+      },
+      "limitation": "Local vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.",
+      "markdown_path": "markdown/bsm-reference.md",
+      "html_path": "html/cards/bsm-reference.html",
+      "source_sha256": "7bf0cd7a7b4119f1b80629e0765d0c04ee3a008729ea37c679a73cfcafad0dc8",
+      "body_markdown": "# Black–Scholes–Merton\n\n## Method scope\n\nAnalytical constant-volatility European spot-option reference. Delta/gamma and declared-unit Greeks are included.\n\n## Inputs\n\nUnderlying/forward convention, strike, expiry, exercise style, discounting, yield and volatility.\n\n## Outputs\n\nAn analytical reference price and any declared-unit Greeks supported by that method.\n\n## Fitting and inference\n\n{\n  \"fitting\": \"Not separately recorded; inspect the source contract.\",\n  \"inference\": \"Not separately recorded; inspect the source contract.\"\n}\n\n## Evaluation and limitations\n\nLocal vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.\n\n## References and evidence\n\n[\n  {\n    \"title\": \"Inherited registry reference\",\n    \"url\": \"https://www.optionseducation.org/advancedconcepts/black-scholes-formula\",\n    \"status\": \"inherited_not_rechecked\",\n    \"accessed\": null,\n    \"supports\": \"Inherited primary/reference link from the local catalog; not individually revalidated in this website revision.\"\n  }\n]"
+    },
+    {
+      "id": "black76",
+      "name": "Black 76 futures-option pricing",
+      "family": "analytical",
+      "tasks": [
+        "futures_options"
+      ],
+      "description": "Futures-option pricing needs a futures input, discounting and the correct contract multiplier.",
+      "source_url": "https://doi.org/10.1016/0304-405X(76)90024-6",
+      "readiness": "catalogue_only",
+      "local_recipe": "",
+      "pretrained_weights": false,
+      "qualified_for_live_trading": false,
+      "origin": "Existing Agentome catalog",
+      "source_review": "Inherited primary/reference link from the local catalog; not individually revalidated in this website revision.",
+      "inputs": "Underlying/forward convention, strike, expiry, exercise style, discounting, yield and volatility.",
+      "outputs": "An analytical reference price and any declared-unit Greeks supported by that method.",
+      "evaluation": "Check independent formula/limits, compatible parity/bounds and sensitivity units.",
+      "limitations": "Local vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.",
+      "local_sources": [
+        "agentome/LQM/catalog.json",
+        "agentome/LQM/ALGORITHMS.md"
+      ],
+      "evidence": "Method reference only. No locally executable adapter or saved result is implied.",
+      "entry_type": "method",
+      "summary": "Futures-option pricing needs a futures input, discounting and the correct contract multiplier.",
+      "input_signature": "Underlying/forward convention, strike, expiry, exercise style, discounting, yield and volatility.",
+      "output_signature": "An analytical reference price and any declared-unit Greeks supported by that method.",
+      "fitting_kind": "Not separately recorded; inspect the source contract.",
+      "inference_kind": "Not separately recorded; inspect the source contract.",
+      "local_readiness": "catalogue_only",
+      "local_readiness_basis": "Method reference only. No locally executable adapter or saved result is implied.",
+      "references": [
+        {
+          "title": "Inherited registry reference",
+          "url": "https://doi.org/10.1016/0304-405X(76)90024-6",
+          "status": "inherited_not_rechecked",
+          "accessed": null,
+          "supports": "Inherited primary/reference link from the local catalog; not individually revalidated in this website revision."
+        }
+      ],
+      "artifact": {
+        "status": "not_registered",
+        "parameter_count": null,
+        "checkpoint_bytes": null,
+        "license": null
+      },
+      "limitation": "Local vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.",
+      "markdown_path": "markdown/black76.md",
+      "html_path": "html/cards/black76.html",
+      "source_sha256": "af75f1084b91f0346a435891497c6edf019fd132a1104aed9818f2bd66bd17e7",
+      "body_markdown": "# Black 76 futures-option pricing\n\n## Method scope\n\nFutures-option pricing needs a futures input, discounting and the correct contract multiplier.\n\n## Inputs\n\nUnderlying/forward convention, strike, expiry, exercise style, discounting, yield and volatility.\n\n## Outputs\n\nAn analytical reference price and any declared-unit Greeks supported by that method.\n\n## Fitting and inference\n\n{\n  \"fitting\": \"Not separately recorded; inspect the source contract.\",\n  \"inference\": \"Not separately recorded; inspect the source contract.\"\n}\n\n## Evaluation and limitations\n\nLocal vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.\n\n## References and evidence\n\n[\n  {\n    \"title\": \"Inherited registry reference\",\n    \"url\": \"https://doi.org/10.1016/0304-405X(76)90024-6\",\n    \"status\": \"inherited_not_rechecked\",\n    \"accessed\": null,\n    \"supports\": \"Inherited primary/reference link from the local catalog; not individually revalidated in this website revision.\"\n  }\n]"
+    },
+    {
+      "id": "implied-vol",
+      "name": "Implied-volatility inversion",
+      "family": "analytical",
+      "tasks": [
+        "european_pricing"
+      ],
+      "description": "Root-find implied volatility only for eligible prices and a specified exercise/underlying model.",
+      "source_url": "https://github.com/lballabio/QuantLib/tree/master/ql",
+      "readiness": "catalogue_only",
+      "local_recipe": "",
+      "pretrained_weights": false,
+      "qualified_for_live_trading": false,
+      "origin": "Existing Agentome catalog",
+      "source_review": "Inherited primary/reference link from the local catalog; not individually revalidated in this website revision.",
+      "inputs": "Underlying/forward convention, strike, expiry, exercise style, discounting, yield and volatility.",
+      "outputs": "An analytical reference price and any declared-unit Greeks supported by that method.",
+      "evaluation": "Check independent formula/limits, compatible parity/bounds and sensitivity units.",
+      "limitations": "Local vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.",
+      "local_sources": [
+        "agentome/LQM/catalog.json",
+        "agentome/LQM/ALGORITHMS.md"
+      ],
+      "evidence": "Method reference only. No locally executable adapter or saved result is implied.",
+      "entry_type": "method",
+      "summary": "Root-find implied volatility only for eligible prices and a specified exercise/underlying model.",
+      "input_signature": "Underlying/forward convention, strike, expiry, exercise style, discounting, yield and volatility.",
+      "output_signature": "An analytical reference price and any declared-unit Greeks supported by that method.",
+      "fitting_kind": "Not separately recorded; inspect the source contract.",
+      "inference_kind": "Not separately recorded; inspect the source contract.",
+      "local_readiness": "catalogue_only",
+      "local_readiness_basis": "Method reference only. No locally executable adapter or saved result is implied.",
+      "references": [
+        {
+          "title": "Inherited registry reference",
+          "url": "https://github.com/lballabio/QuantLib/tree/master/ql",
+          "status": "inherited_not_rechecked",
+          "accessed": null,
+          "supports": "Inherited primary/reference link from the local catalog; not individually revalidated in this website revision."
+        }
+      ],
+      "artifact": {
+        "status": "not_registered",
+        "parameter_count": null,
+        "checkpoint_bytes": null,
+        "license": null
+      },
+      "limitation": "Local vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.",
+      "markdown_path": "markdown/implied-vol.md",
+      "html_path": "html/cards/implied-vol.html",
+      "source_sha256": "69bfd72a8a55032e80449aeaa606db8d616f6a6cc95b9737a4c7de896d0fc945",
+      "body_markdown": "# Implied-volatility inversion\n\n## Method scope\n\nRoot-find implied volatility only for eligible prices and a specified exercise/underlying model.\n\n## Inputs\n\nUnderlying/forward convention, strike, expiry, exercise style, discounting, yield and volatility.\n\n## Outputs\n\nAn analytical reference price and any declared-unit Greeks supported by that method.\n\n## Fitting and inference\n\n{\n  \"fitting\": \"Not separately recorded; inspect the source contract.\",\n  \"inference\": \"Not separately recorded; inspect the source contract.\"\n}\n\n## Evaluation and limitations\n\nLocal vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.\n\n## References and evidence\n\n[\n  {\n    \"title\": \"Inherited registry reference\",\n    \"url\": \"https://github.com/lballabio/QuantLib/tree/master/ql\",\n    \"status\": \"inherited_not_rechecked\",\n    \"accessed\": null,\n    \"supports\": \"Inherited primary/reference link from the local catalog; not individually revalidated in this website revision.\"\n  }\n]"
+    },
+    {
+      "id": "crr-european-100",
+      "name": "Cox–Ross–Rubinstein tree",
+      "family": "trees",
+      "tasks": [
+        "european_pricing"
+      ],
+      "description": "Recombining binomial spot-option pricer with continuous dividend yield.",
+      "source_url": "https://doi.org/10.1016/0304-405X(79)90015-1",
+      "readiness": "runnable_synthetic",
+      "local_recipe": "LQM/algorithms.py",
+      "pretrained_weights": false,
+      "qualified_for_live_trading": false,
+      "origin": "Existing Agentome catalog",
+      "source_review": "Inherited primary/reference link from the local catalog; not individually revalidated in this website revision.",
+      "inputs": "Contract payoff, underlying dynamics, up/down probabilities, step count and exercise schedule.",
+      "outputs": "A numerical option value, with exercise decisions for the stated style.",
+      "evaluation": "Compare spatial/time resolution and independent references; distinguish approximate labels from exact values.",
+      "limitations": "Local vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.",
+      "local_sources": [
+        "agentome/LQM/catalog.json",
+        "agentome/LQM/ALGORITHMS.md",
+        "agentome/LQM/algorithms.py",
+        "agentome/LQM/synthetic.py",
+        "agentome/records/numerical-qualification.json"
+      ],
+      "evidence": "Local catalog and saved qualification record inspected; no new execution or result revalidation.",
+      "entry_type": "method",
+      "summary": "Recombining binomial spot-option pricer with continuous dividend yield.",
+      "input_signature": "Contract payoff, underlying dynamics, up/down probabilities, step count and exercise schedule.",
+      "output_signature": "A numerical option value, with exercise decisions for the stated style.",
+      "fitting_kind": "Not separately recorded; inspect the source contract.",
+      "inference_kind": "Not separately recorded; inspect the source contract.",
+      "local_readiness": "runnable_synthetic",
+      "local_readiness_basis": "Local catalog and saved qualification record inspected; no new execution or result revalidation.",
+      "references": [
+        {
+          "title": "Inherited registry reference",
+          "url": "https://doi.org/10.1016/0304-405X(79)90015-1",
+          "status": "inherited_not_rechecked",
+          "accessed": null,
+          "supports": "Inherited primary/reference link from the local catalog; not individually revalidated in this website revision."
+        }
+      ],
+      "artifact": {
+        "status": "not_registered",
+        "parameter_count": null,
+        "checkpoint_bytes": null,
+        "license": null
+      },
+      "limitation": "Local vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.",
+      "markdown_path": "markdown/crr-european-100.md",
+      "html_path": "html/cards/crr-european-100.html",
+      "source_sha256": "d883b2dceaf24d7261ec2f3d645b9590b9f0ec93491496be6a268efbf6d94fae",
+      "body_markdown": "# Cox–Ross–Rubinstein tree\n\n## Method scope\n\nRecombining binomial spot-option pricer with continuous dividend yield.\n\n## Inputs\n\nContract payoff, underlying dynamics, up/down probabilities, step count and exercise schedule.\n\n## Outputs\n\nA numerical option value, with exercise decisions for the stated style.\n\n## Fitting and inference\n\n{\n  \"fitting\": \"Not separately recorded; inspect the source contract.\",\n  \"inference\": \"Not separately recorded; inspect the source contract.\"\n}\n\n## Evaluation and limitations\n\nLocal vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.\n\n## References and evidence\n\n[\n  {\n    \"title\": \"Inherited registry reference\",\n    \"url\": \"https://doi.org/10.1016/0304-405X(79)90015-1\",\n    \"status\": \"inherited_not_rechecked\",\n    \"accessed\": null,\n    \"supports\": \"Inherited primary/reference link from the local catalog; not individually revalidated in this website revision.\"\n  }\n]"
+    },
+    {
+      "id": "mc-antithetic",
+      "name": "Antithetic Monte Carlo",
+      "family": "simulation",
+      "tasks": [
+        "european_pricing"
+      ],
+      "description": "4096 terminal GBM paths as 2048 antithetic pairs; reports paired-sample standard errors.",
+      "source_url": "https://github.com/lballabio/QuantLib/tree/master/ql/pricingengines/vanilla",
+      "readiness": "runnable_synthetic",
+      "local_recipe": "LQM/algorithms.py",
+      "pretrained_weights": false,
+      "qualified_for_live_trading": false,
+      "origin": "Existing Agentome catalog",
+      "source_review": "Inherited primary/reference link from the local catalog; not individually revalidated in this website revision.",
+      "inputs": "Synthetic European spot-contract parameters and 4096 GBM terminal paths arranged as 2048 independent antithetic paired estimates.",
+      "outputs": "Discounted price estimate and standard error computed across paired averages.",
+      "evaluation": "Separate sampling error and discretization bias; compare independent paths and available exact/refined controls.",
+      "limitations": "Local vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.",
+      "local_sources": [
+        "agentome/LQM/catalog.json",
+        "agentome/LQM/ALGORITHMS.md",
+        "agentome/LQM/algorithms.py",
+        "agentome/LQM/synthetic.py",
+        "agentome/records/numerical-qualification.json"
+      ],
+      "evidence": "Local catalog and saved qualification record inspected; no new execution or result revalidation.",
+      "entry_type": "method",
+      "summary": "4096 terminal GBM paths as 2048 antithetic pairs; reports paired-sample standard errors.",
+      "input_signature": "Synthetic European spot-contract parameters and 4096 GBM terminal paths arranged as 2048 independent antithetic paired estimates.",
+      "output_signature": "Discounted price estimate and standard error computed across paired averages.",
+      "fitting_kind": "Not separately recorded; inspect the source contract.",
+      "inference_kind": "Not separately recorded; inspect the source contract.",
+      "local_readiness": "runnable_synthetic",
+      "local_readiness_basis": "Local catalog and saved qualification record inspected; no new execution or result revalidation.",
+      "references": [
+        {
+          "title": "Inherited registry reference",
+          "url": "https://github.com/lballabio/QuantLib/tree/master/ql/pricingengines/vanilla",
+          "status": "inherited_not_rechecked",
+          "accessed": null,
+          "supports": "Inherited primary/reference link from the local catalog; not individually revalidated in this website revision."
+        }
+      ],
+      "artifact": {
+        "status": "not_registered",
+        "parameter_count": null,
+        "checkpoint_bytes": null,
+        "license": null
+      },
+      "limitation": "Local vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.",
+      "markdown_path": "markdown/mc-antithetic.md",
+      "html_path": "html/cards/mc-antithetic.html",
+      "source_sha256": "f7feb9726e9874903a3920f03e69c6430496a5cd14f63006c8d6a9711aa47e8c",
+      "body_markdown": "# Antithetic Monte Carlo\n\n## Method scope\n\n4096 terminal GBM paths as 2048 antithetic pairs; reports paired-sample standard errors.\n\n## Inputs\n\nSynthetic European spot-contract parameters and 4096 GBM terminal paths arranged as 2048 independent antithetic paired estimates.\n\n## Outputs\n\nDiscounted price estimate and standard error computed across paired averages.\n\n## Fitting and inference\n\n{\n  \"fitting\": \"Not separately recorded; inspect the source contract.\",\n  \"inference\": \"Not separately recorded; inspect the source contract.\"\n}\n\n## Evaluation and limitations\n\nLocal vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.\n\n## References and evidence\n\n[\n  {\n    \"title\": \"Inherited registry reference\",\n    \"url\": \"https://github.com/lballabio/QuantLib/tree/master/ql/pricingengines/vanilla\",\n    \"status\": \"inherited_not_rechecked\",\n    \"accessed\": null,\n    \"supports\": \"Inherited primary/reference link from the local catalog; not individually revalidated in this website revision.\"\n  }\n]"
+    },
+    {
+      "id": "lsm",
+      "name": "Longstaff-Schwartz Monte Carlo",
+      "family": "simulation",
+      "tasks": [
+        "american_pricing"
+      ],
+      "description": "Regression-based optimal-stopping approximation; separate training/exercise evaluation required.",
+      "source_url": "https://doi.org/10.1093/rfs/14.1.113",
+      "readiness": "catalogue_only",
+      "local_recipe": "",
+      "pretrained_weights": false,
+      "qualified_for_live_trading": false,
+      "origin": "Existing Agentome catalog",
+      "source_review": "Inherited primary/reference link from the local catalog; not individually revalidated in this website revision.",
+      "inputs": "Stochastic dynamics, risk-neutral discounting, payoff, random samples and any coupling/variance reduction.",
+      "outputs": "A price estimator and correctly dependence-adjusted uncertainty.",
+      "evaluation": "Separate sampling error and discretization bias; compare independent paths and available exact/refined controls.",
+      "limitations": "Local vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.",
+      "local_sources": [
+        "agentome/LQM/catalog.json",
+        "agentome/LQM/ALGORITHMS.md"
+      ],
+      "evidence": "Method reference only. No locally executable adapter or saved result is implied.",
+      "entry_type": "method",
+      "summary": "Regression-based optimal-stopping approximation; separate training/exercise evaluation required.",
+      "input_signature": "Stochastic dynamics, risk-neutral discounting, payoff, random samples and any coupling/variance reduction.",
+      "output_signature": "A price estimator and correctly dependence-adjusted uncertainty.",
+      "fitting_kind": "Not separately recorded; inspect the source contract.",
+      "inference_kind": "Not separately recorded; inspect the source contract.",
+      "local_readiness": "catalogue_only",
+      "local_readiness_basis": "Method reference only. No locally executable adapter or saved result is implied.",
+      "references": [
+        {
+          "title": "Inherited registry reference",
+          "url": "https://doi.org/10.1093/rfs/14.1.113",
+          "status": "inherited_not_rechecked",
+          "accessed": null,
+          "supports": "Inherited primary/reference link from the local catalog; not individually revalidated in this website revision."
+        }
+      ],
+      "artifact": {
+        "status": "not_registered",
+        "parameter_count": null,
+        "checkpoint_bytes": null,
+        "license": null
+      },
+      "limitation": "Local vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.",
+      "markdown_path": "markdown/lsm.md",
+      "html_path": "html/cards/lsm.html",
+      "source_sha256": "b4035a2b41f4587142f335abf2313ab4db703efcdbed2ae4c987c0cbd15f0671",
+      "body_markdown": "# Longstaff-Schwartz Monte Carlo\n\n## Method scope\n\nRegression-based optimal-stopping approximation; separate training/exercise evaluation required.\n\n## Inputs\n\nStochastic dynamics, risk-neutral discounting, payoff, random samples and any coupling/variance reduction.\n\n## Outputs\n\nA price estimator and correctly dependence-adjusted uncertainty.\n\n## Fitting and inference\n\n{\n  \"fitting\": \"Not separately recorded; inspect the source contract.\",\n  \"inference\": \"Not separately recorded; inspect the source contract.\"\n}\n\n## Evaluation and limitations\n\nLocal vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.\n\n## References and evidence\n\n[\n  {\n    \"title\": \"Inherited registry reference\",\n    \"url\": \"https://doi.org/10.1093/rfs/14.1.113\",\n    \"status\": \"inherited_not_rechecked\",\n    \"accessed\": null,\n    \"supports\": \"Inherited primary/reference link from the local catalog; not individually revalidated in this website revision.\"\n  }\n]"
+    },
+    {
+      "id": "polynomial-surrogate",
+      "name": "Polynomial regression surrogate",
+      "family": "surrogates",
+      "tasks": [
+        "european_pricing"
+      ],
+      "description": "Train-only cubic normalized features approximate BSM reference prices; predictions are not clipped.",
+      "source_url": "https://scikit-learn.org/stable/modules/linear_model.html#ridge-regression",
+      "readiness": "runnable_synthetic",
+      "local_recipe": "LQM/algorithms.py",
+      "pretrained_weights": false,
+      "qualified_for_live_trading": false,
+      "origin": "Existing Agentome catalog",
+      "source_review": "Inherited primary/reference link from the local catalog; not individually revalidated in this website revision.",
+      "inputs": "Grouped pricing parameters and synthetic reference prices with training-only normalization.",
+      "outputs": "A contract-family price approximation or declared derivative output.",
+      "evaluation": "Hold matched contracts/groups together; evaluate prices, Greeks, parity/bounds and changed regimes independently.",
+      "limitations": "Local vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.",
+      "local_sources": [
+        "agentome/LQM/catalog.json",
+        "agentome/LQM/ALGORITHMS.md",
+        "agentome/LQM/algorithms.py",
+        "agentome/LQM/synthetic.py",
+        "agentome/records/numerical-qualification.json"
+      ],
+      "evidence": "Local catalog and saved qualification record inspected; no new execution or result revalidation.",
+      "entry_type": "method",
+      "summary": "Train-only cubic normalized features approximate BSM reference prices; predictions are not clipped.",
+      "input_signature": "Grouped pricing parameters and synthetic reference prices with training-only normalization.",
+      "output_signature": "A contract-family price approximation or declared derivative output.",
+      "fitting_kind": "Not separately recorded; inspect the source contract.",
+      "inference_kind": "Not separately recorded; inspect the source contract.",
+      "local_readiness": "runnable_synthetic",
+      "local_readiness_basis": "Local catalog and saved qualification record inspected; no new execution or result revalidation.",
+      "references": [
+        {
+          "title": "Inherited registry reference",
+          "url": "https://scikit-learn.org/stable/modules/linear_model.html#ridge-regression",
+          "status": "inherited_not_rechecked",
+          "accessed": null,
+          "supports": "Inherited primary/reference link from the local catalog; not individually revalidated in this website revision."
+        }
+      ],
+      "artifact": {
+        "status": "not_registered",
+        "parameter_count": null,
+        "checkpoint_bytes": null,
+        "license": null
+      },
+      "limitation": "Local vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.",
+      "markdown_path": "markdown/polynomial-surrogate.md",
+      "html_path": "html/cards/polynomial-surrogate.html",
+      "source_sha256": "85d448ed32a23f8f60fcbf6c75c848bf8827c25e194278a43d033ee17529d0d4",
+      "body_markdown": "# Polynomial regression surrogate\n\n## Method scope\n\nTrain-only cubic normalized features approximate BSM reference prices; predictions are not clipped.\n\n## Inputs\n\nGrouped pricing parameters and synthetic reference prices with training-only normalization.\n\n## Outputs\n\nA contract-family price approximation or declared derivative output.\n\n## Fitting and inference\n\n{\n  \"fitting\": \"Not separately recorded; inspect the source contract.\",\n  \"inference\": \"Not separately recorded; inspect the source contract.\"\n}\n\n## Evaluation and limitations\n\nLocal vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.\n\n## References and evidence\n\n[\n  {\n    \"title\": \"Inherited registry reference\",\n    \"url\": \"https://scikit-learn.org/stable/modules/linear_model.html#ridge-regression\",\n    \"status\": \"inherited_not_rechecked\",\n    \"accessed\": null,\n    \"supports\": \"Inherited primary/reference link from the local catalog; not individually revalidated in this website revision.\"\n  }\n]"
+    },
+    {
+      "id": "rbf-surrogate",
+      "name": "RBF kernel pricing surrogate",
+      "family": "surrogates",
+      "tasks": [
+        "european_pricing"
+      ],
+      "description": "Fixed RBF kernel learns normalized BSM training prices; reports extrapolation and bound violations.",
+      "source_url": "https://scikit-learn.org/stable/modules/kernel_ridge.html",
+      "readiness": "runnable_synthetic",
+      "local_recipe": "LQM/algorithms.py",
+      "pretrained_weights": false,
+      "qualified_for_live_trading": false,
+      "origin": "Existing Agentome catalog",
+      "source_review": "Inherited primary/reference link from the local catalog; not individually revalidated in this website revision.",
+      "inputs": "Grouped pricing parameters and synthetic reference prices with training-only normalization.",
+      "outputs": "A contract-family price approximation or declared derivative output.",
+      "evaluation": "Hold matched contracts/groups together; evaluate prices, Greeks, parity/bounds and changed regimes independently.",
+      "limitations": "Local vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.",
+      "local_sources": [
+        "agentome/LQM/catalog.json",
+        "agentome/LQM/ALGORITHMS.md",
+        "agentome/LQM/algorithms.py",
+        "agentome/LQM/synthetic.py",
+        "agentome/records/numerical-qualification.json"
+      ],
+      "evidence": "Local catalog and saved qualification record inspected; no new execution or result revalidation.",
+      "entry_type": "method",
+      "summary": "Fixed RBF kernel learns normalized BSM training prices; reports extrapolation and bound violations.",
+      "input_signature": "Grouped pricing parameters and synthetic reference prices with training-only normalization.",
+      "output_signature": "A contract-family price approximation or declared derivative output.",
+      "fitting_kind": "Not separately recorded; inspect the source contract.",
+      "inference_kind": "Not separately recorded; inspect the source contract.",
+      "local_readiness": "runnable_synthetic",
+      "local_readiness_basis": "Local catalog and saved qualification record inspected; no new execution or result revalidation.",
+      "references": [
+        {
+          "title": "Inherited registry reference",
+          "url": "https://scikit-learn.org/stable/modules/kernel_ridge.html",
+          "status": "inherited_not_rechecked",
+          "accessed": null,
+          "supports": "Inherited primary/reference link from the local catalog; not individually revalidated in this website revision."
+        }
+      ],
+      "artifact": {
+        "status": "not_registered",
+        "parameter_count": null,
+        "checkpoint_bytes": null,
+        "license": null
+      },
+      "limitation": "Local vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.",
+      "markdown_path": "markdown/rbf-surrogate.md",
+      "html_path": "html/cards/rbf-surrogate.html",
+      "source_sha256": "bf42760a91200beb46640988a5d1ddf56de1b8edb7efeff9fff68e7d752eef5c",
+      "body_markdown": "# RBF kernel pricing surrogate\n\n## Method scope\n\nFixed RBF kernel learns normalized BSM training prices; reports extrapolation and bound violations.\n\n## Inputs\n\nGrouped pricing parameters and synthetic reference prices with training-only normalization.\n\n## Outputs\n\nA contract-family price approximation or declared derivative output.\n\n## Fitting and inference\n\n{\n  \"fitting\": \"Not separately recorded; inspect the source contract.\",\n  \"inference\": \"Not separately recorded; inspect the source contract.\"\n}\n\n## Evaluation and limitations\n\nLocal vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.\n\n## References and evidence\n\n[\n  {\n    \"title\": \"Inherited registry reference\",\n    \"url\": \"https://scikit-learn.org/stable/modules/kernel_ridge.html\",\n    \"status\": \"inherited_not_rechecked\",\n    \"accessed\": null,\n    \"supports\": \"Inherited primary/reference link from the local catalog; not individually revalidated in this website revision.\"\n  }\n]"
+    },
+    {
+      "id": "neural-pricer",
+      "name": "Neural-network pricing",
+      "family": "surrogates",
+      "tasks": [
+        "european_pricing"
+      ],
+      "description": "Neural approximation of declared reference prices; no trained neural weights supplied.",
+      "source_url": "https://arxiv.org/abs/1809.09647",
+      "readiness": "catalogue_only",
+      "local_recipe": "",
+      "pretrained_weights": false,
+      "qualified_for_live_trading": false,
+      "origin": "Existing Agentome catalog",
+      "source_review": "Inherited primary/reference link from the local catalog; not individually revalidated in this website revision.",
+      "inputs": "Grouped pricing parameters and synthetic reference prices with training-only normalization.",
+      "outputs": "A contract-family price approximation or declared derivative output.",
+      "evaluation": "Hold matched contracts/groups together; evaluate prices, Greeks, parity/bounds and changed regimes independently.",
+      "limitations": "Local vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.",
+      "local_sources": [
+        "agentome/LQM/catalog.json",
+        "agentome/LQM/ALGORITHMS.md"
+      ],
+      "evidence": "Method reference only. No locally executable adapter or saved result is implied.",
+      "entry_type": "method",
+      "summary": "Neural approximation of declared reference prices; no trained neural weights supplied.",
+      "input_signature": "Grouped pricing parameters and synthetic reference prices with training-only normalization.",
+      "output_signature": "A contract-family price approximation or declared derivative output.",
+      "fitting_kind": "Not separately recorded; inspect the source contract.",
+      "inference_kind": "Not separately recorded; inspect the source contract.",
+      "local_readiness": "catalogue_only",
+      "local_readiness_basis": "Method reference only. No locally executable adapter or saved result is implied.",
+      "references": [
+        {
+          "title": "Inherited registry reference",
+          "url": "https://arxiv.org/abs/1809.09647",
+          "status": "inherited_not_rechecked",
+          "accessed": null,
+          "supports": "Inherited primary/reference link from the local catalog; not individually revalidated in this website revision."
+        }
+      ],
+      "artifact": {
+        "status": "not_registered",
+        "parameter_count": null,
+        "checkpoint_bytes": null,
+        "license": null
+      },
+      "limitation": "Local vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.",
+      "markdown_path": "markdown/neural-pricer.md",
+      "html_path": "html/cards/neural-pricer.html",
+      "source_sha256": "89aa2daca19e2186e49e690c6470961f0886536f1a51af7e044e4c1a518c2b19",
+      "body_markdown": "# Neural-network pricing\n\n## Method scope\n\nNeural approximation of declared reference prices; no trained neural weights supplied.\n\n## Inputs\n\nGrouped pricing parameters and synthetic reference prices with training-only normalization.\n\n## Outputs\n\nA contract-family price approximation or declared derivative output.\n\n## Fitting and inference\n\n{\n  \"fitting\": \"Not separately recorded; inspect the source contract.\",\n  \"inference\": \"Not separately recorded; inspect the source contract.\"\n}\n\n## Evaluation and limitations\n\nLocal vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.\n\n## References and evidence\n\n[\n  {\n    \"title\": \"Inherited registry reference\",\n    \"url\": \"https://arxiv.org/abs/1809.09647\",\n    \"status\": \"inherited_not_rechecked\",\n    \"accessed\": null,\n    \"supports\": \"Inherited primary/reference link from the local catalog; not individually revalidated in this website revision.\"\n  }\n]"
+    },
+    {
+      "id": "heston",
+      "name": "Heston stochastic volatility",
+      "family": "volatility",
+      "tasks": [
+        "european_pricing"
+      ],
+      "description": "Stochastic-variance pricing and calibration; no Heston adapter or surface calibration supplied.",
+      "source_url": "https://doi.org/10.1093/rfs/6.2.327",
+      "readiness": "catalogue_only",
+      "local_recipe": "",
+      "pretrained_weights": false,
+      "qualified_for_live_trading": false,
+      "origin": "Existing Agentome catalog",
+      "source_review": "Inherited primary/reference link from the local catalog; not individually revalidated in this website revision.",
+      "inputs": "Contract-compatible risk-neutral variance/local-volatility/jump parameters or a calibration dataset and constraints.",
+      "outputs": "A model-dependent option price, implied surface or sensitivities.",
+      "evaluation": "Check numerical error, calibration identifiability and out-of-snapshot Greeks; no local fitted adapter is implied.",
+      "limitations": "Local vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.",
+      "local_sources": [
+        "agentome/LQM/catalog.json",
+        "agentome/LQM/ALGORITHMS.md"
+      ],
+      "evidence": "Method reference only. No locally executable adapter or saved result is implied.",
+      "entry_type": "method",
+      "summary": "Stochastic-variance pricing and calibration; no Heston adapter or surface calibration supplied.",
+      "input_signature": "Contract-compatible risk-neutral variance/local-volatility/jump parameters or a calibration dataset and constraints.",
+      "output_signature": "A model-dependent option price, implied surface or sensitivities.",
+      "fitting_kind": "Not separately recorded; inspect the source contract.",
+      "inference_kind": "Not separately recorded; inspect the source contract.",
+      "local_readiness": "catalogue_only",
+      "local_readiness_basis": "Method reference only. No locally executable adapter or saved result is implied.",
+      "references": [
+        {
+          "title": "Inherited registry reference",
+          "url": "https://doi.org/10.1093/rfs/6.2.327",
+          "status": "inherited_not_rechecked",
+          "accessed": null,
+          "supports": "Inherited primary/reference link from the local catalog; not individually revalidated in this website revision."
+        }
+      ],
+      "artifact": {
+        "status": "not_registered",
+        "parameter_count": null,
+        "checkpoint_bytes": null,
+        "license": null
+      },
+      "limitation": "Local vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.",
+      "markdown_path": "markdown/heston.md",
+      "html_path": "html/cards/heston.html",
+      "source_sha256": "e2fd0e121de847a409a1b9ba3d4c59784b03fe721924561cccdcb3d9f866588a",
+      "body_markdown": "# Heston stochastic volatility\n\n## Method scope\n\nStochastic-variance pricing and calibration; no Heston adapter or surface calibration supplied.\n\n## Inputs\n\nContract-compatible risk-neutral variance/local-volatility/jump parameters or a calibration dataset and constraints.\n\n## Outputs\n\nA model-dependent option price, implied surface or sensitivities.\n\n## Fitting and inference\n\n{\n  \"fitting\": \"Not separately recorded; inspect the source contract.\",\n  \"inference\": \"Not separately recorded; inspect the source contract.\"\n}\n\n## Evaluation and limitations\n\nLocal vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.\n\n## References and evidence\n\n[\n  {\n    \"title\": \"Inherited registry reference\",\n    \"url\": \"https://doi.org/10.1093/rfs/6.2.327\",\n    \"status\": \"inherited_not_rechecked\",\n    \"accessed\": null,\n    \"supports\": \"Inherited primary/reference link from the local catalog; not individually revalidated in this website revision.\"\n  }\n]"
+    },
+    {
+      "id": "sabr",
+      "name": "SABR smile approximation",
+      "family": "volatility",
+      "tasks": [
+        "european_pricing"
+      ],
+      "description": "Volatility-smile parameterization with declared approximation domain and calibration.",
+      "source_url": "https://doi.org/10.1002/wilm.1005",
+      "readiness": "catalogue_only",
+      "local_recipe": "",
+      "pretrained_weights": false,
+      "qualified_for_live_trading": false,
+      "origin": "Existing Agentome catalog",
+      "source_review": "Inherited primary/reference link from the local catalog; not individually revalidated in this website revision.",
+      "inputs": "Contract-compatible risk-neutral variance/local-volatility/jump parameters or a calibration dataset and constraints.",
+      "outputs": "A model-dependent option price, implied surface or sensitivities.",
+      "evaluation": "Check numerical error, calibration identifiability and out-of-snapshot Greeks; no local fitted adapter is implied.",
+      "limitations": "Local vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.",
+      "local_sources": [
+        "agentome/LQM/catalog.json",
+        "agentome/LQM/ALGORITHMS.md"
+      ],
+      "evidence": "Method reference only. No locally executable adapter or saved result is implied.",
+      "entry_type": "method",
+      "summary": "Volatility-smile parameterization with declared approximation domain and calibration.",
+      "input_signature": "Contract-compatible risk-neutral variance/local-volatility/jump parameters or a calibration dataset and constraints.",
+      "output_signature": "A model-dependent option price, implied surface or sensitivities.",
+      "fitting_kind": "Not separately recorded; inspect the source contract.",
+      "inference_kind": "Not separately recorded; inspect the source contract.",
+      "local_readiness": "catalogue_only",
+      "local_readiness_basis": "Method reference only. No locally executable adapter or saved result is implied.",
+      "references": [
+        {
+          "title": "Inherited registry reference",
+          "url": "https://doi.org/10.1002/wilm.1005",
+          "status": "inherited_not_rechecked",
+          "accessed": null,
+          "supports": "Inherited primary/reference link from the local catalog; not individually revalidated in this website revision."
+        }
+      ],
+      "artifact": {
+        "status": "not_registered",
+        "parameter_count": null,
+        "checkpoint_bytes": null,
+        "license": null
+      },
+      "limitation": "Local vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.",
+      "markdown_path": "markdown/sabr.md",
+      "html_path": "html/cards/sabr.html",
+      "source_sha256": "f1731dce338418287946497896ffbceecc0bdc7331d5e163bc1fd56cd61f040f",
+      "body_markdown": "# SABR smile approximation\n\n## Method scope\n\nVolatility-smile parameterization with declared approximation domain and calibration.\n\n## Inputs\n\nContract-compatible risk-neutral variance/local-volatility/jump parameters or a calibration dataset and constraints.\n\n## Outputs\n\nA model-dependent option price, implied surface or sensitivities.\n\n## Fitting and inference\n\n{\n  \"fitting\": \"Not separately recorded; inspect the source contract.\",\n  \"inference\": \"Not separately recorded; inspect the source contract.\"\n}\n\n## Evaluation and limitations\n\nLocal vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.\n\n## References and evidence\n\n[\n  {\n    \"title\": \"Inherited registry reference\",\n    \"url\": \"https://doi.org/10.1002/wilm.1005\",\n    \"status\": \"inherited_not_rechecked\",\n    \"accessed\": null,\n    \"supports\": \"Inherited primary/reference link from the local catalog; not individually revalidated in this website revision.\"\n  }\n]"
+    },
+    {
+      "id": "dupire",
+      "name": "Dupire local volatility",
+      "family": "volatility",
+      "tasks": [
+        "european_pricing"
+      ],
+      "description": "Requires a smooth arbitrage-aware option surface and derivatives; no market surface provided.",
+      "source_url": "https://github.com/lballabio/QuantLib/tree/master/ql/models",
+      "readiness": "catalogue_only",
+      "local_recipe": "",
+      "pretrained_weights": false,
+      "qualified_for_live_trading": false,
+      "origin": "Existing Agentome catalog",
+      "source_review": "Inherited primary/reference link from the local catalog; not individually revalidated in this website revision.",
+      "inputs": "Contract-compatible risk-neutral variance/local-volatility/jump parameters or a calibration dataset and constraints.",
+      "outputs": "A model-dependent option price, implied surface or sensitivities.",
+      "evaluation": "Check numerical error, calibration identifiability and out-of-snapshot Greeks; no local fitted adapter is implied.",
+      "limitations": "Local vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.",
+      "local_sources": [
+        "agentome/LQM/catalog.json",
+        "agentome/LQM/ALGORITHMS.md"
+      ],
+      "evidence": "Method reference only. No locally executable adapter or saved result is implied.",
+      "entry_type": "method",
+      "summary": "Requires a smooth arbitrage-aware option surface and derivatives; no market surface provided.",
+      "input_signature": "Contract-compatible risk-neutral variance/local-volatility/jump parameters or a calibration dataset and constraints.",
+      "output_signature": "A model-dependent option price, implied surface or sensitivities.",
+      "fitting_kind": "Not separately recorded; inspect the source contract.",
+      "inference_kind": "Not separately recorded; inspect the source contract.",
+      "local_readiness": "catalogue_only",
+      "local_readiness_basis": "Method reference only. No locally executable adapter or saved result is implied.",
+      "references": [
+        {
+          "title": "Inherited registry reference",
+          "url": "https://github.com/lballabio/QuantLib/tree/master/ql/models",
+          "status": "inherited_not_rechecked",
+          "accessed": null,
+          "supports": "Inherited primary/reference link from the local catalog; not individually revalidated in this website revision."
+        }
+      ],
+      "artifact": {
+        "status": "not_registered",
+        "parameter_count": null,
+        "checkpoint_bytes": null,
+        "license": null
+      },
+      "limitation": "Local vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.",
+      "markdown_path": "markdown/dupire.md",
+      "html_path": "html/cards/dupire.html",
+      "source_sha256": "cd7156220db8bb911c4858464294d605aa0b9c80957f56a99eeb46aaa4f01836",
+      "body_markdown": "# Dupire local volatility\n\n## Method scope\n\nRequires a smooth arbitrage-aware option surface and derivatives; no market surface provided.\n\n## Inputs\n\nContract-compatible risk-neutral variance/local-volatility/jump parameters or a calibration dataset and constraints.\n\n## Outputs\n\nA model-dependent option price, implied surface or sensitivities.\n\n## Fitting and inference\n\n{\n  \"fitting\": \"Not separately recorded; inspect the source contract.\",\n  \"inference\": \"Not separately recorded; inspect the source contract.\"\n}\n\n## Evaluation and limitations\n\nLocal vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.\n\n## References and evidence\n\n[\n  {\n    \"title\": \"Inherited registry reference\",\n    \"url\": \"https://github.com/lballabio/QuantLib/tree/master/ql/models\",\n    \"status\": \"inherited_not_rechecked\",\n    \"accessed\": null,\n    \"supports\": \"Inherited primary/reference link from the local catalog; not individually revalidated in this website revision.\"\n  }\n]"
+    },
+    {
+      "id": "merton-jumps",
+      "name": "Merton jump diffusion",
+      "family": "volatility",
+      "tasks": [
+        "european_pricing"
+      ],
+      "description": "Jump-diffusion valuation with separately calibrated jump parameters.",
+      "source_url": "https://doi.org/10.1016/0304-405X(76)90022-2",
+      "readiness": "catalogue_only",
+      "local_recipe": "",
+      "pretrained_weights": false,
+      "qualified_for_live_trading": false,
+      "origin": "Existing Agentome catalog",
+      "source_review": "Inherited primary/reference link from the local catalog; not individually revalidated in this website revision.",
+      "inputs": "Contract-compatible risk-neutral variance/local-volatility/jump parameters or a calibration dataset and constraints.",
+      "outputs": "A model-dependent option price, implied surface or sensitivities.",
+      "evaluation": "Check numerical error, calibration identifiability and out-of-snapshot Greeks; no local fitted adapter is implied.",
+      "limitations": "Local vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.",
+      "local_sources": [
+        "agentome/LQM/catalog.json",
+        "agentome/LQM/ALGORITHMS.md"
+      ],
+      "evidence": "Method reference only. No locally executable adapter or saved result is implied.",
+      "entry_type": "method",
+      "summary": "Jump-diffusion valuation with separately calibrated jump parameters.",
+      "input_signature": "Contract-compatible risk-neutral variance/local-volatility/jump parameters or a calibration dataset and constraints.",
+      "output_signature": "A model-dependent option price, implied surface or sensitivities.",
+      "fitting_kind": "Not separately recorded; inspect the source contract.",
+      "inference_kind": "Not separately recorded; inspect the source contract.",
+      "local_readiness": "catalogue_only",
+      "local_readiness_basis": "Method reference only. No locally executable adapter or saved result is implied.",
+      "references": [
+        {
+          "title": "Inherited registry reference",
+          "url": "https://doi.org/10.1016/0304-405X(76)90022-2",
+          "status": "inherited_not_rechecked",
+          "accessed": null,
+          "supports": "Inherited primary/reference link from the local catalog; not individually revalidated in this website revision."
+        }
+      ],
+      "artifact": {
+        "status": "not_registered",
+        "parameter_count": null,
+        "checkpoint_bytes": null,
+        "license": null
+      },
+      "limitation": "Local vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.",
+      "markdown_path": "markdown/merton-jumps.md",
+      "html_path": "html/cards/merton-jumps.html",
+      "source_sha256": "5888f0ee85e4c50f26a02558301445c34c87f7291cad58ac65de85b355feba30",
+      "body_markdown": "# Merton jump diffusion\n\n## Method scope\n\nJump-diffusion valuation with separately calibrated jump parameters.\n\n## Inputs\n\nContract-compatible risk-neutral variance/local-volatility/jump parameters or a calibration dataset and constraints.\n\n## Outputs\n\nA model-dependent option price, implied surface or sensitivities.\n\n## Fitting and inference\n\n{\n  \"fitting\": \"Not separately recorded; inspect the source contract.\",\n  \"inference\": \"Not separately recorded; inspect the source contract.\"\n}\n\n## Evaluation and limitations\n\nLocal vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.\n\n## References and evidence\n\n[\n  {\n    \"title\": \"Inherited registry reference\",\n    \"url\": \"https://doi.org/10.1016/0304-405X(76)90022-2\",\n    \"status\": \"inherited_not_rechecked\",\n    \"accessed\": null,\n    \"supports\": \"Inherited primary/reference link from the local catalog; not individually revalidated in this website revision.\"\n  }\n]"
+    },
+    {
+      "id": "variance-gamma",
+      "name": "Variance Gamma pricing",
+      "family": "volatility",
+      "tasks": [
+        "european_pricing"
+      ],
+      "description": "Non-Gaussian return model requiring its own parameter and calibration assumptions.",
+      "source_url": "https://github.com/lballabio/QuantLib/tree/master/ql/experimental/variancegamma",
+      "readiness": "catalogue_only",
+      "local_recipe": "",
+      "pretrained_weights": false,
+      "qualified_for_live_trading": false,
+      "origin": "Existing Agentome catalog",
+      "source_review": "Inherited primary/reference link from the local catalog; not individually revalidated in this website revision.",
+      "inputs": "Contract-compatible risk-neutral variance/local-volatility/jump parameters or a calibration dataset and constraints.",
+      "outputs": "A model-dependent option price, implied surface or sensitivities.",
+      "evaluation": "Check numerical error, calibration identifiability and out-of-snapshot Greeks; no local fitted adapter is implied.",
+      "limitations": "Local vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.",
+      "local_sources": [
+        "agentome/LQM/catalog.json",
+        "agentome/LQM/ALGORITHMS.md"
+      ],
+      "evidence": "Method reference only. No locally executable adapter or saved result is implied.",
+      "entry_type": "method",
+      "summary": "Non-Gaussian return model requiring its own parameter and calibration assumptions.",
+      "input_signature": "Contract-compatible risk-neutral variance/local-volatility/jump parameters or a calibration dataset and constraints.",
+      "output_signature": "A model-dependent option price, implied surface or sensitivities.",
+      "fitting_kind": "Not separately recorded; inspect the source contract.",
+      "inference_kind": "Not separately recorded; inspect the source contract.",
+      "local_readiness": "catalogue_only",
+      "local_readiness_basis": "Method reference only. No locally executable adapter or saved result is implied.",
+      "references": [
+        {
+          "title": "Inherited registry reference",
+          "url": "https://github.com/lballabio/QuantLib/tree/master/ql/experimental/variancegamma",
+          "status": "inherited_not_rechecked",
+          "accessed": null,
+          "supports": "Inherited primary/reference link from the local catalog; not individually revalidated in this website revision."
+        }
+      ],
+      "artifact": {
+        "status": "not_registered",
+        "parameter_count": null,
+        "checkpoint_bytes": null,
+        "license": null
+      },
+      "limitation": "Local vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.",
+      "markdown_path": "markdown/variance-gamma.md",
+      "html_path": "html/cards/variance-gamma.html",
+      "source_sha256": "afd50cead0fc4344a4ffd5384348c26e6bcc4d3b4b0e97e97223faa9c5d06d14",
+      "body_markdown": "# Variance Gamma pricing\n\n## Method scope\n\nNon-Gaussian return model requiring its own parameter and calibration assumptions.\n\n## Inputs\n\nContract-compatible risk-neutral variance/local-volatility/jump parameters or a calibration dataset and constraints.\n\n## Outputs\n\nA model-dependent option price, implied surface or sensitivities.\n\n## Fitting and inference\n\n{\n  \"fitting\": \"Not separately recorded; inspect the source contract.\",\n  \"inference\": \"Not separately recorded; inspect the source contract.\"\n}\n\n## Evaluation and limitations\n\nLocal vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.\n\n## References and evidence\n\n[\n  {\n    \"title\": \"Inherited registry reference\",\n    \"url\": \"https://github.com/lballabio/QuantLib/tree/master/ql/experimental/variancegamma\",\n    \"status\": \"inherited_not_rechecked\",\n    \"accessed\": null,\n    \"supports\": \"Inherited primary/reference link from the local catalog; not individually revalidated in this website revision.\"\n  }\n]"
+    },
+    {
+      "id": "finite-difference",
+      "name": "Finite-difference option PDE",
+      "family": "pde",
+      "tasks": [
+        "american_pricing"
+      ],
+      "description": "Grid/boundary/obstacle discretization for early exercise; convergence checks required.",
+      "source_url": "https://github.com/lballabio/QuantLib/tree/master/ql/pricingengines/vanilla",
+      "readiness": "catalogue_only",
+      "local_recipe": "",
+      "pretrained_weights": false,
+      "qualified_for_live_trading": false,
+      "origin": "Existing Agentome catalog",
+      "source_review": "Inherited primary/reference link from the local catalog; not individually revalidated in this website revision.",
+      "inputs": "A pricing PDE, terminal payoff, domain, boundaries and discretization or BSDE formulation.",
+      "outputs": "An approximate price field or initial value under the declared model.",
+      "evaluation": "Compare time/space/domain refinement, independent terminal samples and contract-specific reference identities.",
+      "limitations": "Local vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.",
+      "local_sources": [
+        "agentome/LQM/catalog.json",
+        "agentome/LQM/ALGORITHMS.md"
+      ],
+      "evidence": "Method reference only. No locally executable adapter or saved result is implied.",
+      "entry_type": "method",
+      "summary": "Grid/boundary/obstacle discretization for early exercise; convergence checks required.",
+      "input_signature": "A pricing PDE, terminal payoff, domain, boundaries and discretization or BSDE formulation.",
+      "output_signature": "An approximate price field or initial value under the declared model.",
+      "fitting_kind": "Not separately recorded; inspect the source contract.",
+      "inference_kind": "Not separately recorded; inspect the source contract.",
+      "local_readiness": "catalogue_only",
+      "local_readiness_basis": "Method reference only. No locally executable adapter or saved result is implied.",
+      "references": [
+        {
+          "title": "Inherited registry reference",
+          "url": "https://github.com/lballabio/QuantLib/tree/master/ql/pricingengines/vanilla",
+          "status": "inherited_not_rechecked",
+          "accessed": null,
+          "supports": "Inherited primary/reference link from the local catalog; not individually revalidated in this website revision."
+        }
+      ],
+      "artifact": {
+        "status": "not_registered",
+        "parameter_count": null,
+        "checkpoint_bytes": null,
+        "license": null
+      },
+      "limitation": "Local vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.",
+      "markdown_path": "markdown/finite-difference.md",
+      "html_path": "html/cards/finite-difference.html",
+      "source_sha256": "9b8278ac51302fbcfa3ac1baae05a4ef14bc2407bd89aad0a17934bfde7ef0b6",
+      "body_markdown": "# Finite-difference option PDE\n\n## Method scope\n\nGrid/boundary/obstacle discretization for early exercise; convergence checks required.\n\n## Inputs\n\nA pricing PDE, terminal payoff, domain, boundaries and discretization or BSDE formulation.\n\n## Outputs\n\nAn approximate price field or initial value under the declared model.\n\n## Fitting and inference\n\n{\n  \"fitting\": \"Not separately recorded; inspect the source contract.\",\n  \"inference\": \"Not separately recorded; inspect the source contract.\"\n}\n\n## Evaluation and limitations\n\nLocal vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.\n\n## References and evidence\n\n[\n  {\n    \"title\": \"Inherited registry reference\",\n    \"url\": \"https://github.com/lballabio/QuantLib/tree/master/ql/pricingengines/vanilla\",\n    \"status\": \"inherited_not_rechecked\",\n    \"accessed\": null,\n    \"supports\": \"Inherited primary/reference link from the local catalog; not individually revalidated in this website revision.\"\n  }\n]"
+    },
+    {
+      "id": "deep-bsde",
+      "name": "Deep BSDE solver",
+      "family": "pde",
+      "tasks": [
+        "european_pricing"
+      ],
+      "description": "Neural BSDE approximation needs a specified stochastic model and numerical convergence study.",
+      "source_url": "https://arxiv.org/abs/1706.04702",
+      "readiness": "catalogue_only",
+      "local_recipe": "",
+      "pretrained_weights": false,
+      "qualified_for_live_trading": false,
+      "origin": "Existing Agentome catalog",
+      "source_review": "Inherited primary/reference link from the local catalog; not individually revalidated in this website revision.",
+      "inputs": "A pricing PDE, terminal payoff, domain, boundaries and discretization or BSDE formulation.",
+      "outputs": "An approximate price field or initial value under the declared model.",
+      "evaluation": "Compare time/space/domain refinement, independent terminal samples and contract-specific reference identities.",
+      "limitations": "Local vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.",
+      "local_sources": [
+        "agentome/LQM/catalog.json",
+        "agentome/LQM/ALGORITHMS.md"
+      ],
+      "evidence": "Method reference only. No locally executable adapter or saved result is implied.",
+      "entry_type": "method",
+      "summary": "Neural BSDE approximation needs a specified stochastic model and numerical convergence study.",
+      "input_signature": "A pricing PDE, terminal payoff, domain, boundaries and discretization or BSDE formulation.",
+      "output_signature": "An approximate price field or initial value under the declared model.",
+      "fitting_kind": "Not separately recorded; inspect the source contract.",
+      "inference_kind": "Not separately recorded; inspect the source contract.",
+      "local_readiness": "catalogue_only",
+      "local_readiness_basis": "Method reference only. No locally executable adapter or saved result is implied.",
+      "references": [
+        {
+          "title": "Inherited registry reference",
+          "url": "https://arxiv.org/abs/1706.04702",
+          "status": "inherited_not_rechecked",
+          "accessed": null,
+          "supports": "Inherited primary/reference link from the local catalog; not individually revalidated in this website revision."
+        }
+      ],
+      "artifact": {
+        "status": "not_registered",
+        "parameter_count": null,
+        "checkpoint_bytes": null,
+        "license": null
+      },
+      "limitation": "Local vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.",
+      "markdown_path": "markdown/deep-bsde.md",
+      "html_path": "html/cards/deep-bsde.html",
+      "source_sha256": "9ce97949fe7b27adadaac648d22f89fa498466ad706c8a7934024a700870e212",
+      "body_markdown": "# Deep BSDE solver\n\n## Method scope\n\nNeural BSDE approximation needs a specified stochastic model and numerical convergence study.\n\n## Inputs\n\nA pricing PDE, terminal payoff, domain, boundaries and discretization or BSDE formulation.\n\n## Outputs\n\nAn approximate price field or initial value under the declared model.\n\n## Fitting and inference\n\n{\n  \"fitting\": \"Not separately recorded; inspect the source contract.\",\n  \"inference\": \"Not separately recorded; inspect the source contract.\"\n}\n\n## Evaluation and limitations\n\nLocal vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence.\n\n## References and evidence\n\n[\n  {\n    \"title\": \"Inherited registry reference\",\n    \"url\": \"https://arxiv.org/abs/1706.04702\",\n    \"status\": \"inherited_not_rechecked\",\n    \"accessed\": null,\n    \"supports\": \"Inherited primary/reference link from the local catalog; not individually revalidated in this website revision.\"\n  }\n]"
+    },
+    {
+      "id": "deep-hedging",
+      "name": "Deep Hedging",
+      "short": "Deep Hedging",
+      "family": "simulation",
+      "entry_type": "hedging_method",
+      "summary": "Learned derivative-hedging policy under specified transaction costs and risk preferences.",
+      "input_signature": "Derivative payoff, tradable instruments, market paths, constraints and friction/risk model.",
+      "output_signature": "Dynamic hedge policy and hedged profit/loss distribution.",
+      "fit_procedure": "Optimize the chosen convex risk/loss objective on simulated or empirically specified training paths.",
+      "inference_procedure": "Apply the fixed policy only to observations available at each rebalance date.",
+      "evaluation": "Hold out paths/regimes; compare delta and simple cost-aware hedges using matched costs and risk budgets.",
+      "limitation": "A hedge objective is not automatically a risk-neutral price; simulation results are not live trading evidence.",
+      "architecture": "Neural policies trained across a pathwise hedging objective.",
+      "objective": "Optimize the chosen convex risk/loss objective on simulated or empirically specified training paths.",
+      "tasks": [
+        "transaction-cost-aware derivative hedging"
+      ],
+      "modalities": [
+        "simulated market paths",
+        "portfolio and cost state"
+      ],
+      "application_scope": "Learned derivative-hedging policy under specified transaction costs and risk preferences.",
+      "references": [
+        {
+          "title": "Deep Hedging",
+          "url": "https://arxiv.org/abs/1802.03042",
+          "publication_type": "preprint",
+          "year": 2018,
+          "venue": "Author manuscript",
+          "authors": "Bühler, Gonon, Teichmann and Wood",
+          "supports": "Risk-based hedging with market frictions; separate hedge optimization from risk-neutral pricing.",
+          "review_basis": "Primary publisher/author abstract or official model documentation inspected; no local replication.",
+          "accessed": "2026-12-06",
+          "review_origin": "Studio primary-literature review",
+          "status": "web_reviewed"
+        }
+      ],
+      "local_readiness": "literature_only",
+      "local_readiness_basis": "Cited primary-source metadata/abstracts and author documentation reviewed; no local training, inference, replication or validation performed.",
+      "card_version": "1.0",
+      "updated": "2026-12-06",
+      "artifact": {
+        "status": "not_registered",
+        "uri": null,
+        "sha256": null,
+        "parameter_count": null,
+        "checkpoint_bytes": null,
+        "license": null
+      },
+      "pretrained_weights": null,
+      "qualified_for_live_trading": null,
+      "literature_review": {
+        "scope": "Learned derivative-hedging policy under specified transaction costs and risk preferences.",
+        "architecture": "Neural policies trained across a pathwise hedging objective.",
+        "external_availability": "Primary research manuscript; implementation and market assumptions must be specified.",
+        "evaluation_protocol": "Hold out paths/regimes; compare delta and simple cost-aware hedges using matched costs and risk budgets.",
+        "limitations": "A hedge objective is not automatically a risk-neutral price; simulation results are not live trading evidence.",
+        "local_validation": "Not performed. In progress describes the Studio concept card, not the maturity of the external publication or model.",
+        "classification_basis": "Learned stopping or hedge-policy method; distinct from an analytical pricing model and from a trading recommendation.",
+        "evaluation_basis": "Studio-recommended independent checks; the cited publication describes its own experiments. No local replication or validation was performed.",
+        "reviewed": "2026-12-06",
+        "provenance": "Studio-authored literature card; not imported from the standalone subject registry."
+      }
+    },
+    {
+      "id": "deep-optimal-stopping",
+      "name": "Deep Optimal Stopping",
+      "short": "Deep Optimal Stopping",
+      "family": "simulation",
+      "entry_type": "stopping_method",
+      "summary": "Neural stopping-policy method for simulated finite-exercise valuation problems.",
+      "input_signature": "Simulated state paths, exercise grid, payoff and discount convention.",
+      "output_signature": "Stopping policy and an independently estimated policy value.",
+      "fit_procedure": "Fit exercise/stopping decisions using training Monte Carlo samples.",
+      "inference_procedure": "Freeze the learned policy before independent valuation paths.",
+      "evaluation": "Compare stopping values on independent paths; report confidence intervals and lower/upper bounds when available.",
+      "limitation": "A fitted policy value is not an exact American price; discretized exercise and simulation model errors remain.",
+      "architecture": "Neural decision rules for optimal stopping over a finite time grid.",
+      "objective": "Fit exercise/stopping decisions using training Monte Carlo samples.",
+      "tasks": [
+        "optimal stopping",
+        "American-style option valuation"
+      ],
+      "modalities": [
+        "simulated state trajectories",
+        "payoff function"
+      ],
+      "application_scope": "Neural stopping-policy method for simulated finite-exercise valuation problems.",
+      "references": [
+        {
+          "title": "Deep Optimal Stopping",
+          "url": "https://www.jmlr.org/papers/v20/18-232.html",
+          "publication_type": "peer_reviewed",
+          "year": 2019,
+          "venue": "JMLR",
+          "authors": "Becker, Cheridito and Jentzen",
+          "supports": "Learning stopping policies from Monte Carlo paths for finite-exercise problems.",
+          "review_basis": "Primary publisher/author abstract or official model documentation inspected; no local replication.",
+          "accessed": "2026-12-06",
+          "review_origin": "Studio primary-literature review",
+          "status": "web_reviewed"
+        }
+      ],
+      "local_readiness": "literature_only",
+      "local_readiness_basis": "Cited primary-source metadata/abstracts and author documentation reviewed; no local training, inference, replication or validation performed.",
+      "card_version": "1.0",
+      "updated": "2026-12-06",
+      "artifact": {
+        "status": "not_registered",
+        "uri": null,
+        "sha256": null,
+        "parameter_count": null,
+        "checkpoint_bytes": null,
+        "license": null
+      },
+      "pretrained_weights": null,
+      "qualified_for_live_trading": null,
+      "literature_review": {
+        "scope": "Neural stopping-policy method for simulated finite-exercise valuation problems.",
+        "architecture": "Neural decision rules for optimal stopping over a finite time grid.",
+        "external_availability": "Published method; no local pricing run or trained policy is registered.",
+        "evaluation_protocol": "Compare stopping values on independent paths; report confidence intervals and lower/upper bounds when available.",
+        "limitations": "A fitted policy value is not an exact American price; discretized exercise and simulation model errors remain.",
+        "local_validation": "Not performed. In progress describes the Studio concept card, not the maturity of the external publication or model.",
+        "classification_basis": "Learned stopping or hedge-policy method; distinct from an analytical pricing model and from a trading recommendation.",
+        "evaluation_basis": "Studio-recommended independent checks; the cited publication describes its own experiments. No local replication or validation was performed.",
+        "reviewed": "2026-12-06",
+        "provenance": "Studio-authored literature card; not imported from the standalone subject registry."
+      }
+    }
+  ],
+  "literature_reviewed": "2026-12-06",
+  "studio_selection": {
+    "policy": "Research-method selection; notebooks, local projects, examples and duplicate implementation configurations are excluded.",
+    "source_registry_sha256": "7764d053324cdd2a0cd6a3ad687f0ed160aa127045dbd9c4c5f6d0562872aa7b",
+    "selected_models": 18,
+    "reviewed": "2026-12-06"
+  }
+}

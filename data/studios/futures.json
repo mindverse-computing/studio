@@ -1,0 +1,309 @@
+{
+  "reference_reviews": {},
+  "sources": [
+    {
+      "title": "Technical-indicator definitions — TA-Lib",
+      "url": "https://ta-lib.org/functions/",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Classification and method identity; no local replication or readiness promotion."
+    },
+    {
+      "title": "Conditional volatility models — arch",
+      "url": "https://bashtage.github.io/arch/univariate/univariate_volatility_modeling.html",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Classification and method identity; no local replication or readiness promotion."
+    },
+    {
+      "title": "Time-series methods — statsmodels",
+      "url": "https://www.statsmodels.org/stable/tsa.html",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Classification and method identity; no local replication or readiness promotion."
+    },
+    {
+      "title": "Statistical and machine learning methods — scikit-learn",
+      "url": "https://scikit-learn.org/stable/supervised_learning.html",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Classification and method identity; no local replication or readiness promotion."
+    },
+    {
+      "title": "Time-series momentum — Moskowitz, Ooi and Pedersen",
+      "url": "https://pages.stern.nyu.edu/~lpederse/papers/TimeSeriesMomentum.pdf",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Published method identity and task; no local replication claim."
+    }
+  ],
+  "research": [
+    {
+      "id": "pnl",
+      "title": "Calculating Futures Contract Profit or Loss",
+      "publisher": "CME Group",
+      "url": "https://www.cmegroup.com/education/courses/introduction-to-futures/calculating-futures-contract-profit-or-loss",
+      "supports": "Explains how contract size, tick size, price movement and position size determine futures P&L.",
+      "limitation": "An accounting example does not specify local fills, fees, margin, expiry handling or executable liquidity.",
+      "reviewed": "2026-12-04",
+      "status": "primary_page_reviewed",
+      "method": "Primary landing page/documentation read via web research; not full-paper replication or a release audit."
+    },
+    {
+      "id": "curve",
+      "title": "What is Contango and Backwardation",
+      "publisher": "CME Group",
+      "url": "https://www.cmegroup.com/education/courses/introduction-to-ferrous-metals/what-is-contango-and-backwardation",
+      "supports": "Explains forward-curve structure and the roles of storage, financing and convenience yield.",
+      "limitation": "Curve shape is not a guaranteed return signal; instrument-specific chains and roll transactions remain necessary.",
+      "reviewed": "2026-12-04",
+      "status": "primary_page_reviewed",
+      "method": "Primary landing page/documentation read via web research; not full-paper replication or a release audit."
+    },
+    {
+      "id": "gym",
+      "title": "ABIDES-Gym: Gym Environments for Multi-Agent Discrete Event Simulation and Application to Financial Markets",
+      "publisher": "Amrouni et al. · arXiv:2110.14771",
+      "url": "https://arxiv.org/abs/2110.14771",
+      "supports": "Describes discrete-event simulation wrappers and benchmark investor/execution-agent environments.",
+      "limitation": "Supports execution-environment research, not the existence or qualification of a local futures SAC/PPO adapter.",
+      "reviewed": "2026-12-04",
+      "status": "primary_page_reviewed",
+      "method": "Primary landing page/documentation read via web research; not full-paper replication or a release audit."
+    },
+    {
+      "id": "split",
+      "title": "TimeSeriesSplit",
+      "publisher": "scikit-learn project",
+      "url": "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html",
+      "supports": "Documents ordered time-series cross-validation and an optional train/test gap.",
+      "limitation": "The default splitter assumes equally spaced samples for comparable-duration folds; overlapping targets, sessions and repeated selection need additional design.",
+      "reviewed": "2026-12-04",
+      "status": "primary_page_reviewed",
+      "method": "Primary landing page/documentation read via web research; not full-paper replication or a release audit."
+    },
+    {
+      "id": "cme",
+      "title": "Calculating Fair Value",
+      "publisher": "CME Group",
+      "url": "https://www.cmegroup.com/trading/equity-index/fairvalue.html",
+      "supports": "Stock-index futures fair value links financing and expected dividends to spot and time to expiry.",
+      "limitation": "The page uses simple interest and discrete dividends. Commodity storage, convenience yield, rolls and settlement require separate contracts.",
+      "reviewed": "2026-12-04",
+      "status": "primary_page_reviewed",
+      "method": "Primary landing page/documentation read via web research; not full-paper replication or a release audit."
+    },
+    {
+      "id": "arch",
+      "title": "ARCH Modeling",
+      "publisher": "arch project",
+      "url": "https://arch.readthedocs.io/en/stable/univariate/univariate_volatility_modeling.html",
+      "supports": "Conditional volatility models can separate mean, volatility and innovation-distribution choices.",
+      "limitation": "Documentation illustrates estimation; it does not establish profitable futures signals or local GARCH readiness.",
+      "reviewed": "2026-12-04",
+      "status": "primary_page_reviewed",
+      "method": "Primary landing page/documentation read via web research; not full-paper replication or a release audit."
+    },
+    {
+      "id": "deeplob",
+      "title": "DeepLOB: Deep Convolutional Neural Networks for Limit Order Books",
+      "publisher": "Zhang, Zohren & Roberts · arXiv:1808.03668",
+      "url": "https://arxiv.org/abs/1808.03668",
+      "supports": "A convolutional/recurrent architecture studies cash-equity order-book price-movement prediction.",
+      "limitation": "Transfer to futures, timestamp reconstruction, trading costs and execution are separate experiments.",
+      "reviewed": "2026-12-04",
+      "status": "primary_page_reviewed",
+      "method": "Primary landing page/documentation read via web research; not full-paper replication or a release audit."
+    }
+  ],
+  "resources": [
+    {
+      "title": "Technical-indicator definitions — TA-Lib",
+      "href": "https://ta-lib.org/functions/",
+      "description": "Classification and method identity; no local replication or readiness promotion.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Conditional volatility models — arch",
+      "href": "https://bashtage.github.io/arch/univariate/univariate_volatility_modeling.html",
+      "description": "Classification and method identity; no local replication or readiness promotion.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Time-series methods — statsmodels",
+      "href": "https://www.statsmodels.org/stable/tsa.html",
+      "description": "Classification and method identity; no local replication or readiness promotion.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Statistical and machine learning methods — scikit-learn",
+      "href": "https://scikit-learn.org/stable/supervised_learning.html",
+      "description": "Classification and method identity; no local replication or readiness promotion.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Time-series momentum — Moskowitz, Ooi and Pedersen",
+      "href": "https://pages.stern.nyu.edu/~lpederse/papers/TimeSeriesMomentum.pdf",
+      "description": "Published method identity and task; no local replication claim.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Chronos-2: official model card",
+      "href": "https://huggingface.co/amazon/chronos-2",
+      "description": "Checkpoint and documented inference interface for time-series forecasts.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Chronos-2: A foundation model for multivariate time series forecasting",
+      "href": "https://arxiv.org/abs/2610.41956",
+      "description": "Zero-shot multivariate forecasting and covariate modeling; not a financial profit claim.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Chronos-2: From Univariate to Universal Forecasting",
+      "href": "https://arxiv.org/abs/2510.15821v1",
+      "description": "Original 2025 release report; grouped cross-series attention and covariate-informed forecasting.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "TimesFM: official model repository and release notes",
+      "href": "https://github.com/google-research/timesfm/blob/master/README.md",
+      "description": "Version 3.0 checkpoints and distinction between code license and restricted self-hosted weight terms.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "TimesFM-3: A zero-shot foundation model for multivariate forecasting",
+      "href": "https://www.research.google/blog/timesfm-3-a-zero-shot-foundation-model-for-multivariate-forecasting/",
+      "description": "Native multivariate/covariate forecasting and one-pass quantile predictions.",
+      "kind": "Research paper or official method documentation"
+    }
+  ],
+  "config": {},
+  "use_cases": [
+    {
+      "name": "Does the signal survive execution?",
+      "question": "Does a causal trend recipe improve on flat and long-only after identical costs?",
+      "scope": "Timestamped OHLC, session boundaries, contract multiplier and executed-side cost units.",
+      "checks": [
+        "Use next-open fills; freeze validation choices; reconcile reversals, flattening, net/gross P&L and cost stress."
+      ],
+      "entries": [
+        {
+          "id": "ema-cross",
+          "role": "unspecified_method",
+          "fit": "Fixed causal fast/slow EMA direction, with next-bar execution.",
+          "limit": "The local generator uses MES/MGC/MBT synthetic bars. New commodities, overnight positions, rolls, margin and fills need separate adapters."
+        },
+        {
+          "id": "donchian-breakout",
+          "role": "unspecified_method",
+          "fit": "Compare close with the previous twenty highs/lows, excluding the current bar.",
+          "limit": "The local generator uses MES/MGC/MBT synthetic bars. New commodities, overnight positions, rolls, margin and fills need separate adapters."
+        },
+        {
+          "id": "ridge-return",
+          "role": "unspecified_method",
+          "fit": "Train-only scaled causal features predict next open-to-close return; fixed position threshold.",
+          "limit": "The local generator uses MES/MGC/MBT synthetic bars. New commodities, overnight positions, rolls, margin and fills need separate adapters."
+        }
+      ]
+    },
+    {
+      "name": "Forecast uncertainty before direction",
+      "question": "Does a conditional volatility model improve risk calibration across regimes?",
+      "scope": "Past-only returns with declared percent/decimal convention and forecast horizon.",
+      "checks": [
+        "Compare training-only variance baselines; inspect residuals, tail coverage and rolling calibration."
+      ],
+      "entries": [
+        {
+          "id": "garch",
+          "role": "unspecified_method",
+          "fit": "Conditional volatility model; a volatility forecast is not itself a profitable direction strategy.",
+          "limit": "The local generator uses MES/MGC/MBT synthetic bars. New commodities, overnight positions, rolls, margin and fills need separate adapters."
+        },
+        {
+          "id": "atr-trend",
+          "role": "unspecified_method",
+          "fit": "Gate EMA direction using a training-only median ATR threshold.",
+          "limit": "The local generator uses MES/MGC/MBT synthetic bars. New commodities, overnight positions, rolls, margin and fills need separate adapters."
+        }
+      ]
+    },
+    {
+      "name": "A policy with an accounting contract",
+      "question": "Can a learned execution policy reduce shortfall within position and time constraints?",
+      "scope": "State/action definitions, participation limits, inventory, latency and a calibrated fill simulator.",
+      "checks": [
+        "Compare fixed execution schedules; include terminal inventory penalties, fees and stress on simulator parameters."
+      ],
+      "entries": [
+        {
+          "id": "ppo",
+          "role": "unspecified_method",
+          "fit": "Policy optimization requires a credible execution environment and independent evaluation.",
+          "limit": "The local generator uses MES/MGC/MBT synthetic bars. New commodities, overnight positions, rolls, margin and fills need separate adapters."
+        }
+      ]
+    },
+    {
+      "name": "Selection without hindsight",
+      "question": "How stable is a selected recipe under validation and regime changes?",
+      "scope": "Chronological train/validation/test boundaries and a complete record of tried settings.",
+      "checks": [
+        "Choose on validation only; retain the untouched test; report all controls, turnover and sensitivity rather than a best-only curve."
+      ],
+      "entries": [
+        {
+          "id": "momentum",
+          "role": "unspecified_method",
+          "fit": "Sign of trailing eight-bar log price movement; fixed horizon.",
+          "limit": "The local generator uses MES/MGC/MBT synthetic bars. New commodities, overnight positions, rolls, margin and fills need separate adapters."
+        },
+        {
+          "id": "rsi-reversion",
+          "role": "unspecified_method",
+          "fit": "Fixed rolling-mean gain/loss oscillator; local variant, not Wilder smoothing parity.",
+          "limit": "The local generator uses MES/MGC/MBT synthetic bars. New commodities, overnight positions, rolls, margin and fills need separate adapters."
+        },
+        {
+          "id": "logistic-direction",
+          "role": "unspecified_method",
+          "fit": "Train-only binary next-bar direction model; fixed 0.55/0.45 entry bands.",
+          "limit": "The local generator uses MES/MGC/MBT synthetic bars. New commodities, overnight positions, rolls, margin and fills need separate adapters."
+        }
+      ]
+    },
+    {
+      "id": "foundation-forecasts",
+      "name": "Pretrained forecaster evaluation",
+      "question": "Do current foundation forecasters beat simple controls on the held-out financial task?",
+      "scope": "As-of data and rolling-origin forecasting; no live execution.",
+      "checks": [
+        "Exclude future covariate leakage.",
+        "Test point error and interval calibration.",
+        "Separate forecast skill from cost-adjusted strategy returns."
+      ],
+      "limitation": "General-purpose forecasting performance does not establish trading profitability.",
+      "entries": [
+        {
+          "id": "chronos-2",
+          "role": "Grouped multivariate quantile forecasting baseline",
+          "fit": "As-of time series with frequency, missingness and genuinely known historical/future covariates.",
+          "limit": "General forecasting benchmarks do not establish return predictability, causal mechanisms or profitable trading."
+        },
+        {
+          "id": "timesfm-3",
+          "role": "Single-pass multivariate forecasting baseline",
+          "fit": "As-of time series with frequency, missingness and genuinely known historical/future covariates.",
+          "limit": "General forecasting benchmarks do not establish return predictability, causal mechanisms or profitable trading."
+        }
+      ]
+    }
+  ],
+  "context": {
+    "lpm": "Causal signals, contract accounting, volatility, term structure and execution research."
+  },
+  "studio_path": "D-Finance/Futures/studio/index.html",
+  "studio_sha256": "023fe64755716f1b19e63c9306eeda335c844dce6998b328a948e6f017d80f8e"
+}

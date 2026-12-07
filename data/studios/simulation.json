@@ -1,0 +1,492 @@
+{
+  "reference_reviews": {
+    "reviewed": "2026-12-04",
+    "scope": "Every current external citation has retrieved primary-source identity and high-level scope review. Not a full-text implementation audit or scientific reproduction.",
+    "sources": {
+      "https://arxiv.org/abs/1304.3061": {
+        "title": "A variational eigenvalue solver on a quantum processor",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1304.3061",
+        "fragment_present": null,
+        "note": "Primary variational eigensolver record; variational estimates require an ansatz, measured objective and classical optimization. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper",
+        "retrieval_sha256": "1975167e74ff52f23f5cc27a3885001d57a0279354c714aa791f1c5073009f33"
+      },
+      "https://arxiv.org/abs/1603.02940": {
+        "title": "Quantum algorithms for Gibbs sampling and hitting-time estimation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1603.02940",
+        "fragment_present": null,
+        "note": "Primary Gibbs-preparation research context; does not certify the local finite diagonal purification as a reproduction of the paper algorithm. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper",
+        "retrieval_sha256": "0da7ce854150113b4f9afcd5e20f8e69c17d4a24e80b8023c1570304b71bfe11"
+      },
+      "https://arxiv.org/abs/1606.02685": {
+        "title": "Optimal Hamiltonian Simulation by Quantum Signal Processing",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1606.02685",
+        "fragment_present": null,
+        "note": "Primary quantum signal processing Hamiltonian-simulation record; phase synthesis and polynomial error budgets matter. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper",
+        "retrieval_sha256": "cfddc482aba9306901e0fe9fc6d964345b991fe34c72eacfb723b795f3aed00c"
+      },
+      "https://arxiv.org/abs/1610.06546": {
+        "title": "Hamiltonian Simulation by Qubitization",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1610.06546",
+        "fragment_present": null,
+        "note": "Primary Hamiltonian qubitization framework; controlled access, normalization and synthesis overhead are part of the contract. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper",
+        "retrieval_sha256": "720b11be01387099063046bd6c0a3039f82840e8221e2e2d590815e8be160c44"
+      },
+      "https://arxiv.org/abs/1806.01838": {
+        "title": "Quantum singular value transformation and beyond: exponential improvements for quantum matrix arithmetics",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1806.01838",
+        "fragment_present": null,
+        "note": "Primary singular-value-transformation framework, block encodings and polynomial matrix transformations; not an installed fault-tolerant implementation. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper",
+        "retrieval_sha256": "7da62a7975a44f9dc023d783ce61eb2a22f43afeec7c0b60833a9ee06bc5fea5"
+      },
+      "https://arxiv.org/abs/1811.08017": {
+        "title": "A random compiler for fast Hamiltonian simulation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1811.08017",
+        "fragment_present": null,
+        "note": "Primary randomized Hamiltonian-simulation compiler record; stochastic channel error and a single realization error require distinct interpretation. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper",
+        "retrieval_sha256": "e0e141f608c9d10bd9fcfc98d83ec64593d2444e5caf4fd35ce3cde41cc4b40c"
+      },
+      "https://arxiv.org/abs/1812.08767": {
+        "title": "Theory of variational quantum simulation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1812.08767",
+        "fragment_present": null,
+        "note": "Primary variational simulation theory; tangent-space conditioning and ansatz bias are separate from sampling error. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper",
+        "retrieval_sha256": "dd5a3dc6ba0017d9c3e84d90ef8c4f8b98014201dda474eb00953df1ca45831c"
+      },
+      "https://arxiv.org/abs/1901.07653": {
+        "title": "Determining eigenstates and thermal states on a quantum computer using quantum imaginary time evolution",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1901.07653",
+        "fragment_present": null,
+        "note": "Primary quantum imaginary-time method; locality/domain assumptions and measurement overhead remain explicit. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper",
+        "retrieval_sha256": "0f17013f310dcb738bae926e10640d94922b979bc8fb2962e265c74bb7087e2d"
+      },
+      "https://arxiv.org/abs/1912.08854": {
+        "title": "A Theory of Trotter Error",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1912.08854",
+        "fragment_present": null,
+        "note": "Primary product-formula error analysis; timestep and commutator structure determine approximation error. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper",
+        "retrieval_sha256": "9ae9d2e2642443373f3144285efd8a40d52b70f40a359405139764857b23fe3a"
+      },
+      "https://arxiv.org/abs/2002.08953": {
+        "title": "Predicting Many Properties of a Quantum System from Very Few Measurements",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/2002.08953",
+        "fragment_present": null,
+        "note": "Primary randomized-measurement classical-shadow framework; prediction guarantees depend on observables and measurement ensembles. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper",
+        "retrieval_sha256": "762d4f550e90b6db11e2e9c7eb8ddda667a2234e1fb6545d20c918a3c5526153"
+      },
+      "https://arxiv.org/abs/quant-ph/0208112": {
+        "title": "Creating superpositions that correspond to efficiently integrable probability distributions",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/quant-ph/0208112",
+        "fragment_present": null,
+        "note": "Primary coherent probability-state preparation framework under integrability assumptions; loading arbitrary tables and computing a payoff are additional costs. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper",
+        "retrieval_sha256": "bbe91994bb56be4cf81f03cf2f43d6e18cd5560340048fc99ec9f96ef624c137"
+      },
+      "https://qiskit-community.github.io/qiskit-nature/": {
+        "title": "Qiskit Nature 0.8.0",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://qiskit-community.github.io/qiskit-nature/",
+        "fragment_present": null,
+        "note": "Official second-quantized operator, mapping and electronic/vibrational problem framework; not a local solver or complete-basis validation. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "9552aa01a705dce51808a71275bf8635ec4e2d93e7216baf2b7a6d69f819152f"
+      },
+      "https://qiskit.github.io/qiskit-aer/stubs/qiskit_aer.AerSimulator.html": {
+        "title": "AerSimulator - Qiskit Aer 0.18.4",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://qiskit.github.io/qiskit-aer/stubs/qiskit_aer.AerSimulator.html",
+        "fragment_present": null,
+        "note": "Official classical simulator interfaces and simulation methods; classical execution is not quantum hardware or quantum advantage. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "f1e332fbbb5b8dd09ff45bf18310f21b8d49ca83ed1c8b5259c25360ad8b4bd0"
+      },
+      "https://quantum.cloud.ibm.com/learning/en/courses/fundamentals-of-quantum-algorithms": {
+        "title": "Fundamentals of quantum algorithms — IBM Quantum Learning",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://quantum.cloud.ibm.com/learning/en/courses/fundamentals-of-quantum-algorithms",
+        "fragment_present": null,
+        "note": "Official course on query algorithms, Fourier/phase methods, factoring and search; educational context, not an earliest-priority claim. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "8a4620fd6144ec33a2d09ecfb7b297414b363f797bd65dcd81c49176848f084c"
+      },
+      "https://qutip.readthedocs.io/en/stable/guide/dynamics/dynamics-floquet.html": {
+        "title": "Floquet Formalism — QuTiP 5.3 Documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://qutip.readthedocs.io/en/stable/guide/dynamics/dynamics-floquet.html",
+        "fragment_present": null,
+        "note": "Official periodic-Hamiltonian/Floquet theory and implementation context; closed unitary evolution and Floquet-Markov dynamics are distinct. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "7def5372c108ac9be2132e4c05ff9851fd50e2d780b211ddd79ea639656ea6c9"
+      },
+      "https://qutip.readthedocs.io/en/stable/guide/dynamics/dynamics-master.html": {
+        "title": "Lindblad Master Equation Solver — QuTiP 5.3 Documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://qutip.readthedocs.io/en/stable/guide/dynamics/dynamics-master.html",
+        "fragment_present": null,
+        "note": "Official master-equation dynamics documentation; a classical density-matrix reference is distinct from a quantum circuit implementation. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "677f3484cdeb4e1992070ab1b1d13aef9547944e5b1d27b1891b9658a14eaaa4"
+      }
+    }
+  },
+  "sources": [
+    {
+      "title": "Quantum dynamics and channel methods — QuTiP",
+      "url": "https://qutip.readthedocs.io/en/stable/guide/guide.html",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Classification and method identity; no local replication or readiness promotion."
+    },
+    {
+      "title": "Quantum singular value transformation — Gilyén et al.",
+      "url": "https://arxiv.org/abs/1806.01838",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Classification and method identity; no local replication or readiness promotion."
+    }
+  ],
+  "research": [],
+  "resources": [
+    {
+      "title": "Quantum dynamics and channel methods — QuTiP",
+      "href": "https://qutip.readthedocs.io/en/stable/guide/guide.html",
+      "description": "Classification and method identity; no local replication or readiness promotion.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Quantum singular value transformation — Gilyén et al.",
+      "href": "https://arxiv.org/abs/1806.01838",
+      "description": "Classification and method identity; no local replication or readiness promotion.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "A random compiler for fast Hamiltonian simulation",
+      "href": "https://arxiv.org/abs/1811.08017",
+      "description": "Randomized Hamiltonian simulation with coefficient-proportional sampling and channel-error accounting.",
+      "kind": "Research paper or official method documentation"
+    }
+  ],
+  "config": {},
+  "use_cases": [
+    {
+      "name": "Physical targets and encodings",
+      "question": "Which finite problem is represented?",
+      "scope": "Physical Hamiltonians and coherently encoded classical processes retain different target and information-access contracts.",
+      "checks": [
+        "Verify mapped spectra, commutators, sectors, units and cutoff convergence.",
+        "Distinguish active-space or finite-lattice errors from simulation errors."
+      ],
+      "entries": [
+        {
+          "id": "bosonic-truncation",
+          "role": "Representation",
+          "fit": "Truncate occupation and encode the selected finite operator.",
+          "limit": "Cutoff convergence and boundary leakage are independent errors."
+        },
+        {
+          "id": "electronic",
+          "role": "Physical model",
+          "fit": "Simulate a selected electronic-structure approximation.",
+          "limit": "Active-space and basis errors are separate from quantum algorithm errors."
+        },
+        {
+          "id": "heisenberg",
+          "role": "Physical model",
+          "fit": "Simulate exchange dynamics with declared term ordering.",
+          "limit": "Conservation, timestep and finite-size checks are required."
+        },
+        {
+          "id": "hubbard",
+          "role": "Physical model",
+          "fit": "Study interacting fermions with explicit mode and sector conventions.",
+          "limit": "Small mapped dimers do not validate larger-lattice behavior."
+        },
+        {
+          "id": "jordan-wigner",
+          "role": "Representation",
+          "fit": "Encode occupation and parity strings on qubits.",
+          "limit": "String length and selected particle sectors affect circuit resources."
+        },
+        {
+          "id": "parity-mapping",
+          "role": "Representation",
+          "fit": "Use symmetry information to reduce a represented problem.",
+          "limit": "An incorrect sector can remove the target state or observable."
+        },
+        {
+          "id": "pauli-hamiltonian",
+          "role": "Representation",
+          "fit": "Represent a finite simulation target as weighted Pauli terms.",
+          "limit": "Mapping conventions, truncation and offsets need independent verification."
+        },
+        {
+          "id": "tfim",
+          "role": "Physical model",
+          "fit": "Study noncommuting spin dynamics with a controlled Hamiltonian split.",
+          "limit": "A small finite chain does not establish a thermodynamic phase transition."
+        },
+        {
+          "id": "vibrational",
+          "role": "Physical model",
+          "fit": "Explore bosonic molecular degrees of freedom under a finite cutoff.",
+          "limit": "Occupation cutoff and coordinate/potential approximations need convergence checks."
+        }
+      ]
+    },
+    {
+      "name": "Closed and periodically driven evolution",
+      "question": "Which approximation fits the time and error budget?",
+      "scope": "Product formulas, ordered periodic drives and oracle-based constructions have different approximation and resource contracts.",
+      "checks": [
+        "Compare small exact propagators and refine timestep/polynomial degree.",
+        "Include preparation, oracle synthesis, compiled gates and observable costs."
+      ],
+      "entries": [
+        {
+          "id": "floquet-unitary",
+          "role": "Periodic unitary evolution and analysis",
+          "fit": "Compose a complete drive period and analyze its repeated unitary action.",
+          "limit": "A static average need not equal the period propagator; closed periodic evolution does not imply dissipation or a Floquet-Markov model."
+        },
+        {
+          "id": "lcu",
+          "role": "Primitive",
+          "fit": "Combine operator components coherently.",
+          "limit": "Normalization, ancillas and amplification cannot be omitted."
+        },
+        {
+          "id": "lie-trotter",
+          "role": "Algorithm",
+          "fit": "Alternate exponentials of Hamiltonian components.",
+          "limit": "Noncommutation causes timestep error; hardware compilation adds different error."
+        },
+        {
+          "id": "qdrift",
+          "role": "Randomized simulation compiler",
+          "fit": "Sample Hamiltonian terms by coefficient magnitude to construct a randomized simulation circuit.",
+          "limit": "An expected-channel guarantee is not an identical error guarantee for each seed; compare realization variability and complete costs."
+        },
+        {
+          "id": "qsp",
+          "role": "Algorithm",
+          "fit": "Implement spectral evolution with quantum signal processing.",
+          "limit": "Polynomial truncation, phase synthesis and oracle costs must share an error budget."
+        },
+        {
+          "id": "qsvt",
+          "role": "Algorithm",
+          "fit": "Use polynomial matrix processing within simulation algorithms.",
+          "limit": "Required oracle structure and approximation interval must be explicit."
+        },
+        {
+          "id": "qubitization",
+          "role": "Algorithm",
+          "fit": "Use a structured walk and signal processing for time evolution.",
+          "limit": "Asymptotic query complexity does not equal a physical runtime estimate."
+        },
+        {
+          "id": "suzuki",
+          "role": "Algorithm",
+          "fit": "Use symmetric compositions to reduce selected splitting error.",
+          "limit": "More factors may increase hardware noise even when ideal splitting error decreases."
+        }
+      ]
+    },
+    {
+      "name": "State preparation and variational dynamics",
+      "question": "Can the chosen manifold follow the target state?",
+      "scope": "Heralded spectral filtering, variational real time and imaginary-time algorithms are distinct; account for acceptance, ansatz and sampling costs.",
+      "checks": [
+        "Track residuals, norm, conserved quantities and independent energies/observables.",
+        "Separate ansatz bias, tangent-metric conditioning and finite-shot uncertainty."
+      ],
+      "entries": [
+        {
+          "id": "qite",
+          "role": "Algorithm",
+          "fit": "Approximate nonunitary updates through state-dependent unitary operations.",
+          "limit": "Domain size, locality assumptions and measurement overhead can grow."
+        },
+        {
+          "id": "thermal-purification",
+          "role": "Heralded finite thermal-state preparation",
+          "fit": "Prepare a finite Gibbs purification through an explicitly normalized spectral filter and postselection.",
+          "limit": "The local diagonal example uses a known spectrum; it is neither QITE nor a scalable noncommuting Gibbs-sampler reproduction."
+        },
+        {
+          "id": "var-imaginary-time",
+          "role": "Algorithm",
+          "fit": "Project normalized imaginary-time dynamics into an ansatz.",
+          "limit": "Imaginary time is not physical unitary real-time evolution."
+        },
+        {
+          "id": "var-real-time",
+          "role": "Algorithm",
+          "fit": "Project Schrödinger dynamics into a variational manifold.",
+          "limit": "Ill-conditioned metric estimates and limited ansatz capacity cause distinct errors."
+        },
+        {
+          "id": "vqe",
+          "role": "Algorithm",
+          "fit": "Prepare a low-energy state for a later simulation task.",
+          "limit": "Low energy does not automatically imply high fidelity when gaps are small."
+        }
+      ]
+    },
+    {
+      "name": "Spectroscopy and open dynamics",
+      "question": "What observation and environment define the experiment?",
+      "scope": "State spectra, correlators and dissipative channels require explicit access and dynamics.",
+      "checks": [
+        "Check complex conventions, trace, positivity, channel completeness and uncertainty.",
+        "Do not interpret classical master-equation propagation as an executed quantum channel circuit."
+      ],
+      "entries": [
+        {
+          "id": "classical-shadows",
+          "role": "Estimator",
+          "fit": "Reuse suitable measurement data for many prediction targets.",
+          "limit": "Sample complexity depends on shadow norms and measurement choices."
+        },
+        {
+          "id": "hadamard-correlator",
+          "role": "Estimator",
+          "fit": "Use interference to estimate matrix elements of time-evolved operators.",
+          "limit": "Operator decomposition, real/imaginary conventions and shot costs matter."
+        },
+        {
+          "id": "kraus",
+          "role": "Representation",
+          "fit": "Represent an open-system step by operator sums.",
+          "limit": "Trace preservation alone is not a device calibration or Markovian assumption."
+        },
+        {
+          "id": "lindblad",
+          "role": "Classical reference",
+          "fit": "Integrate a declared Markovian master equation as a small-system reference.",
+          "limit": "This is classical propagation; it is not the local project's central quantum circuit."
+        },
+        {
+          "id": "qpe",
+          "role": "Algorithm",
+          "fit": "Resolve spectral information through coherent phase estimation.",
+          "limit": "Long coherent evolution and poor overlap can dominate the experiment."
+        },
+        {
+          "id": "stinespring",
+          "role": "Representation",
+          "fit": "Realize a channel through unitary system-environment evolution.",
+          "limit": "A finite dilation must match the target channel and environment reset assumptions."
+        }
+      ]
+    },
+    {
+      "name": "Classical references and error budgets",
+      "question": "What independently bounds the observed discrepancy?",
+      "scope": "Finite exact and compressed classical references are controls, not quantum hardware.",
+      "checks": [
+        "Test timestep, truncation, sampling and floating-point sensitivity independently.",
+        "Classify each error component; preserve observed negative results."
+      ],
+      "entries": [
+        {
+          "id": "density-matrix",
+          "role": "Classical reference",
+          "fit": "Propagate finite noisy quantum channels classically.",
+          "limit": "Memory grows as 4 to the n; a synthetic noise model is not observed device noise."
+        },
+        {
+          "id": "mps-simulator",
+          "role": "Classical reference",
+          "fit": "Simulate circuits with a matrix-product-state backend.",
+          "limit": "Entanglement and truncation determine accuracy/cost; this is a control, not a standalone local quantum project."
+        },
+        {
+          "id": "stabilizer",
+          "role": "Classical reference",
+          "fit": "Exploit restricted gate structure for a classical reference.",
+          "limit": "Generic non-Clifford dynamics are outside the efficient basic stabilizer regime."
+        },
+        {
+          "id": "statevector",
+          "role": "Classical reference",
+          "fit": "Compute a small ideal circuit for independent comparison.",
+          "limit": "Storage grows exponentially and physical noise is not present unless modeled."
+        }
+      ]
+    }
+  ],
+  "context": {
+    "lpm": "Encodings, preparation, dynamics and observables with complete error budgets."
+  },
+  "studio_path": "B-Quantum-AI/Simulation/studio/index.html",
+  "studio_sha256": "8f04f6030b88dda3f6e7827b9f2e5217f79a923193abf8e150999a6e3c9bbcff"
+}

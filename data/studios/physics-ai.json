@@ -1,0 +1,393 @@
+{
+  "reference_reviews": {},
+  "sources": [
+    {
+      "title": "Physics-informed neural networks — Raissi et al.",
+      "url": "https://arxiv.org/abs/1711.10561",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Classification and method identity; no local replication or readiness promotion."
+    },
+    {
+      "title": "Neural operators — author documentation",
+      "url": "https://neuraloperator.github.io/dev/theory_guide/neural_operators.html",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Classification and method identity; no local replication or readiness promotion."
+    },
+    {
+      "title": "Statistical and machine learning methods — scikit-learn",
+      "url": "https://scikit-learn.org/stable/supervised_learning.html",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Classification and method identity; no local replication or readiness promotion."
+    }
+  ],
+  "research": [],
+  "resources": [
+    {
+      "title": "Physics-informed neural networks — Raissi et al.",
+      "href": "https://arxiv.org/abs/1711.10561",
+      "description": "Classification and method identity; no local replication or readiness promotion.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Neural operators — author documentation",
+      "href": "https://neuraloperator.github.io/dev/theory_guide/neural_operators.html",
+      "description": "Classification and method identity; no local replication or readiness promotion.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Statistical and machine learning methods — scikit-learn",
+      "href": "https://scikit-learn.org/stable/supervised_learning.html",
+      "description": "Classification and method identity; no local replication or readiness promotion.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Learning nonlinear operators via DeepONet based on the universal approximation theorem of operators",
+      "href": "https://www.nature.com/articles/s42256-021-00302-5",
+      "description": "Branch/trunk operator architecture; approximation results and empirical task scope.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Fourier Neural Operator for Parametric Partial Differential Equations",
+      "href": "https://arxiv.org/abs/2010.08895",
+      "description": "Spectral-kernel neural operator for parametric function-to-function maps.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Physics-informed neural networks: A deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations",
+      "href": "https://www.sciencedirect.com/science/article/pii/S0021999118307125",
+      "description": "Residual-based forward/inverse neural PDE fitting; original method identity, not a guarantee of solver accuracy.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Walrus: A Cross-Domain Foundation Model for Continuum Dynamics",
+      "href": "https://proceedings.mlr.press/v306/mccabe26a.html",
+      "description": "Cross-domain continuum transformer, mixed dimensionality and rollout-stabilization methods.",
+      "kind": "Research paper or official method documentation"
+    }
+  ],
+  "config": {},
+  "use_cases": [
+    {
+      "name": "Build a differentiable baseline",
+      "question": "How does a tensor program become a checkable physical prediction?",
+      "scope": "Choose coordinates, representation, smoothness and a baseline before optimizing performance.",
+      "checks": [
+        "Check the actual Jacobian/parameter sensitivity, not only a training-loss curve.",
+        "Count data generation, setup, fitting and query costs separately."
+      ],
+      "entries": [
+        {
+          "id": "mlp",
+          "role": "network_architecture",
+          "fit": "Map coordinates and optional physical parameters to scalar/vector fields through affine layers and smooth nonlinearities.",
+          "limit": "Spectral bias, conditioning and unconstrained physical behavior remain. Approximation capacity does not guarantee optimization success or out-of-distribution accuracy."
+        },
+        {
+          "id": "fourier-features",
+          "role": "representation",
+          "fit": "Embed coordinates in sine/cosine features before an MLP to tune representational frequency content.",
+          "limit": "High frequencies can create aliasing, oscillatory extrapolation and large derivative scales. No local implementation of this named variant was established by this card."
+        },
+        {
+          "id": "siren",
+          "role": "network_architecture",
+          "fit": "Represent continuous signals and their derivatives using periodic activations and a frequency-aware initialization.",
+          "limit": "Initialization sensitivity, high-order derivative conditioning and finite-domain ambiguity remain; sine activations are not an unconditional PDE solver."
+        },
+        {
+          "id": "resnet",
+          "role": "network_architecture",
+          "fit": "Learn feature corrections through skip-connected blocks as a baseline for grid or latent scientific regression.",
+          "limit": "The original vision architecture does not guarantee stability, conservation or calibrated physical uncertainty in a scientific adaptation."
+        },
+        {
+          "id": "unet",
+          "role": "network_architecture",
+          "fit": "Use multiscale convolutional features and encoder–decoder skips for structured-grid prediction.",
+          "limit": "Regular-grid assumptions, edge artifacts and train-resolution dependence require evaluation; multiscale features alone do not establish operator-level discretization transfer."
+        }
+      ]
+    },
+    {
+      "name": "Solve a constrained physical problem",
+      "question": "How should equations, conditions and observations enter the objective?",
+      "scope": "A PINN parameterizes a finite physical task. A small residual at sampled points is not a field-error certificate.",
+      "checks": [
+        "Check derivatives of the full represented field.",
+        "Test unsampled regions, balances and conditioning alongside residual MSE."
+      ],
+      "entries": [
+        {
+          "id": "vanilla-pinn",
+          "role": "physics_informed_method",
+          "fit": "Fit a coordinate neural field using a differential-equation residual and the declared observations and conditions.",
+          "limit": "A small sampled residual does not establish solution accuracy outside the sampled set, across new PDEs or under ill-conditioning. The local historical experiments support only their specified finite setups."
+        },
+        {
+          "id": "hard-constraint-pinn",
+          "role": "representation",
+          "fit": "Enforce prescribed essential conditions algebraically through the trial representation.",
+          "limit": "Exact boundary satisfaction is not interior accuracy. Nonsmooth distance functions can invalidate required strong derivatives; incompatible prescribed data cannot be repaired merely by writing a transform."
+        },
+        {
+          "id": "vpinn",
+          "role": "physics_informed_method",
+          "fit": "Fit a neural trial field against a finite variational test space and numerical quadrature.",
+          "limit": "A finite test space can miss a large error orthogonal to every selected test. A vanishing training weak residual is not proof of continuum solution accuracy, especially with underintegration or nonsymmetric equations."
+        },
+        {
+          "id": "xpinn",
+          "role": "physics_informed_method",
+          "fit": "Use separately configured neural fields on space-time subdomains with explicit interface coupling.",
+          "limit": "More subdomains do not automatically improve generalization: each region has less data and interfaces add optimization obligations. The local generic constraints chapter is context, not a local XPINN implementation or performance receipt."
+        },
+        {
+          "id": "conservative-pinn",
+          "role": "physics_informed_method",
+          "fit": "Couple decomposed conservation-law models using the appropriate interface flux and state matching.",
+          "limit": "An optimized penalty need not be zero, and local pointwise residuals do not guarantee global conservation. This catalog’s local sources explain balances and interfaces; they do not establish a locally executed cPINN replication."
+        },
+        {
+          "id": "gradient-enhanced-pinn",
+          "role": "physics_informed_method",
+          "fit": "Add coordinate gradients of the PDE residual to the fitting objective.",
+          "limit": "Higher derivatives increase cost and sensitivity to representation or precision. Constant nonzero residuals have zero gradient, and small training derivatives are not a global accuracy certificate."
+        },
+        {
+          "id": "adaptive-residual-pinn",
+          "role": "training_method",
+          "fit": "Change collocation locations using current residual information while retaining independent evaluation.",
+          "limit": "The local one-seed source records uniform dense error 0.78% versus adaptive 7.91%; this is a useful non-win, not a universal ranking. Adaptive training loss values across different sampling distributions are not directly comparable."
+        },
+        {
+          "id": "self-adaptive-pinn",
+          "role": "training_method",
+          "fit": "Learn pointwise penalty weights using the source’s soft-attention minimax mechanism.",
+          "limit": "The local AdaptivePINN guide diagnoses losses and gradient scales but explicitly does not train automatic loss balancing. It is context for this literature method, not a saved SA-PINN result."
+        }
+      ]
+    },
+    {
+      "name": "Learn a family of solution maps",
+      "question": "What changes when the input is a function, grid or tokenized field?",
+      "scope": "Declare training families, discretization, query coordinates, available conditioning and transfer target.",
+      "checks": [
+        "Separate approximation capacity from demonstrated discretization transfer.",
+        "Measure physical observables and full acquisition/training/inference costs."
+      ],
+      "entries": [
+        {
+          "id": "transformer",
+          "role": "network_architecture",
+          "fit": "Mix information among spatial, temporal or parameter tokens with attention under an explicit physical information contract.",
+          "limit": "Quadratic dense attention, positional assumptions and data leakage are important limits. Original language-model evidence is not a scientific solver validation."
+        },
+        {
+          "id": "perceiver-io",
+          "role": "network_architecture",
+          "fit": "Use latent cross-attention to connect flexible input arrays with queried structured outputs.",
+          "limit": "Flexible input/output sizes do not ensure arbitrary sensor sufficiency, geometry generalization or conservation; the latent bottleneck can discard relevant details."
+        },
+        {
+          "id": "galerkin-transformer",
+          "role": "neural_operator",
+          "fit": "Use operator-inspired, non-softmax attention variants for scientific function mapping.",
+          "limit": "Linear contraction can reduce nominal sequence cost but does not guarantee stability, boundary enforcement or general-resolution accuracy."
+        },
+        {
+          "id": "transolver",
+          "role": "neural_operator",
+          "fit": "Aggregate mesh points into learned slices, interact among slice tokens, and return pointwise predictions.",
+          "limit": "Slice compression may lose local structure; claims of linear scaling assume controlled slice count and do not guarantee an end-to-end device speedup."
+        },
+        {
+          "id": "deeponet",
+          "role": "neural_operator",
+          "fit": "Learn maps between sampled input functions and output function values at query coordinates.",
+          "limit": "Sensor aliasing, finite latent rank and distribution shift remain. Approximation theory is not evidence of successful fitting, broad transfer or physical accuracy."
+        },
+        {
+          "id": "fno",
+          "role": "neural_operator",
+          "fit": "Approximate field-to-field maps through learned low-mode spectral kernels and pointwise pathways.",
+          "limit": "Spectral truncation and training-distribution coverage limit predictions. Zero-shot resolution transfer, conservation and speed advantage require matched independent evidence."
+        },
+        {
+          "id": "afno",
+          "role": "network_architecture",
+          "fit": "Mix grid tokens in Fourier space with structured channel maps and frequency shrinkage.",
+          "limit": "Nominal quasi-linear token mixing does not prove accurate physical extrapolation or eliminate data, padding and boundary limitations. No local fitted AFNO artifact was established."
+        },
+        {
+          "id": "pino",
+          "role": "physics_informed_method",
+          "fit": "Train an operator using both function-family data and discretized governing-equation constraints.",
+          "limit": "Residual minimization is not a universal solution certificate. Discrete derivative bias, nonuniqueness, loss imbalance and family coverage remain central limits."
+        },
+        {
+          "id": "uno",
+          "role": "neural_operator",
+          "fit": "Combine multiscale operator layers and skip pathways to learn function-to-function maps.",
+          "limit": "Multiscale compression can lose small-scale information; source-paper benchmark gains do not establish broad local performance or physical correctness."
+        },
+        {
+          "id": "wno",
+          "role": "neural_operator",
+          "fit": "Learn function maps using localized multiscale wavelet-domain processing.",
+          "limit": "Basis/boundary artifacts, training distribution and discarded detail can limit accuracy. Source-paper examples do not establish a local WNO implementation or general scientific advantage."
+        },
+        {
+          "id": "vit",
+          "role": "network_architecture",
+          "fit": "Treat regular-grid patches as tokens for an attention-based scientific baseline.",
+          "limit": "Patch compression and positional assumptions limit transfer; image-pretrained weights do not by themselves certify physical meaning or calibrated uncertainty."
+        }
+      ]
+    },
+    {
+      "name": "Model irregular geometry and interactions",
+      "question": "Which quantities live on points, cells, edges or global state?",
+      "scope": "Geometric calculus, graph representations and learned time advancement have different contracts.",
+      "checks": [
+        "Do not equate a mesh utility with a trained simulator.",
+        "Distinguish fixed-connectivity sensitivities from remeshing/topology changes."
+      ],
+      "entries": [
+        {
+          "id": "gno",
+          "role": "neural_operator",
+          "fit": "Approximate integral-kernel operators through geometry-aware graph aggregation.",
+          "limit": "Learned shared kernels do not automatically guarantee quadrature accuracy, conservation or arbitrary mesh generalization; graph construction can dominate both error and cost."
+        },
+        {
+          "id": "meshgraphnets",
+          "role": "network_architecture",
+          "fit": "Learn mesh-based state or derivative maps with encoded geometry and repeated latent message passing.",
+          "limit": "Finite training geometry, informative supplied discretization features and integration error bound the local evidence. A graph architecture alone does not enforce physical boundary conditions or stability."
+        },
+        {
+          "id": "equivariant-gnn",
+          "role": "network_architecture",
+          "fit": "Construct graph updates with specified Euclidean and permutation transformation laws.",
+          "limit": "Equivariance does not guarantee conservative forces, correct physical laws, stability or data coverage. The local symmetry chapter is conceptual context, not a local implementation of the named EGNN paper."
+        }
+      ]
+    },
+    {
+      "name": "Infer parameters or learn dynamics",
+      "question": "What information identifies the unknown model or evolution law?",
+      "scope": "State observation access, identifiability, model discrepancy and numerical evolution error.",
+      "checks": [
+        "Constraint satisfaction does not establish parameter identifiability.",
+        "Evaluate invariants, stability, uncertainty and out-of-window failures."
+      ],
+      "entries": [
+        {
+          "id": "neural-cde",
+          "role": "neural_dynamics",
+          "fit": "Process irregular observations through latent differential dynamics controlled by an interpolated observation path.",
+          "limit": "A flexible latent path is not an identified physical vector field. Causality, missingness, solver error and irregular-sampling distribution shift require independent evaluation."
+        },
+        {
+          "id": "inverse-pinn",
+          "role": "physics_informed_method",
+          "fit": "Estimate physical coefficients jointly with a neural state from physics and informative observations.",
+          "limit": "Boundary or initial observations may carry zero coefficient sensitivity. Jointly fitting amplitude, source and diffusivity can introduce confounding; a stable optimizer does not prove unique physical identification."
+        },
+        {
+          "id": "weak-form-identification",
+          "role": "system_identification_method",
+          "fit": "Fit a sparse dynamics library using tested integral relations instead of pointwise differentiated data.",
+          "limit": "Integration can reduce the effect of some noise but cannot identify absent library terms or unexcited dynamics. The local discovery chapter is general context; a WSINDy code replication is not established."
+        },
+        {
+          "id": "sindy",
+          "role": "system_identification_method",
+          "fit": "Select a parsimonious dynamical equation from a declared candidate library.",
+          "limit": "If the library excludes a true mechanism, includes strongly correlated features, or observations explore only one narrow orbit, a clean sparse fit can still be wrong. Physical constraints and identifiability require additional evidence."
+        },
+        {
+          "id": "hamiltonian-nn",
+          "role": "structured_neural_dynamics",
+          "fit": "Learn a scalar Hamiltonian and use its canonical skew-gradient dynamics.",
+          "limit": "Continuous-time learned-energy conservation does not ensure exact discrete conservation, physical-energy correctness or correct dynamics outside observed regions. Gradient observations cannot identify a constant energy offset."
+        },
+        {
+          "id": "lagrangian-nn",
+          "role": "structured_neural_dynamics",
+          "fit": "Learn a regular Lagrangian and obtain accelerations through Euler–Lagrange derivatives.",
+          "limit": "A generic piecewise-linear scalar network often has a zero velocity Hessian within regions. Lagrangian structure alone does not identify the physical model, remove gauge freedoms or guarantee numerical conservation."
+        },
+        {
+          "id": "neural-ode",
+          "role": "neural_dynamics",
+          "fit": "Represent a continuous-time state derivative with a neural network and compute outputs using an ODE solver.",
+          "limit": "An expressive neural field can fit sampled observations yet produce unstable or nonidentifiable dynamics between them. Training and inference solver discrepancies, stiffness and numerical sensitivities need their own checks."
+        },
+        {
+          "id": "pod-rom",
+          "role": "reduced_order_method",
+          "fit": "Build a low-dimensional state basis and a projected numerical model as an interpretable baseline.",
+          "limit": "A low-rank basis cannot reconstruct directions it omits. Small training projection error does not certify stable reduced dynamics, accurate rare quantities or geometry transfer. The local POD example is a bounded learned-model baseline."
+        },
+        {
+          "id": "dmd",
+          "role": "system_identification_method",
+          "fit": "Estimate a linear evolution operator from paired snapshots and analyze its modes.",
+          "limit": "A best-fit linear map on measured snapshots need not close the true nonlinear dynamics. Rank deficiency and insufficiently excited states can make extrapolation misleading; DMD modes are not automatically physical eigenmodes."
+        }
+      ]
+    },
+    {
+      "name": "Calibrate and release evidence",
+      "question": "Which claim is supported by this saved result?",
+      "scope": "Separate field error, residual consistency, uncertainty, source binding and runtime qualification.",
+      "checks": [
+        "Pointwise noisy-observation intervals are not simultaneous latent-field guarantees.",
+        "Saved historical receipts are not new notebook or hardware execution."
+      ],
+      "entries": [
+        {
+          "id": "deep-ensembles",
+          "role": "uncertainty_method",
+          "fit": "Compare multiple fitted predictors and evaluate predictive uncertainty under a clearly named target.",
+          "limit": "Disagreement can be small when all members are wrong. A finite ensemble does not automatically establish Bayesian posterior uncertainty."
+        },
+        {
+          "id": "split-conformal",
+          "role": "calibration_method",
+          "fit": "Calibrate a frozen predictor with a finite-sample score order statistic under an exchangeability contract.",
+          "limit": "Ordinary exchangeable marginal coverage is not conditional coverage at every input, adversarial-shift protection or simultaneous field coverage without an appropriate field-level construction."
+        }
+      ]
+    },
+    {
+      "id": "continuum-transfer",
+      "name": "Continuum foundation-model transfer",
+      "question": "Does cross-domain pretraining reduce data needs on the chosen physical system?",
+      "scope": "Compatible continuum fields and independently evaluated rollout tasks.",
+      "checks": [
+        "Use held-out physical cases.",
+        "Count adaptation and inference cost.",
+        "Test long-horizon stability and conserved observables."
+      ],
+      "limitation": "Cross-domain pretraining does not establish universal PDE coverage.",
+      "entries": [
+        {
+          "id": "walrus",
+          "role": "Cross-domain continuum transformer",
+          "fit": "Compatible physical field histories, grid/geometry and rollout conventions.",
+          "limit": "Broad pretraining does not guarantee an arbitrary PDE, resolution or stable long rollout."
+        }
+      ]
+    }
+  ],
+  "context": {
+    "lpm": "Differentiable programming, PINNs, neural operators and checkable scientific workflows."
+  },
+  "studio_path": "A-Physics-AI/studio/index.html",
+  "studio_sha256": "7b150913f7680a397f03e58676f2dce54cb7771d1356464d7f8086ed385d3766"
+}

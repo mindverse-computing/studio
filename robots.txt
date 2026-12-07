@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /studio/
+
+Sitemap: https://www.mindversecomputing.com/studio/sitemap.xml

@@ -1,0 +1,1438 @@
+{
+  "reference_reviews": {
+    "reviewed": "2026-12-04",
+    "scope": "Complete external-reference audit; all current citations source-reviewed, including retrieved public primary-paper copies for BLDA and FBCCA. Publisher endpoint access is recorded separately from full-text source access.",
+    "sources": {
+      "https://brian2.readthedocs.io/en/stable/examples/frompapers.Naud_et_al_2008_adex_firing_patterns.html": {
+        "title": "Example: Naud_et_al_2008_adex_firing_patterns — Brian 2 2.11.0 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://brian2.readthedocs.io/en/stable/examples/frompapers.Naud_et_al_2008_adex_firing_patterns.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://pyriemann.readthedocs.io/en/latest/generated/pyriemann.classification.MDM.html": {
+        "title": "pyriemann.classification.MDM - pyRiemann 0.13.dev",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://pyriemann.readthedocs.io/en/latest/generated/pyriemann.classification.MDM.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://github.com/Altaheri/EEG-ATCNet": {
+        "title": "Altaheri/EEG-ATCNet: Attention temporal convolutional network for EEG-based motor imagery classification",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://github.com/Altaheri/EEG-ATCNet",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://braindecode.org/stable/generated/braindecode.models.ATCNet.html": {
+        "title": "ATCNet — PyTorch EEG Model — Braindecode 2.1.0 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://braindecode.org/stable/generated/braindecode.models.ATCNet.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html": {
+        "title": "LogisticRegression — scikit-learn 1.9.1 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html": {
+        "title": "RandomForestClassifier — scikit-learn 1.9.1 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://scikit-learn.org/stable/modules/generated/sklearn.svm.SVC.html": {
+        "title": "SVC — scikit-learn 1.9.1 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://scikit-learn.org/stable/modules/generated/sklearn.svm.SVC.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://mne.tools/stable/generated/mne.decoding.CSP.html": {
+        "title": "mne.decoding.CSP — MNE 1.13.2 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://mne.tools/stable/generated/mne.decoding.CSP.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://arxiv.org/abs/2101.12037": {
+        "title": "[2101.12037] BENDR: using transformers and a contrastive self-supervised learning task to learn from massive amounts of EEG data",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://arxiv.org/abs/2101.12037",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://braindecode.org/stable/generated/braindecode.models.BENDR.html": {
+        "title": "BENDR — PyTorch EEG Model — Braindecode 2.1.0 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://braindecode.org/stable/generated/braindecode.models.BENDR.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://arxiv.org/abs/2305.10351": {
+        "title": "[2305.10351] BIOT: Cross-data Biosignal Learning in the Wild",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://arxiv.org/abs/2305.10351",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://arxiv.org/abs/2303.05334": {
+        "title": "[2303.05334] Natural scene reconstruction from fMRI signals using generative latent diffusion",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://arxiv.org/abs/2303.05334",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://arxiv.org/abs/2302.14367": {
+        "title": "[2302.14367] BrainBERT: Self-supervised representation learning for intracranial recordings",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://arxiv.org/abs/2302.14367",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://microsoft.github.io/BrainCodes/": {
+        "title": "BrainCodes: A Lightweight EEG Foundation Model over Discrete Neural Codes",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://microsoft.github.io/BrainCodes/",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://arxiv.org/abs/2410.19779": {
+        "title": "[2410.19779] BrainGPT: Unleashing the Potential of EEG Generalist Foundation Model by Autoregressive Pre-training",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://arxiv.org/abs/2410.19779",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://moabb.neurotechx.com/docs/auto_examples/paradigm_examples/plot_cross_subject_ssvep.html": {
+        "title": "Cross-Subject SSVEP — MOABB Documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://moabb.neurotechx.com/docs/auto_examples/paradigm_examples/plot_cross_subject_ssvep.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://arxiv.org/abs/2412.07236": {
+        "title": "[2412.07236] CBraMod: A Criss-Cross Brain Foundation Model for EEG Decoding",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://arxiv.org/abs/2412.07236",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://cebra.ai/docs/index.html": {
+        "title": "Welcome to CEBRA’s documentation! — cebra documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://cebra.ai/docs/index.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://mne.tools/stable/auto_examples/decoding/decoding_csp_eeg.html": {
+        "title": "Motor imagery decoding from EEG data using the Common Spatial Pattern (CSP) — MNE 1.13.2 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://mne.tools/stable/auto_examples/decoding/decoding_csp_eeg.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://arxiv.org/abs/1703.05051": {
+        "title": "[1703.05051] Deep learning with convolutional neural networks for EEG decoding and visualization",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://arxiv.org/abs/1703.05051",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://braindecode.org/stable/generated/braindecode.models.Deep4Net.html": {
+        "title": "Deep4Net — PyTorch EEG Model — Braindecode 2.1.0 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://braindecode.org/stable/generated/braindecode.models.Deep4Net.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://arxiv.org/abs/1910.03193": {
+        "title": "[1910.03193] DeepONet: Learning nonlinear operators for identifying differential equations based on the universal approximation theorem of operators",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://arxiv.org/abs/1910.03193",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://arxiv.org/abs/1703.04046": {
+        "title": "[1703.04046] DeepSleepNet: a Model for Automatic Sleep Stage Scoring based on Raw Single-Channel EEG",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://arxiv.org/abs/1703.04046",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://www.fil.ion.ucl.ac.uk/~wpenny/publications/dcm.pdf": {
+        "title": "Friston, Harrison & Penny, Dynamic causal modelling",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://www.fil.ion.ucl.ac.uk/~wpenny/publications/dcm.pdf",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://github.com/eeyhsong/EEG-Conformer": {
+        "title": "eeyhsong/EEG-Conformer: [TNSRE 23] EEG Transformer 2.0. i. Convolutional Transformer for EEG Decoding. ii. Novel visualization - Class Activation Topography.",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://github.com/eeyhsong/EEG-Conformer",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://braindecode.org/stable/generated/braindecode.models.EEGConformer.html": {
+        "title": "EEGConformer — PyTorch EEG Model — Braindecode 2.1.0 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://braindecode.org/stable/generated/braindecode.models.EEGConformer.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://arxiv.org/abs/1611.08024": {
+        "title": "[1611.08024] EEGNet: A Compact Convolutional Network for EEG-based Brain-Computer Interfaces",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://arxiv.org/abs/1611.08024",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://braindecode.org/stable/generated/braindecode.models.EEGNeX.html": {
+        "title": "EEGNeX — PyTorch EEG Model — Braindecode 2.1.0 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://braindecode.org/stable/generated/braindecode.models.EEGNeX.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://proceedings.neurips.cc/paper_files/paper/2024/hash/4540d267eeec4e5dbd9dae9448f0b739-Abstract-Conference.html": {
+        "title": "EEGPT: Pretrained Transformer for Universal and Reliable Representation of EEG Signals",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/4540d267eeec4e5dbd9dae9448f0b739-Abstract-Conference.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://arxiv.org/abs/2006.00622": {
+        "title": "[2006.00622] EEG-TCNet: An Accurate Temporal Convolutional Network for Embedded Motor-Imagery Brain-Machine Interfaces",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://arxiv.org/abs/2006.00622",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://braindecode.org/stable/generated/braindecode.models.EEGTCNet.html": {
+        "title": "EEGTCNet — PyTorch EEG Model — Braindecode 2.1.0 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://braindecode.org/stable/generated/braindecode.models.EEGTCNet.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://github.com/mnakanishi/trca": {
+        "title": "mnakanishi/trca",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://github.com/mnakanishi/trca",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC4107736/": {
+        "title": "Jirsa et al., On the nature of seizure dynamics",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4107736/",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://scikit-learn.org/stable/modules/generated/sklearn.discriminant_analysis.LinearDiscriminantAnalysis.html": {
+        "title": "LinearDiscriminantAnalysis — scikit-learn 1.9.1 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://scikit-learn.org/stable/modules/generated/sklearn.discriminant_analysis.LinearDiscriminantAnalysis.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://neuronaldynamics.epfl.ch/online/Ch5.S2.html": {
+        "title": "5.2 Exponential Integrate-and-Fire Model | Neuronal Dynamics online book",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://neuronaldynamics.epfl.ch/online/Ch5.S2.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://moabb.neurotechx.com/docs/generated/moabb.pipelines.classification.SSVEP_eCCA.html": {
+        "title": "moabb.pipelines.classification.SSVEP_eCCA — MOABB Documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://moabb.neurotechx.com/docs/generated/moabb.pipelines.classification.SSVEP_eCCA.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://arxiv.org/abs/2104.01233": {
+        "title": "[2104.01233] FBCNet: A Multi-view Convolutional Neural Network for Brain-Computer Interface",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://arxiv.org/abs/2104.01233",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2012.00039/full": {
+        "title": "Ang et al., Filter Bank Common Spatial Pattern Algorithm on BCI Competition IV Datasets 2a and 2b",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2012.00039/full",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://nilearn.github.io/stable/modules/generated/nilearn.glm.first_level.FirstLevelModel.html": {
+        "title": "nilearn.glm.first_level.FirstLevelModel - Nilearn",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://nilearn.github.io/stable/modules/generated/nilearn.glm.first_level.FirstLevelModel.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://models.physiomeproject.org/workspace/fitzhugh_1961/file/b55d5d4140431f1c097c3b6f7a951aaaab0d32a5/fitzhugh_1961.cellml": {
+        "title": "Fitzhugh, 1961 — Physiome Model Repository",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://models.physiomeproject.org/workspace/fitzhugh_1961/file/b55d5d4140431f1c097c3b6f7a951aaaab0d32a5/fitzhugh_1961.cellml",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://mne.tools/mne-nirs/stable/auto_examples/general/plot_14_glm_components.html": {
+        "title": "GLM and Design Matrix Parameters — MNE-NIRS 0.7.1 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://mne.tools/mne-nirs/stable/auto_examples/general/plot_14_glm_components.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://arxiv.org/abs/2010.08895": {
+        "title": "[2010.08895] Fourier Neural Operator for Parametric Partial Differential Equations",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://arxiv.org/abs/2010.08895",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC2712272/": {
+        "title": "Gaussian-Process Factor Analysis for Low-Dimensional Single-Trial Analysis of Neural Population Activity - PMC",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2712272/",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://arxiv.org/abs/1609.02907": {
+        "title": "[1609.02907] Semi-Supervised Classification with Graph Convolutional Networks",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://arxiv.org/abs/1609.02907",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://arxiv.org/abs/1906.01563": {
+        "title": "[1906.01563] Hamiltonian Neural Networks",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://arxiv.org/abs/1906.01563",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://lindermanlab.github.io/ssm-docs/auto_examples/1-Simple-HMM-Demo.html": {
+        "title": "Simple HMM Demo — ssm documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://lindermanlab.github.io/ssm-docs/auto_examples/1-Simple-HMM-Demo.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://brian2.readthedocs.io/en/stable/examples/frompapers.Hindmarsh_Rose_1984.html": {
+        "title": "Example: Hindmarsh_Rose_1984 — Brian 2 2.11.0 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://brian2.readthedocs.io/en/stable/examples/frompapers.Hindmarsh_Rose_1984.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC1392413/": {
+        "title": "A quantitative description of membrane current and its application to conduction and excitation in nerve - PMC",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1392413/",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC346238/": {
+        "title": "Neural networks and physical systems with emergent collective computational abilities - PMC",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC346238/",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://mne.tools/stable/generated/mne.preprocessing.ICA.html": {
+        "title": "mne.preprocessing.ICA — MNE 1.13.2 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://mne.tools/stable/generated/mne.preprocessing.ICA.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://www.nature.com/articles/s41586-023-06377-x": {
+        "title": "A high-performance speech neuroprosthesis | Nature",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://www.nature.com/articles/s41586-023-06377-x?error=cookies_not_supported&code=0221952e-6bdd-40bd-8db0-b5ce70566a15",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://www.izhikevich.org/publications/spikes.htm": {
+        "title": "Izhikevich (2003), Simple Model of Spiking Neurons",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "web_primary_text_extraction",
+        "http_status": null,
+        "raw_error": "Remote end closed connection without response",
+        "final_url": "https://www.izhikevich.org/publications/spikes.htm",
+        "fragment_present": null,
+        "note": "Author publication page retrieved through web extraction; raw urllib connection closed. Publication identity, author and method record reviewed."
+      },
+      "https://link.springer.com/article/10.1007/BF00199471": {
+        "title": "Electroencephalogram and visual evoked potential generation in a mathematical model of coupled cortical columns | Biological Cybernetics | Springer Nature Link",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://link.springer.com/article/10.1007/BF00199471?error=cookies_not_supported&code=83700d99-bc40-4577-b65d-cfba7f63d140",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://proceedings.neurips.cc/paper_files/paper/2002/file/169779d3852b32ce8b1a1724dbf5217d-Paper.pdf": {
+        "title": "Wu et al., Neural Decoding of Cursor Motion Using a Kalman Filter",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://proceedings.neurips.cc/paper_files/paper/2002/file/169779d3852b32ce8b1a1724dbf5217d-Paper.pdf",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://brian2.readthedocs.io/en/2.11.0/examples/coupled_oscillators.html": {
+        "title": "Brian 2 v2.11.0: Kuramoto coupled-oscillator example",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://brian2.readthedocs.io/en/2.11.0/examples/coupled_oscillators.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://github.com/935963004/LaBraM": {
+        "title": "935963004/LaBraM: [ICLR 2024 spotlight] Large Brain Model for Learning Generic Representations with Tremendous EEG Data in BCI",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://github.com/935963004/LaBraM",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://arxiv.org/abs/2405.18765": {
+        "title": "[2405.18765] Large Brain Model for Learning Generic Representations with Tremendous EEG Data in BCI",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://arxiv.org/abs/2405.18765",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://mne.tools/stable/generated/mne.decoding.ReceptiveField.html": {
+        "title": "MNE: lagged receptive-field estimation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://mne.tools/stable/generated/mne.decoding.ReceptiveField.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6380887/": {
+        "title": "Inferring single-trial neural population dynamics using sequential auto-encoders - PMC",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6380887/",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://mne.tools/stable/auto_tutorials/inverse/50_beamformer_lcmv.html": {
+        "title": "Source reconstruction using an LCMV beamformer — MNE 1.13.2 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://mne.tools/stable/auto_tutorials/inverse/50_beamformer_lcmv.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://neuronaldynamics.epfl.ch/online/Ch1.S3.html": {
+        "title": "1.3 Integrate-And-Fire Models | Neuronal Dynamics online book",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://neuronaldynamics.epfl.ch/online/Ch1.S3.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://pyriemann.readthedocs.io/en/latest/generated/pyriemann.tangentspace.TangentSpace.html": {
+        "title": "pyriemann.tangentspace.TangentSpace - pyRiemann 0.13.dev",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://pyriemann.readthedocs.io/en/latest/generated/pyriemann.tangentspace.TangentSpace.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.RidgeClassifier.html": {
+        "title": "RidgeClassifier — scikit-learn 1.9.1 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.RidgeClassifier.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://people.idsia.ch/~juergen/lstm1997-2024head.pdf": {
+        "title": "Hochreiter & Schmidhuber (1997), Long Short-Term Memory — author copy",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://people.idsia.ch/~juergen/lstm1997-2024head.pdf",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://docs.pytorch.org/docs/2.15/generated/torch.nn.LSTM.html": {
+        "title": "LSTM — PyTorch 2.15 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://docs.pytorch.org/docs/2.15/generated/torch.nn.LSTM.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://arxiv.org/abs/2403.11207": {
+        "title": "[2403.11207] MindEye2: Shared-Subject Models Enable fMRI-To-Image With 1 Hour of Data",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://arxiv.org/abs/2403.11207",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://mne.tools/stable/auto_tutorials/inverse/30_mne_dspm_loreta.html": {
+        "title": "Source localization with MNE, dSPM, sLORETA, and eLORETA — MNE 1.13.2 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://mne.tools/stable/auto_tutorials/inverse/30_mne_dspm_loreta.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://brian2.readthedocs.io/en/stable/examples/frompapers.Morris_Lecar_1981.html": {
+        "title": "Example: Morris_Lecar_1981 — Brian 2 2.11.0 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://brian2.readthedocs.io/en/stable/examples/frompapers.Morris_Lecar_1981.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://moabb.neurotechx.com/docs/generated/moabb.pipelines.classification.SSVEP_MsetCCA.html": {
+        "title": "moabb.pipelines.classification.SSVEP_MsetCCA — MOABB Documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://moabb.neurotechx.com/docs/generated/moabb.pipelines.classification.SSVEP_MsetCCA.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://scikit-learn.org/stable/modules/neural_networks_supervised.html": {
+        "title": "scikit-learn: multilayer perceptron classification and regression",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://scikit-learn.org/stable/modules/neural_networks_supervised.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://proceedings.neurips.cc/paper_files/paper/2023/hash/fe51de4e7baf52e743b679e3bdba7905-Abstract-Conference.html": {
+        "title": "Neural Data Transformer 2: Multi-context Pretraining for Neural Spiking Activity",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/fe51de4e7baf52e743b679e3bdba7905-Abstract-Conference.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://proceedings.nips.cc/paper_files/paper/2025/file/a00000e6a2208172700510bcd69d48e9-Paper-Conference.pdf": {
+        "title": "Ye et al., A Generalist Intracortical Motor Decoder (NDT3)",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://proceedings.nips.cc/paper_files/paper/2025/file/a00000e6a2208172700510bcd69d48e9-Paper-Conference.pdf",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://arxiv.org/abs/1806.07366": {
+        "title": "[1806.07366] Neural Ordinary Differential Equations",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://arxiv.org/abs/1806.07366",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://arxiv.org/abs/2409.00101": {
+        "title": "[2409.00101] NeuroLM: A Universal Multi-task Foundation Model for Bridging the Gap between Language and EEG Signals",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://arxiv.org/abs/2409.00101",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://arxiv.org/abs/1711.10561": {
+        "title": "[1711.10561] Physics Informed Deep Learning (Part I): Data-driven Solutions of Nonlinear Partial Differential Equations",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://arxiv.org/abs/1711.10561",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://www.cns.nyu.edu/pub/lcv/paninski04b.pdf": {
+        "title": "Paninski, Maximum likelihood estimation of cascade point-process neural encoding models",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://www.cns.nyu.edu/pub/lcv/paninski04b.pdf",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://stanford.edu/~wandell/data/papers/2007-Dumoulin-NI.pdf": {
+        "title": "Dumoulin & Wandell, Population receptive field estimates in human visual cortex",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "web_primary_text_extraction",
+        "http_status": null,
+        "raw_error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1082)>",
+        "final_url": "https://stanford.edu/~wandell/data/papers/2007-Dumoulin-NI.pdf",
+        "fragment_present": null,
+        "note": "Author-hosted primary paper retrieved through web text extraction (14 pages), including the stimulus-to-pRF/BOLD model. Raw urllib failed certificate-chain verification; no insecure retry was used."
+      },
+      "https://arxiv.org/abs/2310.16046": {
+        "title": "[2310.16046] A Unified, Scalable Framework for Neural Population Decoding",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://arxiv.org/abs/2310.16046",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.PCA.html": {
+        "title": "PCA — scikit-learn 1.9.1 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.PCA.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://arxiv.org/abs/2510.21585": {
+        "title": "[2510.21585] REVE: A Foundation Model for EEG -- Adapting to Any Setup with Large-Scale Pretraining on 25,000 Subjects",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://arxiv.org/abs/2510.21585",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://moabb.neurotechx.com/docs/auto_examples/paradigm_examples/plot_cross_session_motor_imagery.html": {
+        "title": "Cross-Session Motor Imagery — MOABB Documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://moabb.neurotechx.com/docs/auto_examples/paradigm_examples/plot_cross_session_motor_imagery.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://braindecode.org/stable/generated/braindecode.models.ShallowFBCSPNet.html": {
+        "title": "ShallowFBCSPNet — PyTorch EEG Model — Braindecode 2.1.0 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://braindecode.org/stable/generated/braindecode.models.ShallowFBCSPNet.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://arxiv.org/abs/2105.11043": {
+        "title": "[2105.11043] SleepTransformer: Automatic Sleep Staging with Interpretability and Uncertainty Quantification",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://arxiv.org/abs/2105.11043",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://mne.tools/stable/generated/mne.decoding.SPoC.html": {
+        "title": "mne.decoding.SPoC — MNE 1.13.2 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://mne.tools/stable/generated/mne.decoding.SPoC.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://arxiv.org/abs/1509.03580": {
+        "title": "[1509.03580] Discovering governing equations from data: Sparse identification of nonlinear dynamical systems",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://arxiv.org/abs/1509.03580",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://www.bci2000.org/mediawiki/index.php/P300_GUI_Guide": {
+        "title": "P300 GUI Guide - BCI2000 Wiki",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://www.bci2000.org/mediawiki/index.php/P300_GUI_Guide",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://moabb.neurotechx.com/docs/generated/moabb.pipelines.classification.SSVEP_TDCA.html": {
+        "title": "moabb.pipelines.classification.SSVEP_TDCA — MOABB Documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://moabb.neurotechx.com/docs/generated/moabb.pipelines.classification.SSVEP_TDCA.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://braindecode.org/stable/generated/braindecode.models.TIDNet.html": {
+        "title": "TIDNet — PyTorch EEG Model — Braindecode 2.1.0 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://braindecode.org/stable/generated/braindecode.models.TIDNet.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://braindecode.org/stable/generated/braindecode.models.TSception.html": {
+        "title": "TSception — PyTorch EEG Model — Braindecode 2.1.0 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://braindecode.org/stable/generated/braindecode.models.TSception.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://www.nature.com/articles/s41746-021-00440-5": {
+        "title": "U-Sleep: resilient high-frequency sleep staging | npj Digital Medicine",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://www.nature.com/articles/s41746-021-00440-5?error=cookies_not_supported&code=b4d792c3-0446-450a-b0a7-93cbb16fa4cf",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC1484078/": {
+        "title": "Excitatory and Inhibitory Interactions in Localized Populations of Model Neurons - PMC",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1484078/",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://www.cns.nyu.edu/wanglab/publications/pdf/wong2006.pdf": {
+        "title": "Wong & Wang, A Recurrent Network Mechanism of Time Integration in Perceptual Decisions",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://www.cns.nyu.edu/wanglab/publications/pdf/wong2006.pdf",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://mne.tools/stable/generated/mne.preprocessing.Xdawn.html": {
+        "title": "mne.preprocessing.Xdawn — MNE 1.13.2 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://mne.tools/stable/generated/mne.preprocessing.Xdawn.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://mne.tools/stable/auto_examples/preprocessing/xdawn_denoising.html": {
+        "title": "XDAWN Denoising — MNE 1.13.2 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://mne.tools/stable/auto_examples/preprocessing/xdawn_denoising.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://moabb.neurotechx.com/docs/auto_examples/paradigm_examples/plot_within_session_p300.html": {
+        "title": "Within Session P300 — MOABB Documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "retrieved_via": "direct_verified_https",
+        "http_status": 200,
+        "raw_error": null,
+        "final_url": "https://moabb.neurotechx.com/docs/auto_examples/paradigm_examples/plot_within_session_p300.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to linked cards; per-citation support defines its scope."
+      },
+      "https://www.kfki.hu/~csdori/AACIMP2015/P300paperforProj.pdf": {
+        "title": "Hoffmann et al., An efficient P300-based brain–computer interface for disabled subjects",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_paper_copy",
+        "retrieved_via": "web_primary_text_extraction",
+        "http_status": null,
+        "raw_error": null,
+        "final_url": "https://www.kfki.hu/~csdori/AACIMP2015/P300paperforProj.pdf",
+        "fragment_present": null,
+        "note": "Full primary paper retrieved from a public KFKI-hosted copy; publication identity: Hoffmann et al., Journal of Neuroscience Methods 167 (2008), 115–125, DOI 10.1016/j.jneumeth.2007.03.005. Section 2.4.2 and Appendix B (pp. 123–124) support Bayesian regularized linear ERP classification and evidence-based hyperparameter estimation. This is method evidence, not validation of a local fitting implementation, calibrated uncertainty or earliest priority. Retrieved via web primary-text extraction on 2026-12-04. This is the original research paper on a public third-party host, not a secondary review. Publisher access remains unconfirmed; the citation now links to the retrieved full text. No TLS or verification challenge was bypassed.",
+        "canonical_doi": "https://doi.org/10.1016/j.jneumeth.2007.03.005",
+        "document_type": "primary research paper; public copy",
+        "evidence_locator": "Section 2.4.2; Appendix B, pp. 123–124"
+      },
+      "https://www.researchgate.net/profile/Xiaogang-Chen-2/publication/277599307_Filter_bank_canonical_correlation_analysis_for_implementing_a_high-speed_SSVEP-based_brain-computer_interface/links/5571695f08aee701d61cc3dc/Filter-bank-canonical-correlation-analysis-for-implementing-a-high-speed-SSVEP-based-brain-computer-interface.pdf": {
+        "title": "Chen et al., Filter bank canonical correlation analysis for implementing a high-speed SSVEP-based brain–computer interface",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_paper_copy",
+        "retrieved_via": "web_primary_text_extraction",
+        "http_status": null,
+        "raw_error": null,
+        "final_url": "https://www.researchgate.net/profile/Xiaogang-Chen-2/publication/277599307_Filter_bank_canonical_correlation_analysis_for_implementing_a_high-speed_SSVEP-based_brain-computer_interface/links/5571695f08aee701d61cc3dc/Filter-bank-canonical-correlation-analysis-for-implementing-a-high-speed-SSVEP-based-brain-computer-interface.pdf",
+        "fragment_present": null,
+        "note": "Full primary paper retrieved from the public ResearchGate copy; publication identity: Chen et al., Journal of Neural Engineering 12 (2015), 046008, DOI 10.1088/1741-2560/12/4/046008. Section 2.2.2, equations (6)–(7), support per-sub-band CCA and weighted squared correlations with w(n)=n^(-a)+b. Exact local band definitions, harmonics and weights remain implementation choices; source review does not establish numerical parity or real-participant validation. Retrieved via web primary-text extraction on 2026-12-04. This is the original research paper on a public third-party host, not a secondary review. Publisher access remains unconfirmed; the citation now links to the retrieved full text. No TLS or verification challenge was bypassed.",
+        "canonical_doi": "https://doi.org/10.1088/1741-2560/12/4/046008",
+        "document_type": "primary research paper; public copy",
+        "evidence_locator": "Section 2.2.2, equations (6)–(7), pp. 4–5"
+      }
+    }
+  },
+  "sources": [
+    {
+      "title": "EEG decoding methods — MNE",
+      "url": "https://mne.tools/stable/api/decoding.html",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Classification and method identity; no local replication or readiness promotion."
+    },
+    {
+      "title": "EEGNet — Lawhern et al.",
+      "url": "https://arxiv.org/abs/1611.08024",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Classification and method identity; no local replication or readiness promotion."
+    }
+  ],
+  "research": [],
+  "resources": [
+    {
+      "title": "EEG decoding methods — MNE",
+      "href": "https://mne.tools/stable/api/decoding.html",
+      "description": "Classification and method identity; no local replication or readiness promotion.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "EEGNet — Lawhern et al.",
+      "href": "https://arxiv.org/abs/1611.08024",
+      "description": "Classification and method identity; no local replication or readiness promotion.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "BrainOmni: A Brain Foundation Model for Unified EEG and MEG Signals",
+      "href": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/3aef4a18c2646b9d11d9ab4d9bec72c8-Abstract-Conference.html",
+      "description": "Sensor-aware tokenizer and joint EEG/MEG representation pretraining.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "BrainOmni: official model repository",
+      "href": "https://github.com/OpenTSLab/BrainOmni",
+      "description": "Sensor metadata, BrainTokenizer, checkpoint and downstream adaptation interfaces.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "CBraMod: A Criss-Cross Brain Foundation Model for EEG Decoding",
+      "href": "https://arxiv.org/abs/2412.07236",
+      "description": "Parallel spatial/temporal attention and masked EEG reconstruction; arXiv record identifies ICLR 2025 acceptance.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "CLEF: EEG Foundation Model for Learning Clinical Semantics",
+      "href": "https://arxiv.org/abs/2605.10817",
+      "description": "Session-scale spectrogram representations and clinical text/EHR alignment; association benchmarks, not clinical deployment validation.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "CLEF: author project",
+      "href": "https://clef.csail.mit.edu/",
+      "description": "Author project identifies the paper and NeurIPS 2026 venue; checkpoint availability is not inferred.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "EEGNet: a compact convolutional neural network for EEG-based brain–computer interfaces",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/29932424/",
+      "description": "Compact temporal and depthwise/separable convolution architecture for EEG tasks.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Large Brain Model for Learning Generic Representations with Tremendous EEG Data in BCI",
+      "href": "https://arxiv.org/abs/2405.18765",
+      "description": "Masked EEG pretraining and downstream adaptation; original LaBraM family.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "LaBraM at Scale: Scaling Data and Models for EEG Pretraining",
+      "href": "https://arxiv.org/abs/2611.03165",
+      "description": "November 2026 LaBraM scaling study; checkpoints and adaptation protocols must be distinguished.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "A Generalist Intracortical Motor Decoder",
+      "href": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/a00000e6a2208172700510bcd69d48e9-Abstract-Conference.html",
+      "description": "NDT3 autoregressive neural/behavioral pretraining and motor decoding under sensor and distribution shifts.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "NDT3: official model card and inference repository",
+      "href": "https://github.com/joel99/ndt3",
+      "description": "Intracortical data setup, pretrained decoder variants and adaptation requirements.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "NeuroLM: A Universal Multi-task Foundation Model for Bridging the Gap between Language and EEG Signals",
+      "href": "https://arxiv.org/abs/2409.00101",
+      "description": "Discrete EEG tokenizer, language-model alignment and multi-task instruction tuning.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "POYO-1: A Unified, Scalable Framework for Neural Population Decoding",
+      "href": "https://poyo-brain.github.io/",
+      "description": "Spike-event tokenization and multi-session population decoding; this is intracortical spiking, not scalp EEG.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "A Unified, Scalable Framework for Neural Population Decoding",
+      "href": "https://proceedings.neurips.cc/paper_files/paper/2023/file/8ca113d122584f12a6727341aaf58887-Paper-Conference.pdf",
+      "description": "Cross-attention population representation and rapid adaptation to unseen neural recordings.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "REVE: A Foundation Model for EEG — Adapting to Any Setup with Large-Scale Pretraining on 25,000 Subjects",
+      "href": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/20a917f77773ac0fa8bea2bdd6606b66-Abstract-Conference.html",
+      "description": "Masked EEG representation learning with versatile positional encoding; reported downstream transfer tasks.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "REVE: official implementation",
+      "href": "https://github.com/elouayas/reve_eeg",
+      "description": "Author preprocessing, architecture and checkpoint interface.",
+      "kind": "Research paper or official method documentation"
+    }
+  ],
+  "config": {},
+  "use_cases": [
+    {
+      "name": "Motor imagery",
+      "question": "Which decoder matches a motor-imagery experiment?",
+      "scope": "Start with interpretable baselines and declared channels, frequency bands and trial/session/subject splits. Validate on appropriate recorded datasets; synthetic signals do not establish human decoding performance.",
+      "checks": [
+        "Split whole subjects or sessions before windowing.",
+        "Fit covariance, normalization and spatial filters on training data; report balanced accuracy and sensor stress."
+      ],
+      "entries": [
+        {
+          "id": "bandpower-lda",
+          "role": "Synthetic bandpower baseline",
+          "fit": "Log-bandpower features with shrinkage LDA.",
+          "limit": "Training-only normalization; generated rhythms are not human EEG transfer evidence."
+        },
+        {
+          "id": "csp-lda",
+          "role": "Synthetic spatial-filter baseline",
+          "fit": "CSP features with shrinkage LDA.",
+          "limit": "Local EEG32 recipe; no real-subject transfer result."
+        },
+        {
+          "id": "fbcsp-lda",
+          "role": "Synthetic filter-bank baseline",
+          "fit": "Concatenate fixed-band CSP features.",
+          "limit": "Local recipe omits the original supervised feature-selection procedure."
+        },
+        {
+          "id": "logeuclid-mdm",
+          "role": "Synthetic covariance baseline",
+          "fit": "Classify with log-Euclidean means and distances.",
+          "limit": "Distinct from affine-invariant Riemannian MDM."
+        },
+        {
+          "id": "eegnet",
+          "role": "Synthetic compact CNN",
+          "fit": "Train temporal, spatial and separable convolutions.",
+          "limit": "12 CPU epochs; no pretrained weights or reproduced paper scores."
+        },
+        {
+          "id": "labram",
+          "role": "Pretrained encoder reference",
+          "fit": "Inspect channel-patch representations and downstream fine-tuning.",
+          "limit": "No local checkpoint; audit pretraining overlap and exact variant."
+        }
+      ]
+    },
+    {
+      "name": "P300 & evoked responses",
+      "question": "How can an event-locked response become a selection?",
+      "scope": "Target/non-target classification requires event alignment, baseline handling and imbalance-aware evaluation. An offline epoch classifier is not a complete communication system.",
+      "checks": [
+        "Keep events and overlapping windows within their split groups.",
+        "Report class recall, balanced accuracy and end-to-end selection latency."
+      ],
+      "entries": [
+        {
+          "id": "xdawn-lda",
+          "role": "Synthetic spatial enhancement",
+          "fit": "Fit training target-ERP filters before LDA.",
+          "limit": "Reduced local xDAWN recipe; no numerical parity claim with external libraries."
+        },
+        {
+          "id": "eegnet",
+          "role": "Synthetic learned decoder",
+          "fit": "Fit EEGNet to the local ERP task.",
+          "limit": "Offline filtering and fixed epochs do not establish causal streaming."
+        },
+        {
+          "id": "swlda",
+          "role": "Catalog selection baseline",
+          "fit": "Inspect stepwise feature selection for ERP decoding.",
+          "limit": "Catalog reference without a local runnable adapter."
+        }
+      ]
+    },
+    {
+      "name": "SSVEP frequency decoding",
+      "question": "Which reference frequency best explains an epoch?",
+      "scope": "CCA-family methods use sinusoidal references or learned templates. Compare calibration requirements, harmonics, stimulation frequencies, trial duration and held-out subjects using identical evaluation conditions.",
+      "checks": [
+        "Declare stimulus frequencies, harmonics, epoch length and calibration.",
+        "Measure accuracy and information transfer with actual timing; check unseen sessions."
+      ],
+      "entries": [
+        {
+          "id": "cca",
+          "role": "Synthetic reference decoder",
+          "fit": "Compare EEG with sinusoidal reference subspaces.",
+          "limit": "Training-free reference correlation is distinct from calibrated TRCA."
+        },
+        {
+          "id": "fbcca",
+          "role": "Synthetic filter-bank decoder",
+          "fit": "Combine CCA evidence across frequency sub-bands.",
+          "limit": "Weights and filters belong to the exact local recipe."
+        },
+        {
+          "id": "trca",
+          "role": "Template-learning reference",
+          "fit": "Learn repeatable trial components.",
+          "limit": "Catalog-only locally; needs calibration trials."
+        },
+        {
+          "id": "eegnet",
+          "role": "Synthetic learned alternative",
+          "fit": "Train a classifier on generated frequency-tagged epochs.",
+          "limit": "Synthetic separability does not establish real-stimulus performance."
+        }
+      ]
+    },
+    {
+      "name": "EEG representation transfer",
+      "question": "What must match before adapting a pretrained encoder?",
+      "scope": "Published EEG representation models have distinct tokenizers, channel mappings and downstream heads. Pretraining is not evidence of a compatible local checkpoint or universal decoding.",
+      "checks": [
+        "Identify the exact encoder variant, checkpoint revision and applicable code/data/weight licenses.",
+        "Audit pretraining overlap, channel order, units and sampling; compare linear probing or fine-tuning on held-out subjects."
+      ],
+      "entries": [
+        {
+          "id": "labram",
+          "role": "Channel-patch encoder reference",
+          "fit": "Explore tokenizer-based masked EEG representation learning.",
+          "limit": "No local weights imported; variant and downstream head must be declared."
+        }
+      ]
+    },
+    {
+      "name": "Continuous & speech decoding",
+      "question": "How does a neural observation become a trajectory or sequence?",
+      "scope": "EEG regression, intracortical motor decoding and attempted-speech transcription have different targets, sensors and calibration. Compare models within a declared task and modality.",
+      "checks": [
+        "Hold out complete sessions/subjects; fit lagged features and preprocessing using training data only.",
+        "For regression report temporal alignment, RMSE/correlation and latency; for speech report WER/CER, vocabulary and language-model contribution."
+      ],
+      "entries": [
+        {
+          "id": "continuous-ridge",
+          "role": "EEG regression baseline reference",
+          "fit": "Map lagged features to a declared continuous target.",
+          "limit": "Catalog-only locally; target leakage through overlapping windows must be checked."
+        },
+        {
+          "id": "kalman",
+          "role": "State-space decoder reference",
+          "fit": "Combine a dynamical prior and observation updates for continuous decoding.",
+          "limit": "The fitted observation model and sensor modality must match the task."
+        }
+      ]
+    },
+    {
+      "id": "foundation-transfer",
+      "name": "EEG and MEG representation transfer",
+      "question": "Which pretrained representation transfers across the chosen acquisition setup?",
+      "scope": "Non-invasive EEG/MEG tasks with subject and site holdouts.",
+      "checks": [
+        "Match signal modality and sensor conventions.",
+        "Audit pretraining overlap.",
+        "Separate frozen probes, full tuning and clinical association tasks.",
+        "Evaluate clinical association transfer separately from online BCI command decoding."
+      ],
+      "limitation": "Clinical EEG association models and online command decoders have different evaluation contracts.",
+      "entries": [
+        {
+          "id": "reve",
+          "role": "Flexible-layout EEG representation transfer",
+          "fit": "EEG windows with channel positions, sampling rate and author-prescribed normalization.",
+          "limit": "Flexible channel handling still needs valid coordinates and compatible preprocessing; no universal clinical or online BCI qualification."
+        },
+        {
+          "id": "brainomni",
+          "role": "Sensor-aware EEG/MEG representation transfer",
+          "fit": "EEG or MEG signals plus sensor layout, orientation/type and compatible sampling/window conventions.",
+          "limit": "EEG and MEG are distinct measurements; joint pretraining does not permit arbitrary sensor interchange without metadata."
+        },
+        {
+          "id": "cbramod",
+          "role": "Spatial/temporal EEG representation transfer",
+          "fit": "EEG patches with the required channels, duration and preprocessing.",
+          "limit": "Published task transfer does not guarantee performance on unseen patients, devices or artifact conditions."
+        },
+        {
+          "id": "neurolm",
+          "role": "Instruction-conditioned EEG task adaptation",
+          "fit": "EEG windows and a supported task instruction using the author tokenizer.",
+          "limit": "EEG-language alignment is not unrestricted thought reading or a general clinical conversational agent."
+        },
+        {
+          "id": "labram-at-scale",
+          "role": "Checkpoint- and adaptation-specific EEG scaling reference",
+          "fit": "EEG windows/patches processed with the stated dataset, sampling and channel conventions.",
+          "limit": "Better pretraining loss or larger scale need not improve every adaptation protocol; reported benchmarks are not clinical deployment evidence."
+        },
+        {
+          "id": "clef",
+          "role": "Session-scale clinical EEG semantic representation",
+          "fit": "Session-scale EEG spectrogram tokens; clinical text/EHR are used in the reported alignment setup.",
+          "limit": "Disease and medication association benchmarks do not establish diagnosis, causal drug effects or clinical approval."
+        }
+      ]
+    },
+    {
+      "id": "intracortical-transfer",
+      "name": "Intracortical motor-decoder adaptation",
+      "question": "How much calibration is needed for a new recording session?",
+      "scope": "Spike-based motor decoding; not scalp EEG.",
+      "checks": [
+        "Freeze time-bin and behavioral-target conventions.",
+        "Hold out sessions/subjects.",
+        "Compare linear/Kalman baselines and report calibration data needs."
+      ],
+      "limitation": "Offline decoding does not establish closed-loop assistive performance.",
+      "entries": [
+        {
+          "id": "poyo",
+          "role": "Spike-event behavioral decoder",
+          "fit": "Intracortical spike events, neuron/session identities and aligned behavioral targets.",
+          "limit": "Intracortical spiking model evaluated on nonhuman-primate motor recordings; it is not a scalp-EEG decoder. Transfer to human or closed-loop use needs separate evidence."
+        },
+        {
+          "id": "ndt3",
+          "role": "Intracortical motor decoder",
+          "fit": "Binned intracortical spiking activity, session context and the supported behavioral variables.",
+          "limit": "Sensor variability, output stereotypy and adaptation data constrain generalization; this is not scalp EEG or a ready-to-use assistive device."
+        }
+      ]
+    }
+  ],
+  "context": {
+    "lpm": "Neural signals, decoding, representation transfer and brain computer interface research."
+  },
+  "studio_path": "B-BCI/studio/index.html",
+  "studio_sha256": "a079fcbb4cf5ff3e269ebd4db4201dd96d9f2caa0871674df59ba39c8235d6e2"
+}

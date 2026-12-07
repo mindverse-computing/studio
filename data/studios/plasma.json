@@ -1,0 +1,715 @@
+{
+  "reference_reviews": {
+    "reviewed": "2026-12-04",
+    "scope": "Complete enumeration of 86 original registry URLs / 104 original citations plus three active editorial references. Current 89 sources / 104 citations have explicit outcomes; four indexed publisher records remain direct-access limited. Identity and claim-scope review only; not implementation reproduction, licensing or priority certification.",
+    "audit_path": "../model-registry/docs/external-reference-audit-2026-12-04.md",
+    "sources": {
+      "https://amrvac.org/md_doc_2faq.html": {
+        "title": "MPI-AMRVAC: Hall-MHD capabilities and configuration",
+        "note": "Official solver documentation explicitly describes its Hall-MHD module. A general multifluid-Maxwell homepage did not directly establish single-fluid Hall-MHD support.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/0804.0402": {
+        "title": "Athena: A New Code for Astrophysical MHD",
+        "note": "Primary paper or official formulation/implementation record supporting the stated Ideal magnetohydrodynamics scope; local execution, trained artifacts and independent physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/1306.4625": {
+        "title": "A conservative spectral method for the Boltzmann equation with anisotropic scattering and the grazing collisions limit",
+        "note": "Author paper, section 3, explicitly defines the nonlinear Landau collision operator and its grazing-collision/Coulomb limit. It does not equate the Landau operator with a simplified Dougherty or BGK model.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/1312.0041": {
+        "title": "On Dynamic Mode Decomposition: Theory and Applications",
+        "note": "Primary method or official architecture record for Dynamic mode decomposition; plasma-task transfer, current local compatibility, fitted weights and universal applicability are not established by this citation.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/1509.03580": {
+        "title": "Discovering governing equations from data: Sparse identification of nonlinear dynamical systems",
+        "note": "Primary method or official architecture record for SINDy / sparse plasma equation discovery; plasma-task transfer, current local compatibility, fitted weights and universal applicability are not established by this citation.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/1512.03385": {
+        "title": "Deep Residual Learning for Image Recognition",
+        "note": "Primary method or official architecture record for Residual CNN field model; plasma-task transfer, current local compatibility, fitted weights and universal applicability are not established by this citation.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/1706.03762": {
+        "title": "Attention Is All You Need",
+        "note": "Primary method or official architecture record for Transformer diagnostic model; plasma-task transfer, current local compatibility, fitted weights and universal applicability are not established by this citation.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/1707.06347": {
+        "title": "Proximal Policy Optimization Algorithms",
+        "note": "Primary method or official architecture record for PPO plasma-control research; plasma-task transfer, current local compatibility, fitted weights and universal applicability are not established by this citation.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/1711.10561": {
+        "title": "Physics Informed Deep Learning (Part I): Data-driven Solutions of Nonlinear Partial Differential Equations",
+        "note": "Primary method or official architecture record for Physics-informed neural network; plasma-task transfer, current local compatibility, fitted weights and universal applicability are not established by this citation.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/1801.01290": {
+        "title": "Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor",
+        "note": "Primary method or official architecture record for Soft actor-critic plasma control; plasma-task transfer, current local compatibility, fitted weights and universal applicability are not established by this citation.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/1803.01271": {
+        "title": "An Empirical Evaluation of Generic Convolutional and Recurrent Networks for Sequence Modeling",
+        "note": "Primary TCN sequence-modeling architecture reference, separate from plasma disruption-application evidence; no plasma-specific trained model is supplied.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/1806.07366": {
+        "title": "Neural Ordinary Differential Equations",
+        "note": "Primary method or official architecture record for Neural ODE plasma dynamics; plasma-task transfer, current local compatibility, fitted weights and universal applicability are not established by this citation.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/1807.08054": {
+        "title": "A Flux-Balanced Fluid Model for Collisional Plasma Edge Turbulence: Model Derivation and Basic Physical Features",
+        "note": "Primary paper or official formulation/implementation record supporting the stated Flux-balanced Hasegawa-Wakatani model scope; local execution, trained artifacts and independent physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/1809.04378": {
+        "title": "On the Boris solver in particle-in-cell simulation",
+        "note": "Author paper analyzes Boris variants, including a gyrophase-corrected form; it supports particle-pusher discussion without asserting every variant is identical.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/1905.11075": {
+        "title": "Machine Learning for Fluid Mechanics",
+        "note": "Primary method or official architecture record for POD-Galerkin plasma ROM; plasma-task transfer, current local compatibility, fitted weights and universal applicability are not established by this citation.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/1906.01563": {
+        "title": "Hamiltonian Neural Networks",
+        "note": "Primary method or official architecture record for Hamiltonian neural network; plasma-task transfer, current local compatibility, fitted weights and universal applicability are not established by this citation.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/1910.03193": {
+        "title": "DeepONet: Learning nonlinear operators for identifying differential equations based on the universal approximation theorem of operators",
+        "note": "Primary method or official architecture record for DeepONet; plasma-task transfer, current local compatibility, fitted weights and universal applicability are not established by this citation.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/1911.05617": {
+        "title": "Fast modeling of turbulent transport in fusion plasmas using neural networks",
+        "note": "Primary paper or official formulation/implementation record supporting the stated QLKNN / QuaLiKiz transport surrogate scope; local execution, trained artifacts and independent physical validation remain separate. The QLKNN paper describes its QuaLiKiz teacher and transport-flux database; it is application context, not the original full QuaLiKiz formulation.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/1912.00873": {
+        "title": "Variational Physics-Informed Neural Networks For Solving Partial Differential Equations",
+        "note": "Primary method or official architecture record for Variational / weak-form PINN; plasma-task transfer, current local compatibility, fitted weights and universal applicability are not established by this citation.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/1912.02762": {
+        "title": "Normalizing Flows for Probabilistic Modeling and Inference",
+        "note": "Primary method or official architecture record for Conditional normalizing flow; plasma-task transfer, current local compatibility, fitted weights and universal applicability are not established by this citation.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2002.09405": {
+        "title": "Learning to Simulate Complex Physics with Graph Networks",
+        "note": "Primary method or official architecture record for Graph Network Simulator; plasma-task transfer, current local compatibility, fitted weights and universal applicability are not established by this citation.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2003.04630": {
+        "title": "Lagrangian Neural Networks",
+        "note": "Primary method or official architecture record for Lagrangian neural network; plasma-task transfer, current local compatibility, fitted weights and universal applicability are not established by this citation.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2009.05005": {
+        "title": "Uncovering turbulent plasma dynamics via deep learning from partial observations",
+        "note": "Primary paper or official formulation/implementation record supporting the stated Edge two-fluid inverse PINN scope; local execution, trained artifacts and independent physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2010.03409": {
+        "title": "Learning Mesh-Based Simulation with Graph Networks",
+        "note": "Primary method or official architecture record for MeshGraphNet; plasma-task transfer, current local compatibility, fitted weights and universal applicability are not established by this citation.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2010.08895": {
+        "title": "Fourier Neural Operator for Parametric Partial Differential Equations",
+        "note": "Primary method or official architecture record for Fourier neural operator; plasma-task transfer, current local compatibility, fitted weights and universal applicability are not established by this citation.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2011.09120": {
+        "title": "The JOREK non-linear extended MHD code and applications to large-scale instabilities and their control in magnetically confined fusion plasmas",
+        "note": "Primary paper or official formulation/implementation record supporting the stated JOREK extended-MHD simulation scope; local execution, trained artifacts and independent physical validation remain separate. Primary paper or official formulation/implementation record supporting the stated Reduced magnetohydrodynamics scope; local execution, trained artifacts and independent physical validation remain separate. Primary paper or official formulation/implementation record supporting the stated Resistive magnetohydrodynamics scope; local execution, trained artifacts and independent physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2105.01168": {
+        "title": "Neural network surrogate of QuaLiKiz using JET experimental data to populate training space",
+        "note": "Primary paper or official formulation/implementation record supporting the stated QLKNN / QuaLiKiz transport surrogate scope; local execution, trained artifacts and independent physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2107.08024": {
+        "title": "Port-Hamiltonian Neural Networks for Learning Explicit Time-Dependent Dynamical Systems",
+        "note": "Primary method or official architecture record for Port-Hamiltonian neural dynamics; plasma-task transfer, current local compatibility, fitted weights and universal applicability are not established by this citation.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2111.03794": {
+        "title": "Physics-Informed Neural Operator for Learning Partial Differential Equations",
+        "note": "Official incompressible MHD PINO example or generic PINO method record; the local supervised linear Alfvén FNO is a distinct task and has no PINO residual-training claim.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2111.13587": {
+        "title": "Adaptive Fourier Neural Operators: Efficient Token Mixers for Transformers",
+        "note": "Primary method or official architecture record for Adaptive Fourier neural operator; plasma-task transfer, current local compatibility, fitted weights and universal applicability are not established by this citation.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2205.02191": {
+        "title": "Wavelet neural operator: a neural operator for parametric partial differential equations",
+        "note": "Primary method or official architecture record for Wavelet neural operator; plasma-task transfer, current local compatibility, fitted weights and universal applicability are not established by this citation.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2306.03838": {
+        "title": "Spherical Fourier Neural Operators: Learning Stable Dynamics on the Sphere",
+        "note": "Primary method or official architecture record for Spherical Fourier neural operator; plasma-task transfer, current local compatibility, fitted weights and universal applicability are not established by this citation.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2307.00131": {
+        "title": "Machine learning for advancing low-temperature plasma modeling and simulation",
+        "note": "Plasma-ML review/perspective context for Autoencoder anomaly detection; not the original formulation or proof of a particular fitted implementation. Plasma-ML review/perspective context for Support-vector plasma classifier; not the original formulation or proof of a particular fitted implementation.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2308.05650": {
+        "title": "Asymptotic-preserving neural networks for multiscale Vlasov-Poisson-Fokker-Planck system in the high-field regime",
+        "note": "Primary paper or official formulation/implementation record supporting the stated Asymptotic-preserving kinetic network scope; local execution, trained artifacts and independent physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2309.00583": {
+        "title": "Geometry-Informed Neural Operator for Large-Scale 3D PDEs",
+        "note": "Primary method or official architecture record for Geometry-informed neural operator; plasma-task transfer, current local compatibility, fitted weights and universal applicability are not established by this citation.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2310.09024": {
+        "title": "Efficient training sets for surrogate models of tokamak turbulence with Active Deep Ensembles",
+        "note": "Primary paper or official formulation/implementation record supporting the stated ADEPT / active deep ensembles scope; local execution, trained artifacts and independent physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2402.02366": {
+        "title": "Transolver: A Fast Transformer Solver for PDEs on General Geometries",
+        "note": "Primary method or official architecture record for Transolver / PhysicsAttention; plasma-task transfer, current local compatibility, fitted weights and universal applicability are not established by this citation.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2405.13232": {
+        "title": "A generative machine learning surrogate model of plasma turbulence",
+        "note": "Primary paper or official formulation/implementation record supporting the stated GAIT generative turbulence surrogate scope; local execution, trained artifacts and independent physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2406.06718": {
+        "title": "TORAX: A Fast and Differentiable Tokamak Transport Simulator in JAX",
+        "note": "Primary paper or official formulation/implementation record supporting the stated TORAX differentiable transport simulation scope; local execution, trained artifacts and independent physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2409.02349": {
+        "title": "Machine Learning Applications to Computational Plasma Physics and Reduced-Order Plasma Modeling: A Perspective",
+        "note": "Plasma-ML review/perspective context for Autoencoder plasma ROM; not the original formulation or proof of a particular fitted implementation. Plasma-ML review/perspective context for Dynamic mode decomposition; not the original formulation or proof of a particular fitted implementation. Plasma-ML review/perspective context for Entropy-based learned closure; not the original formulation or proof of a particular fitted implementation. Plasma-ML review/perspective context for Neural plasma moment closure; not the original formulation or proof of a particular fitted implementation. Plasma-ML review/perspective context for SINDy / sparse plasma equation discovery; not the original formulation or proof of a particular fitted implementation.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2501.03425": {
+        "title": "Hybrid simulations of FRC merging and compression",
+        "note": "Primary paper or official formulation/implementation record supporting the stated Hybrid kinetic-ion / fluid-electron model scope; local execution, trained artifacts and independent physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2504.19065": {
+        "title": "PaRO-DeepONet: a particle-informed reduced-order deep operator network for Poisson solver in PIC simulations",
+        "note": "Primary paper or official formulation/implementation record supporting the stated PaRO-DeepONet PIC Poisson surrogate scope; local execution, trained artifacts and independent physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2603.05730": {
+        "title": "Neural operator transformers capture bifurcating drift wave turbulence in fusion plasma simulations",
+        "note": "Primary paper or official formulation/implementation record supporting the stated MHW turbulence operator transformer scope; local execution, trained artifacts and independent physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://ascot4fusion.github.io/ascot5/": {
+        "title": "Getting started — ASCOT5 5.6.4 documentation",
+        "note": "Primary paper or official formulation/implementation record supporting the stated Test-particle Monte Carlo transport scope; local execution, trained artifacts and independent physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://bout-dev.readthedocs.io/en/latest/user_docs/physics_models.html": {
+        "title": "BOUT++ physics models — BOUT++ 5.2.0 documentation",
+        "note": "Primary paper or official formulation/implementation record supporting the stated Hasegawa-Wakatani drift-wave model scope; local execution, trained artifacts and independent physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://bp-pub.pppl.gov/pub_report/2006/PPPL-4153.pdf": {
+        "title": "Foundations of Nonlinear Gyrokinetic Theory (PPPL-4153)",
+        "note": "Author PPPL report provides nonlinear gyrokinetic Vlasov-Maxwell theory and assumptions; the report date is distinct from the later journal publication.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://docs.nvidia.com/physicsnemo/26.11/user-guide/model_architectures.html": {
+        "title": "PhysicsNeMo 26.11: Model Architectures",
+        "note": "Primary method or official architecture record for CNN / U-Net plasma field surrogate; plasma-task transfer, current local compatibility, fitted weights and universal applicability are not established by this citation. Primary method or official architecture record for Multilayer-perceptron surrogate; plasma-task transfer, current local compatibility, fitted weights and universal applicability are not established by this citation.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://docs.nvidia.com/physicsnemo/latest/physicsnemo/examples/cfd/mhd_pino/README.html": {
+        "title": "Physics Informed FNO for Magnetohydrodynamics Equations — NVIDIA PhysicsNeMo Framework",
+        "note": "Official incompressible MHD PINO example or generic PINO method record; the local supervised linear Alfvén FNO is a distinct task and has no PINO residual-training claim.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://docs.plasmapy.org/en/stable/api/plasmapy.formulary.braginskii.ClassicalTransport.html": {
+        "title": "ClassicalTransport — PlasmaPy 2026.2.0 documentation",
+        "note": "Primary paper or official formulation/implementation record supporting the stated Braginskii collisional transport closure scope; local execution, trained artifacts and independent physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://docs.plasmapy.org/en/stable/formulary/index.html": {
+        "title": "Formulary (plasmapy.formulary) — PlasmaPy 2026.2.0 documentation",
+        "note": "Primary paper or official formulation/implementation record supporting the stated Debye / Poisson-Boltzmann screening scope; local execution, trained artifacts and independent physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://doi.org/10.1002/ctpp.202200095": {
+        "title": "Implementation of AI/DEEP learning disruption predictor into a plasma control system",
+        "note": "The plasma-control paper discusses temporal-convolutional and recurrent disruption prediction. Its reported FRNN implementation is not the original TCN architecture or proof of a local trained TCN.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://doi.org/10.1007/s00332-015-9258-5": {
+        "title": "A Data–Driven Approximation of the Koopman Operator: Extending Dynamic Mode Decomposition",
+        "note": "Primary method or official architecture record for EDMD / Koopman learning; plasma-task transfer, current local compatibility, fitted weights and universal applicability are not established by this citation.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://doi.org/10.1007/s10236-003-0036-9": {
+        "title": "The Ensemble Kalman Filter: theoretical formulation and practical implementation",
+        "note": "Primary paper or official formulation/implementation record supporting the stated Ensemble Kalman state estimation scope; local execution, trained artifacts and independent physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://doi.org/10.1088/2632-2153/ad03d5": {
+        "title": "Physics-informed neural networks for solving forward and inverse Vlasov–Poisson equation via fully kinetic simulation",
+        "note": "Publisher-indexed title, DOI and abstract identify the PINN-Vlasov study. DOI and direct IOP article retrieval failed; full text and implementation were not audited.",
+        "access_mode": "publisher_indexed_record_only"
+      },
+      "https://doi.org/10.1103/PhysRevLett.64.3019": {
+        "title": "Fluid moment models for Landau damping with application to the ion-temperature-gradient instability",
+        "note": "Primary paper or official formulation/implementation record supporting the stated Landau-fluid closure scope; local execution, trained artifacts and independent physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://dspace.mit.edu/entities/publication/6120d5d1-6aa7-4437-a451-4ab5fbdac5d9": {
+        "title": "Data-driven operator inference for nonintrusive projection-based model reduction",
+        "note": "Primary method or official architecture record for Operator inference ROM; plasma-task transfer, current local compatibility, fitted weights and universal applicability are not established by this citation.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://efit-ai.gitlab.io/efit/index.html": {
+        "title": "EFIT Equilibrium Fitting code",
+        "note": "Primary paper or official formulation/implementation record supporting the stated EFIT equilibrium reconstruction scope; local execution, trained artifacts and independent physical validation remain separate. Primary paper or official formulation/implementation record supporting the stated Grad-Shafranov axisymmetric equilibrium scope; local execution, trained artifacts and independent physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://emcee.readthedocs.io/en/stable/": {
+        "title": "emcee — emcee",
+        "note": "Primary paper or official formulation/implementation record supporting the stated MCMC plasma parameter inference scope; local execution, trained artifacts and independent physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://freegs.readthedocs.io/en/latest/creating_equilibria.html": {
+        "title": "Creating equilibria — FreeGS 0.1.dev264+g5b41fe556 documentation",
+        "note": "Primary paper or official formulation/implementation record supporting the stated FreeGS free-boundary equilibrium scope; local execution, trained artifacts and independent physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://github.com/hiddenSymmetries/VMEC2000": {
+        "title": "VMEC2000: maintained source repository",
+        "note": "Primary paper or official formulation/implementation record supporting the stated VMEC three-dimensional equilibrium scope; local execution, trained artifacts and independent physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://github.com/hiddenSymmetries/simsopt": {
+        "title": "SIMSOPT: Simons Stellarator Optimizer",
+        "note": "Primary paper or official formulation/implementation record supporting the stated Adjoint / differentiable plasma optimization scope; local execution, trained artifacts and independent physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://gkeyll.readthedocs.io/en/latest/": {
+        "title": "Gkeyll documentation",
+        "note": "Primary paper or official formulation/implementation record supporting the stated Two-fluid Maxwell model scope; local execution, trained artifacts and independent physical validation remain separate. Primary paper or official formulation/implementation record supporting the stated Vlasov-Maxwell kinetic model scope; local execution, trained artifacts and independent physical validation remain separate. Primary paper or official formulation/implementation record supporting the stated Vlasov-Poisson electrostatic model scope; local execution, trained artifacts and independent physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://gyrokinetics.gitlab.io/gs2/": {
+        "title": "GS2",
+        "note": "Primary paper or official formulation/implementation record supporting the stated GS2 gyrokinetic solver scope; local execution, trained artifacts and independent physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://home.sandiego.edu/~severn/p480w/note_bohm_sheath_amjp.pdf": {
+        "title": "A note on the plasma sheath and the Bohm criterion",
+        "note": "Author-hosted paper directly derives the cold-ion/Boltzmann-electron sheath-entry criterion. A sound-speed API page alone does not establish sheath formation.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://journals.aps.org/pr/abstract/10.1103/PhysRev.94.511": {
+        "title": "A Model for Collision Processes in Gases. I. Small Amplitude Processes in Charged and Neutral One-Component Systems",
+        "note": "Original BGK paper introduces a model collision operator; this relaxation model is not the full nonlinear Coulomb Landau operator.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://journals.aps.org/pri/abstract/10.1103/PhysRevSeriesI.32.492": {
+        "title": "Discharge From Hot CaO",
+        "note": "Primary paper or official formulation/implementation record supporting the stated Child-Langmuir space-charge-limited flow scope; local execution, trained artifacts and independent physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://openturns.github.io/openturns/1.22/theory/meta_modeling/chaos_basis.html": {
+        "title": "OpenTURNS: Polynomial chaos basis",
+        "note": "Official mathematical formulation of polynomial-chaos response expansions; not evidence of a fitted or validated plasma surrogate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10516960/": {
+        "title": "GS-DeepNet: mastering tokamak plasma equilibria with deep neural networks and the Grad–Shafranov equation",
+        "note": "Primary paper or official formulation/implementation record supporting the stated Grad-Shafranov PINN / GS-DeepNet scope; local execution, trained artifacts and independent physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://scikit-learn.org/stable/modules/clustering.html": {
+        "title": "scikit-learn: Clustering",
+        "note": "Primary paper or official formulation/implementation record supporting the stated K-means plasma-state clustering scope; local execution, trained artifacts and independent physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://scikit-learn.org/stable/modules/decomposition.html": {
+        "title": "2.5. Decomposing signals in components (matrix factorization problems) — scikit-learn 1.9.1 documentation",
+        "note": "Primary paper or official formulation/implementation record supporting the stated PCA diagnostic compression scope; local execution, trained artifacts and independent physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://scikit-learn.org/stable/modules/ensemble.html": {
+        "title": "scikit-learn: Ensembles and random forests",
+        "note": "Primary paper or official formulation/implementation record supporting the stated Random-forest plasma regression scope; local execution, trained artifacts and independent physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://scikit-learn.org/stable/modules/gaussian_process.html": {
+        "title": "scikit-learn: Gaussian Processes",
+        "note": "Primary paper or official formulation/implementation record supporting the stated Gaussian-process plasma surrogate scope; local execution, trained artifacts and independent physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://scikit-learn.org/stable/modules/kernel_ridge.html": {
+        "title": "1.3. Kernel ridge regression — scikit-learn 1.9.1 documentation",
+        "note": "Primary paper or official formulation/implementation record supporting the stated Kernel ridge plasma surrogate scope; local execution, trained artifacts and independent physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://scikit-learn.org/stable/modules/linear_model.html": {
+        "title": "scikit-learn: Linear Models",
+        "note": "Primary paper or official formulation/implementation record supporting the stated Elastic-net plasma regression scope; local execution, trained artifacts and independent physical validation remain separate. Primary paper or official formulation/implementation record supporting the stated Logistic plasma classifier scope; local execution, trained artifacts and independent physical validation remain separate. Primary paper or official formulation/implementation record supporting the stated Ridge plasma regression scope; local execution, trained artifacts and independent physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://scikit-learn.org/stable/modules/svm.html": {
+        "title": "1.4. Support Vector Machines — scikit-learn 1.9.1 documentation",
+        "note": "Primary paper or official formulation/implementation record supporting the stated Support-vector plasma regression scope; local execution, trained artifacts and independent physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://scikit-optimize.readthedocs.io/en/latest/auto_examples/bayesian-optimization.html": {
+        "title": "Bayesian optimization with skopt",
+        "note": "Official GP/acquisition-function optimization example supports the generic method; it does not demonstrate plasma experiment control or the local implementation.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://smileipic.github.io/Smilei/Understand/algorithms.html": {
+        "title": "Smilei: PIC algorithms",
+        "note": "Official Smilei particle push and electromagnetic field-update documentation; no local execution or checkpoint is established. Official electromagnetic PIC algorithm documentation supplies numerical context. A self-consistent electrostatic Poisson reduction must be specified separately.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://sparta.github.io/": {
+        "title": "SPARTA Direct Simulation Monte Carlo (DSMC) Simulator — SPARTA",
+        "note": "Primary paper or official formulation/implementation record supporting the stated Direct simulation Monte Carlo scope; local execution, trained artifacts and independent physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://static.ias.edu/pitp/2016/sites/pitp/files/chew_goldberger_low_1956-1.pdf": {
+        "title": "The Boltzmann equation and the one-fluid hydromagnetic equations in the absence of particle collisions",
+        "note": "Original CGL paper derives an anisotropic one-fluid closure under collisionless/strong-magnetization assumptions; it is not a kinetic solution for arbitrary distributions.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://www.bolsig.laplace.univ-tlse.fr/": {
+        "title": "BOLSIG+",
+        "note": "Primary paper or official formulation/implementation record supporting the stated BOLSIG+ two-term electron transport scope; local execution, trained artifacts and independent physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://www.cambridge.org/core/journals/journal-of-plasma-physics/article/phase-mixing-versus-nonlinear-advection-in-driftkinetic-plasma-turbulence/9F11AFC0CC978686E0820F698F53A0C8": {
+        "title": "Phase mixing versus nonlinear advection in drift-kinetic plasma turbulence",
+        "note": "Primary paper or official formulation/implementation record supporting the stated Drift-kinetic model scope; local execution, trained artifacts and independent physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://www.do-mpc.com/en/latest/": {
+        "title": "Model predictive control python toolbox — do-mpc 5.1.2 documentation",
+        "note": "Primary paper or official formulation/implementation record supporting the stated Model predictive plasma control scope; local execution, trained artifacts and independent physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://www.genecode.org/details.html": {
+        "title": "GENE details",
+        "note": "Primary paper or official formulation/implementation record supporting the stated GENE gyrokinetic solver scope; local execution, trained artifacts and independent physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://www.global-sci.com/cicp/article/view/6911": {
+        "title": "Extended Physics-Informed Neural Networks (XPINNs): A Generalized Space-Time Domain Decomposition Based Deep Learning Framework for Nonlinear Partial Differential Equations",
+        "note": "Primary method or official architecture record for XPINN / domain-decomposed PINN; plasma-task transfer, current local compatibility, fitted weights and universal applicability are not established by this citation.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://www.nature.com/articles/s41586-019-1116-4": {
+        "title": "Predicting disruptive instabilities in controlled fusion plasmas through deep learning",
+        "note": "Publisher-indexed abstract and author repository record identify the FRNN disruption-prediction paper and its DIII-D/JET setting. Direct publisher, PDF and author-repository retrieval failed in this tool.",
+        "access_mode": "publisher_indexed_record_only"
+      },
+      "https://www.nature.com/articles/s41586-021-04301-9": {
+        "title": "Magnetic control of tokamak plasmas through deep reinforcement learning",
+        "note": "Publisher-indexed primary record confirms tokamak magnetic control and MPO algorithm use. Direct publisher/PDF retrieval failed; the PMC mirror returned a browser challenge.",
+        "access_mode": "publisher_indexed_record_only"
+      },
+      "https://www.nature.com/articles/s41586-024-07024-9": {
+        "title": "Avoiding fusion plasma tearing instability with deep reinforcement learning",
+        "note": "Publisher-indexed primary abstract identifies tearing-instability avoidance, not general disruption prediction. Direct publisher/PDF retrieval failed; the PMC mirror returned a browser challenge.",
+        "access_mode": "publisher_indexed_record_only"
+      },
+      "https://www2.eecs.berkeley.edu/Pubs/TechRpts/1994/2621.html": {
+        "title": "A Monte Carlo Collision Model for the Particle-In-Cell Method: Applications to Argon and Oxygen Discharges",
+        "note": "Primary paper or official formulation/implementation record supporting the stated PIC with Monte Carlo collisions scope; local execution, trained artifacts and independent physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://xgboost.readthedocs.io/en/stable/": {
+        "title": "XGBoost Documentation — xgboost 3.4.2 documentation",
+        "note": "Primary paper or official formulation/implementation record supporting the stated Gradient-boosted plasma surrogate scope; local execution, trained artifacts and independent physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      }
+    }
+  },
+  "sources": [
+    {
+      "title": "QLKNN transport surrogate — van de Plassche et al.",
+      "url": "https://arxiv.org/abs/1911.05617",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Classification and method identity; no local replication or readiness promotion."
+    },
+    {
+      "title": "Tokamak magnetic control — Degrave et al.",
+      "url": "https://doi.org/10.1038/s41586-021-04301-9",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Classification and method identity; no local replication or readiness promotion."
+    },
+    {
+      "title": "Neural operators — author documentation",
+      "url": "https://neuraloperator.github.io/dev/theory_guide/neural_operators.html",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Classification and method identity; no local replication or readiness promotion."
+    },
+    {
+      "title": "Physics-informed neural networks — Raissi et al.",
+      "url": "https://arxiv.org/abs/1711.10561",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Classification and method identity; no local replication or readiness promotion."
+    }
+  ],
+  "research": [],
+  "resources": [
+    {
+      "title": "QLKNN transport surrogate — van de Plassche et al.",
+      "href": "https://arxiv.org/abs/1911.05617",
+      "description": "Classification and method identity; no local replication or readiness promotion.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Tokamak magnetic control — Degrave et al.",
+      "href": "https://doi.org/10.1038/s41586-021-04301-9",
+      "description": "Classification and method identity; no local replication or readiness promotion.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Neural operators — author documentation",
+      "href": "https://neuraloperator.github.io/dev/theory_guide/neural_operators.html",
+      "description": "Classification and method identity; no local replication or readiness promotion.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Physics-informed neural networks — Raissi et al.",
+      "href": "https://arxiv.org/abs/1711.10561",
+      "description": "Classification and method identity; no local replication or readiness promotion.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Learning nonlinear operators via DeepONet based on the universal approximation theorem of operators",
+      "href": "https://www.nature.com/articles/s42256-021-00302-5",
+      "description": "Branch/trunk operator architecture; approximation results and empirical task scope.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Predicting disruptive instabilities in controlled fusion plasmas through deep learning",
+      "href": "https://w3.pppl.gov/~ethier/WM_Tang/Nature.568.526.full.pdf",
+      "description": "FRNN disruption forecasting on specified tokamak datasets; forecast discrimination is not deployed control qualification.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Magnetic control of tokamak plasmas through deep reinforcement learning",
+      "href": "https://www.nature.com/articles/s41586-021-04301-9",
+      "description": "Learned magnetic-control policy trained through simulation and experimentally evaluated on TCV.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Physics-informed neural networks: A deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations",
+      "href": "https://www.sciencedirect.com/science/article/pii/S0021999118307125",
+      "description": "Residual-based forward/inverse neural PDE fitting; original method identity, not a guarantee of solver accuracy.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Plasma surrogate modelling using Fourier neural operators",
+      "href": "https://arxiv.org/abs/2311.05967",
+      "description": "FNO surrogates for specified simulated MHD fields and MAST camera observations; journal DOI 10.1088/1741-4326/ad313a.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Sparsified time-dependent Fourier neural operators for fusion simulations",
+      "href": "https://doi.org/10.1063/5.0232503",
+      "description": "Coupled multivariable field prediction for NIMROD quiescent H-mode and GTC kink-mode simulation data; not full particle-distribution reconstruction.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "STFNO: author implementation",
+      "href": "https://github.com/liuyangzhuan/STFNO/blob/master/README.md",
+      "description": "Sparsified connectivity and supported fusion-simulation configurations.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Avoiding fusion plasma tearing instability with deep reinforcement learning",
+      "href": "https://www.nature.com/articles/s41586-024-07024-9",
+      "description": "Tearing-instability avoidance policy evaluated in specified experimental/control conditions.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Physics-informed neural networks for solving forward and inverse Vlasov–Poisson equation via fully kinetic simulation",
+      "href": "https://doi.org/10.1088/2632-2153/ad03d5",
+      "description": "Specific forward/inverse Vlasov–Poisson PINN study with kinetic reference data.",
+      "kind": "Research paper or official method documentation"
+    }
+  ],
+  "config": {},
+  "use_cases": [
+    {
+      "name": "Confinement & transport",
+      "question": "Which model describes the equilibrium or transport quantity you need?",
+      "scope": "Flux surrogates, equilibrium formulations and integrated transport solvers serve different roles. Choose a release, magnetic geometry, species definition and profile contract before comparing them.",
+      "checks": [
+        "Hold out complete discharges, profile regimes and magnetic configurations rather than adjacent samples.",
+        "Check teacher fluxes, profile evolution, equilibrium force balance and boundary constraints against the relevant reference solver."
+      ],
+      "entries": [
+        {
+          "id": "qlknn",
+          "role": "Local turbulent-flux surrogate",
+          "fit": "Emulate a declared QuaLiKiz release inside a configured transport workflow.",
+          "limit": "Release-specific input normalization, stability thresholds and species/flux channels must match; no local fitted artifact is registered."
+        },
+        {
+          "id": "gs-pinn",
+          "role": "Equilibrium reconstruction candidate",
+          "fit": "Infer axisymmetric flux and profile functions from coordinates and magnetic constraints.",
+          "limit": "Diagnostic coverage and inverse-problem identifiability need separate validation; no local task execution is established."
+        }
+      ]
+    },
+    {
+      "name": "Waves & field evolution",
+      "question": "How can you compare field evolution with a compatible physics reference?",
+      "scope": "Linear wave dispersion, MHD evolution and kinetic response have different contracts. Declare equations, discretization, boundary conditions and prediction horizon before comparing operators or residual methods.",
+      "checks": [
+        "Split complete initial conditions and test unseen modes and forecast times.",
+        "Compare field errors, energy balance and PDE residuals with a compatible discretized reference; check the reference discretization error itself."
+      ],
+      "entries": [
+        {
+          "id": "fno",
+          "role": "Synthetic field-operator adapter",
+          "fit": "Map initial transverse fields to two declared times on a 64-point periodic grid.",
+          "limit": "The saved 1D linear Alfvén recipe is supervised, not PINO; it does not establish nonlinear MHD or device prediction."
+        },
+        {
+          "id": "pinn",
+          "role": "Synthetic residual-based adapter",
+          "fit": "Fit transverse fields using coupled linear Alfvén PDE and initial-condition losses.",
+          "limit": "The saved recipe uses fixed coefficients and a fixed initial condition; it is not a device or kinetic solver."
+        },
+        {
+          "id": "pino",
+          "role": "Physics-informed operator candidate",
+          "fit": "Combine operator learning with a specified residual and observation contract.",
+          "limit": "A generic method citation does not establish a local PINO task adapter, checkpoint or plasma benchmark."
+        }
+      ]
+    },
+    {
+      "name": "Kinetic & phase space",
+      "question": "Which representation retains the kinetic information your question needs?",
+      "scope": "Kinetic distribution functions, particle ensembles and reduced fluid closures use distinct representations. Match dimensionality, velocity resolution, field coupling and collision assumptions.",
+      "checks": [
+        "Compare distribution and field histories, moments, conservation and resolution convergence with the relevant kinetic reference.",
+        "Stress velocity-grid recurrence, quadrature, particle noise and collision cross sections where applicable."
+      ],
+      "entries": [
+        {
+          "id": "vlasov-pinn",
+          "role": "Phase-space residual candidate",
+          "fit": "Approximate distributions and fields with kinetic and Poisson constraints.",
+          "limit": "Quadrature and conservation must be checked; its publication citation retains an access-review flag and no local adapter is verified."
+        },
+        {
+          "id": "moment-closure",
+          "role": "Kinetic-to-fluid closure candidate",
+          "fit": "Predict missing stress or heat-flux terms from declared kinetic teacher data.",
+          "limit": "Check stability and conservation inside the coupled fluid solver; held-out closure fit alone is insufficient."
+        }
+      ]
+    },
+    {
+      "name": "Diagnostics & control",
+      "question": "Do you need an alarm score, a predictive model or a closed-loop action?",
+      "scope": "Published fusion applications and generic policy methods retain separate evidence. Causal diagnostics, forecast horizons, actuator constraints and plant dynamics must be declared; no local device controller is qualified.",
+      "checks": [
+        "Split complete shots and machines; enforce causal features and evaluate alarm lead time, missed events and false alarms.",
+        "Evaluate complete closed-loop trajectories, actuator limits, feasibility and plant/model mismatch before interpreting control performance."
+      ],
+      "entries": [
+        {
+          "id": "frnn",
+          "role": "Published disruption-forecasting reference",
+          "fit": "Map causal multichannel shot histories to disruption scores and a declared event horizon.",
+          "limit": "Alarm thresholds and persistence need separate evaluation; publication access remains flagged and no local weights are registered."
+        },
+        {
+          "id": "mpo-control",
+          "role": "Published magnetic-control reference",
+          "fit": "Use an MPO policy with coil-voltage actions and a validated simulator.",
+          "limit": "TCV application scope does not establish transfer to a new plant; the citation retains its access-review flag."
+        },
+        {
+          "id": "tearing-rl",
+          "role": "Published instability-avoidance reference",
+          "fit": "Explore preventive actuator policies using learned instability dynamics.",
+          "limit": "DIII-D application evidence does not qualify a local controller; the citation retains its access-review flag."
+        },
+        {
+          "id": "transformer",
+          "role": "Causal diagnostic candidate",
+          "fit": "Attend over timed multichannel diagnostic sequences with an explicit observation mask.",
+          "limit": "Attention architecture alone does not establish forecasting performance or causal availability of every channel."
+        },
+        {
+          "id": "ppo",
+          "role": "Policy-gradient candidate",
+          "fit": "Train a clipped policy-gradient controller in a specified environment.",
+          "limit": "Rewards, action bounds and simulator fidelity belong to the experiment; a generic PPO reference is not device evidence."
+        }
+      ]
+    },
+    {
+      "id": "fusion-operator-rollout",
+      "name": "Coupled fusion-field surrogate rollout",
+      "question": "How reliably does a learned operator reproduce coupled simulation evolution?",
+      "scope": "Configuration-specific fusion simulation fields.",
+      "checks": [
+        "Hold out simulation cases.",
+        "Check coupled observables and long rollouts.",
+        "Include complete solver/reference cost assumptions."
+      ],
+      "limitation": "Surrogate rollout is not an operational plasma controller.",
+      "entries": [
+        {
+          "id": "st-fno",
+          "role": "Coupled fusion-field operator rollout",
+          "fit": "Configuration-specific multivariable field histories from NIMROD or GTC-style reference runs.",
+          "limit": "A trained surrogate is bounded by its simulator, coupling and regime; it is not an operational plasma-control model."
+        },
+        {
+          "id": "fno",
+          "role": "Fourier neural-operator baseline",
+          "fit": "Fit the operator on matched field discretizations and independent initial-condition splits.",
+          "limit": "A learned operator baseline needs task-specific training and rollout validation."
+        }
+      ]
+    }
+  ],
+  "context": {
+    "lpm": "Kinetic and fluid descriptions, reduced plasma models and learned surrogates."
+  },
+  "studio_path": "A-Physics/Plasma/studio/index.html",
+  "studio_sha256": "3ad7605f327e9a18461f1900a2988f6012da7019f28617ea107956e2991c9459"
+}

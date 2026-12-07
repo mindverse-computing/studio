@@ -1,0 +1,565 @@
+{
+  "built": "2026-12-06",
+  "sources": [
+    {
+      "path": "W-Websites/Studio/website/tools/literature-review.json",
+      "sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df",
+      "kind": "Dated Studio primary-literature additions, bibliography and review notes"
+    },
+    {
+      "path": "W-Websites/Studio/website/tools/diagram-curation.json",
+      "sha256": "a02c5ecb3f4002c4d58b42b0e909a9e5d389fafd3c5fcacb1ccd60dad32c7540",
+      "kind": "Primary-source-informed diagram classifications and method selection"
+    },
+    {
+      "subject": "numerical-methods",
+      "path": "W-Websites/Studio/website/assets/subject-numerical-methods-v2.png",
+      "sha256": "779ea17aa1be991e8f024d3171abc9e352ffb976683ed36d9d360307629742bd",
+      "kind": "Subject concept artwork; no scientific evidence claim"
+    },
+    {
+      "subject": "physics-optimization",
+      "path": "W-Websites/Studio/website/assets/subject-physics-optimization-v2.png",
+      "sha256": "778a6893022e9fecc857dc51341e1d11882f46ce1fedca7253ba7d5bc5aa4b20",
+      "kind": "Subject concept artwork; no scientific evidence claim"
+    },
+    {
+      "subject": "physics-simulation",
+      "path": "W-Websites/Studio/website/assets/subject-physics-simulation-v2.png",
+      "sha256": "23e5ec93bdc6697dbf7c8c3c846c3abf73b452216e8669a10f736d9133e6294f",
+      "kind": "Subject concept artwork; no scientific evidence claim"
+    },
+    {
+      "path": "A-Physics-AI/mind-map/model-mind-map/map-data.json",
+      "sha256": "6ce1ddcbab37dba0c3b5b6e2f0a878807300a5ca206288b7c40024585964ae2f",
+      "kind": "Subject model mind-map branches"
+    },
+    {
+      "subject": "physics-ai",
+      "path": "W-Websites/Studio/website/assets/subject-physics-ai.jpg",
+      "sha256": "4c51418551f18530eb2dbccab52a0cfaeb81ecd9ba66f511be51f959b1db2bd9",
+      "kind": "Subject concept artwork; no scientific evidence claim"
+    },
+    {
+      "subject": "physics-ai",
+      "path": "A-Physics-AI/model-registry/registry.json",
+      "sha256": "2b10777e35fa9ce5b1cd64a21ac002f63f9e25cf5f89808ea2f5b152f51af693",
+      "models": 39,
+      "snapshot": "A-Physics-AI/studio/assets/catalog.js",
+      "snapshot_sha256": "28250baaf4b4c3292bd016cfe8ed8372c030454f176ad2f7d993a521bc31dfc3",
+      "policy": "Read-only import. Readiness, artifacts and per-citation states are inherited, not promoted or re-audited."
+    },
+    {
+      "subject": "physics-ai",
+      "path": "A-Physics-AI/studio/index.html",
+      "sha256": "7b150913f7680a397f03e58676f2dce54cb7771d1356464d7f8086ed385d3766",
+      "kind": "standalone studio presentation"
+    },
+    {
+      "subject": "physics-ai",
+      "path": "A-Physics-AI/studio/resources.html",
+      "sha256": "034a3835de4424f46eb6d530c83c1c140149d7bfc9315c3f51bc0c71d3235d8a",
+      "kind": "Original studio resource descriptions"
+    },
+    {
+      "path": "A-Physics/Fluid/mind-map/model-mind-map/map-data.json",
+      "sha256": "e62dd1daf8f1789cd49d3e7f73633c3eb0b1d7f36f632ae6fb55481ce0117591",
+      "kind": "Subject model mind-map branches"
+    },
+    {
+      "subject": "fluid",
+      "path": "W-Websites/Studio/website/assets/subject-fluid.jpg",
+      "sha256": "13573cdd884f9e38c07e4fc61dda81e3dc61659f7e5ec873b7b93bb5a8f84d77",
+      "kind": "Subject concept artwork; no scientific evidence claim"
+    },
+    {
+      "subject": "fluid",
+      "path": "A-Physics/Fluid/model-registry/registry.json",
+      "sha256": "2b199fce45e84f33e0ac437a81c3bbd3f0222595f4726e384a732d803ab012ba",
+      "models": 49,
+      "snapshot": "A-Physics/Fluid/studio/assets/catalog.js",
+      "snapshot_sha256": "092fc6613ba45b66e13b7027cdccb574272031e6f69da04443ea46e30af55515",
+      "policy": "Read-only import. Readiness, artifacts and per-citation states are inherited, not promoted or re-audited."
+    },
+    {
+      "subject": "fluid",
+      "path": "A-Physics/Fluid/studio/index.html",
+      "sha256": "eab0ad470a0467829d5f8feee89b5d33540ef5af7b2e0ca67034c31c064cce24",
+      "kind": "standalone studio presentation"
+    },
+    {
+      "path": "A-Physics/Plasma/mind-map/model-mind-map/map-data.json",
+      "sha256": "b02e538021df56fb0e22b71316bb44ca23038f8d52c2c6260c3ed5bc949b8961",
+      "kind": "Subject model mind-map branches"
+    },
+    {
+      "subject": "plasma",
+      "path": "W-Websites/Studio/website/assets/subject-plasma.jpg",
+      "sha256": "bcafe723464614c3e6c2cd998aba6d9da81f92c736405e5876b43d1ec54fc069",
+      "kind": "Subject concept artwork; no scientific evidence claim"
+    },
+    {
+      "subject": "plasma",
+      "path": "A-Physics/Plasma/model-registry/registry.json",
+      "sha256": "1640148d04f22980580a2b33c231715b74d90371e5989823041ce2def89829d4",
+      "models": 49,
+      "snapshot": "A-Physics/Plasma/studio/assets/catalog.js",
+      "snapshot_sha256": "3a4f0aec4f3d1398e4f3f05db12d20f64e64f453bb583192e530ab91a645b616",
+      "policy": "Read-only import. Readiness, artifacts and per-citation states are inherited, not promoted or re-audited."
+    },
+    {
+      "subject": "plasma",
+      "path": "A-Physics/Plasma/studio/index.html",
+      "sha256": "3ad7605f327e9a18461f1900a2988f6012da7019f28617ea107956e2991c9459",
+      "kind": "standalone studio presentation"
+    },
+    {
+      "subject": "thermal",
+      "path": "W-Websites/Studio/website/assets/subject-thermal.jpg",
+      "sha256": "8be77f94d03795844d6d7315320c67f22d2ce9b37d5f90babd71147dad9563db",
+      "kind": "Subject concept artwork; no scientific evidence claim"
+    },
+    {
+      "subject": "electrodynamics",
+      "path": "W-Websites/Studio/website/assets/subject-electrodynamics.jpg",
+      "sha256": "ee6e87c964d46699379e35cd8319f7b48b2571cafa84aac3ce93b6b5467b6427",
+      "kind": "Subject concept artwork; no scientific evidence claim"
+    },
+    {
+      "path": "B-Quantum-AI/Algorithms/mind-map/model-mind-map/map-data.json",
+      "sha256": "4c0ef381cf142cf44458d84d08dea78f3f74f7ff426d943548a814af9f77e868",
+      "kind": "Subject model mind-map branches"
+    },
+    {
+      "subject": "algorithms",
+      "path": "W-Websites/Studio/website/assets/subject-algorithms-v2.png",
+      "sha256": "84a30960dcb8295828d3c5f8bef1c41daaec1579d6310b2c0eb966c873683926",
+      "kind": "Subject concept artwork; no scientific evidence claim"
+    },
+    {
+      "subject": "algorithms",
+      "path": "B-Quantum-AI/Algorithms/model-registry/registry.json",
+      "sha256": "229a515c6eb74a66be59d5a6b85f9d697aec848ff1a3ed4e9089c10c25b2a30c",
+      "models": 30,
+      "snapshot": "B-Quantum-AI/Algorithms/studio/assets/catalog.js",
+      "snapshot_sha256": "9f0c4b92402809282f2520568fb609c133a9e01090bd2900b5bd581156aac434",
+      "policy": "Read-only import. Readiness, artifacts and per-citation states are inherited, not promoted or re-audited."
+    },
+    {
+      "subject": "algorithms",
+      "path": "B-Quantum-AI/Algorithms/studio/index.html",
+      "sha256": "2e28c5ad50311d9d8eb68bbad84722964362a36f9b0ca763feb6404eedc37822",
+      "kind": "standalone studio presentation"
+    },
+    {
+      "path": "B-Quantum-AI/Optimization/mind-map/model-mind-map/map-data.json",
+      "sha256": "dc030371db46201f40568c97c4d8f620ab9c9f8030c0bb025f787571fbc84b4e",
+      "kind": "Subject model mind-map branches"
+    },
+    {
+      "subject": "optimization",
+      "path": "W-Websites/Studio/website/assets/subject-optimization.jpg",
+      "sha256": "b248fff0f49b5e939a3e35f58a287e91d2fdaf5b7ac80dbace864ba0622fa035",
+      "kind": "Subject concept artwork; no scientific evidence claim"
+    },
+    {
+      "subject": "optimization",
+      "path": "B-Quantum-AI/Optimization/model-registry/registry.json",
+      "sha256": "c5c711a7d44cb0d704951748606337925382eb55a1d01a4ae6a6062b651aa791",
+      "models": 24,
+      "snapshot": "B-Quantum-AI/Optimization/studio/assets/catalog.js",
+      "snapshot_sha256": "bc875dcb8cbd90d160eaba17b242fdb19678a9a91bfd7a59d34b6fefd2c2eedd",
+      "policy": "Read-only import. Readiness, artifacts and per-citation states are inherited, not promoted or re-audited."
+    },
+    {
+      "subject": "optimization",
+      "path": "B-Quantum-AI/Optimization/studio/index.html",
+      "sha256": "d2f35bce4a9f7e846c58262b2437feeb96baac18e7af7b67fa669e6039ccef52",
+      "kind": "standalone studio presentation"
+    },
+    {
+      "path": "B-Quantum-AI/Simulation/mind-map/model-mind-map/map-data.json",
+      "sha256": "a06b3af20bec1385c510297adc9ef3169175f89c09b32084c726f01cce9500f0",
+      "kind": "Subject model mind-map branches"
+    },
+    {
+      "subject": "simulation",
+      "path": "W-Websites/Studio/website/assets/subject-simulation-v2.png",
+      "sha256": "e61cf14aa64e0b812cd96beceb95a22b040bb7bf383c052eb329756b74fad106",
+      "kind": "Subject concept artwork; no scientific evidence claim"
+    },
+    {
+      "subject": "simulation",
+      "path": "B-Quantum-AI/Simulation/model-registry/registry.json",
+      "sha256": "bd118e05e48ec9105b4a8cc8e12d98b1d8d76890e5d92392e8b8a2f5df096063",
+      "models": 32,
+      "snapshot": "B-Quantum-AI/Simulation/studio/assets/catalog.js",
+      "snapshot_sha256": "d28acdb517f53149aa33432f59529b3a51ab16f6d2bfba64cbd7c894071b6e1f",
+      "policy": "Read-only import. Readiness, artifacts and per-citation states are inherited, not promoted or re-audited."
+    },
+    {
+      "subject": "simulation",
+      "path": "B-Quantum-AI/Simulation/studio/index.html",
+      "sha256": "8f04f6030b88dda3f6e7827b9f2e5217f79a923193abf8e150999a6e3c9bbcff",
+      "kind": "standalone studio presentation"
+    },
+    {
+      "path": "B-Quantum-AI/QML/mind-map/model-mind-map/map-data.json",
+      "sha256": "ad1ce0e440f33402590da3c0cba22c99208c82977cf7314aca5e4ebd61e7eace",
+      "kind": "Subject model mind-map branches"
+    },
+    {
+      "subject": "qml",
+      "path": "W-Websites/Studio/website/assets/subject-qml.jpg",
+      "sha256": "58534979159ec7e533a2b2154fbc80cb849a2f9061c5087dde1362f999894515",
+      "kind": "Subject concept artwork; no scientific evidence claim"
+    },
+    {
+      "subject": "qml",
+      "path": "B-Quantum-AI/QML/model-registry/registry.json",
+      "sha256": "1426b4859adbe60ff1c5f9e6f5693959566f70c8ba5fc9f3633b9b669fe59584",
+      "models": 26,
+      "snapshot": "B-Quantum-AI/QML/studio/assets/catalog.js",
+      "snapshot_sha256": "79b3477ed9d6fe17c15332b84b361976a83a3d517f34a8329408e0fcf1c0c1ee",
+      "policy": "Read-only import. Readiness, artifacts and per-citation states are inherited, not promoted or re-audited."
+    },
+    {
+      "subject": "qml",
+      "path": "B-Quantum-AI/QML/studio/index.html",
+      "sha256": "2acd4662e6659b7870add4ea8db6ec5fa3fded3ddc6e9ce1f4cf984128b4adc5",
+      "kind": "standalone studio presentation"
+    },
+    {
+      "path": "C-Quantum/Error-Correction/mind-map/model-mind-map/map-data.json",
+      "sha256": "8b77c42ec01dcf89d941caefa432364fc9d6dbaf87c998d8de13dcb75465dc22",
+      "kind": "Subject model mind-map branches"
+    },
+    {
+      "subject": "error-correction",
+      "path": "W-Websites/Studio/website/assets/subject-error-correction.jpg",
+      "sha256": "620703225032f466fff8ec532eb36979a24d049b4c971ca92237f22b358dd93e",
+      "kind": "Subject concept artwork; no scientific evidence claim"
+    },
+    {
+      "subject": "error-correction",
+      "path": "C-Quantum/Error-Correction/model-registry/registry.json",
+      "sha256": "547e1f9760bdf7b7807525ddfcaccaa3cb3887a819e0b7265a638220707d5a79",
+      "models": 41,
+      "snapshot": "C-Quantum/Error-Correction/studio/assets/catalog.js",
+      "snapshot_sha256": "642769bcd7cc951bdc15059ac4226c5c1dd45ddb54cb9ddda0c7d82e03b26423",
+      "policy": "Read-only import. Readiness, artifacts and per-citation states are inherited, not promoted or re-audited."
+    },
+    {
+      "subject": "error-correction",
+      "path": "C-Quantum/Error-Correction/studio/index.html",
+      "sha256": "5770d0c1794c6a3220388415437de37e1a4eee2a8a7ec4c2a4ec364f0de2e97c",
+      "kind": "standalone studio presentation"
+    },
+    {
+      "path": "C-Quantum/Generative-Quantum/mind-map/model-mind-map/map-data.json",
+      "sha256": "d2f2f57279cec277248a556f78598f496a464b7066ec703f318544d68e30609e",
+      "kind": "Subject model mind-map branches"
+    },
+    {
+      "subject": "generative-quantum",
+      "path": "W-Websites/Studio/website/assets/subject-generative-quantum.jpg",
+      "sha256": "0a97d5ad34df114f65dbcabff4e0c22a7211fa3ca9fe3c0365d93fb54024202f",
+      "kind": "Subject concept artwork; no scientific evidence claim"
+    },
+    {
+      "subject": "generative-quantum",
+      "path": "C-Quantum/Generative-Quantum/model-registry/registry.json",
+      "sha256": "514a1a64bb8a4ec2c205d3e567fc4cf6482b16b84386f7af8ac18fe87b1587d0",
+      "models": 17,
+      "snapshot": "C-Quantum/Generative-Quantum/studio/assets/catalog.js",
+      "snapshot_sha256": "6eb1863bf1d6f3fc9f6627f05feda66079faa9808669fc951c05286d0eb78945",
+      "policy": "Read-only import. Readiness, artifacts and per-citation states are inherited, not promoted or re-audited."
+    },
+    {
+      "subject": "generative-quantum",
+      "path": "C-Quantum/Generative-Quantum/studio/index.html",
+      "sha256": "24bc20b16885351ae02fb5dfa88d173e41da9404ce572b88740d6252200f9ed6",
+      "kind": "standalone studio presentation"
+    },
+    {
+      "path": "C-Quantum/Chemistry/mind-map/model-mind-map/map-data.json",
+      "sha256": "68b159085f79d277406c84cf7eb70692d47ef3c36cb9769afb4aa6e544ecb00e",
+      "kind": "Subject model mind-map branches"
+    },
+    {
+      "subject": "chemistry",
+      "path": "W-Websites/Studio/website/assets/subject-chemistry.jpg",
+      "sha256": "f68d035a3a8fa1e436cfc48915c6fa2a19523557d7ac5b2dac3acef134c3aef0",
+      "kind": "Subject concept artwork; no scientific evidence claim"
+    },
+    {
+      "subject": "chemistry",
+      "path": "C-Quantum/Chemistry/model-registry/registry.json",
+      "sha256": "4704b4e41db46d568cb67be400b2e915ce39857d81f7447bd98dad8d194a3329",
+      "models": 51,
+      "snapshot": "C-Quantum/Chemistry/studio/assets/catalog.js",
+      "snapshot_sha256": "9cd06d0e0ee3728ee382dde34edb6931210ec53a2fa953ddf19cecd81ed712f0",
+      "policy": "Read-only import. Readiness, artifacts and per-citation states are inherited, not promoted or re-audited."
+    },
+    {
+      "subject": "chemistry",
+      "path": "C-Quantum/Chemistry/studio/index.html",
+      "sha256": "ff9e8c0908fbfa1651f45f1647e553edb47d899369a853e1b9a2643f11213f72",
+      "kind": "standalone studio presentation"
+    },
+    {
+      "path": "C-Quantum/Matter/mind-map/model-mind-map/map-data.json",
+      "sha256": "eb97016a401ad1f675cc2be1ca360c20d37f052842d4c15bf83b0edcb24aa60e",
+      "kind": "Subject model mind-map branches"
+    },
+    {
+      "subject": "matter",
+      "path": "W-Websites/Studio/website/assets/subject-matter.jpg",
+      "sha256": "9afcb676ffa6ae3661bf2a4342b4acda1bd36d703feab20a1eb868c2f2e84786",
+      "kind": "Subject concept artwork; no scientific evidence claim"
+    },
+    {
+      "subject": "matter",
+      "path": "C-Quantum/Matter/model-registry/registry.json",
+      "sha256": "3e95798af3724b18e21ece7f7303163f84f4d70b64085b7abc1ef306a4d2aeee",
+      "models": 36,
+      "snapshot": "C-Quantum/Matter/studio/assets/catalog.js",
+      "snapshot_sha256": "2a9bd2a5868231f43d7c82989a87ae96368ca5c847e1fc4465fe3cdd25659477",
+      "policy": "Read-only import. Readiness, artifacts and per-citation states are inherited, not promoted or re-audited."
+    },
+    {
+      "subject": "matter",
+      "path": "C-Quantum/Matter/studio/index.html",
+      "sha256": "8e2413c3e3dcb0a7c1cca4d819ed063541071ddf3f1d56405a35ce795bbddf87",
+      "kind": "standalone studio presentation"
+    },
+    {
+      "subject": "quantum-field",
+      "path": "W-Websites/Studio/website/assets/subject-quantum-fields-mindverse.jpg",
+      "sha256": "3ef6039a1d4c93281e1952a908f548ddb829f86ccf19f1d9bcc516df771a4c80",
+      "kind": "Subject concept artwork; no scientific evidence claim"
+    },
+    {
+      "subject": "biophasor",
+      "path": "W-Websites/Studio/website/assets/subject-biophasor-v2.png",
+      "sha256": "9a920ba778d0c39d76b7168a803f38e8de2c650559029f7db4e3f8b24330f648",
+      "kind": "Subject concept artwork; no scientific evidence claim"
+    },
+    {
+      "subject": "neurophasor",
+      "path": "W-Websites/Studio/website/assets/subject-neurophasor-v2.png",
+      "sha256": "0658d4773c8ea0806076bb5210a217c12034d4b581773c21068019298b0aedad",
+      "kind": "Subject concept artwork; no scientific evidence claim"
+    },
+    {
+      "subject": "regulatory-networks",
+      "path": "W-Websites/Studio/website/assets/subject-regulatory-networks-v2.png",
+      "sha256": "84fa1b110b9b84983facfb64e4494fe4df4d08b275f91a3f83b42965489eeca7",
+      "kind": "Subject concept artwork; no scientific evidence claim"
+    },
+    {
+      "path": "B-Omics/mind-map/mind-map-ml/map-data.json",
+      "sha256": "301fef2c8852131d8f20d79d3c2f4c61dd14e86b854756e87919cc34b1a56d3d",
+      "kind": "Subject model mind-map branches"
+    },
+    {
+      "subject": "omics",
+      "path": "W-Websites/Studio/website/assets/subject-omics.jpg",
+      "sha256": "42e1816041a1221cac0ba6325bfac07409bd25b14b88fb8fdf3dd61b243d4d56",
+      "kind": "Subject concept artwork; no scientific evidence claim"
+    },
+    {
+      "subject": "omics",
+      "path": "B-Omics/model-registry/registry.json",
+      "sha256": "d79f2fa2c0aa69e19c4c8a0241e98f71929f9dccd7e8ed88237959f61a8977bc",
+      "models": 36,
+      "snapshot": "B-Omics/studio/assets/catalog.js",
+      "snapshot_sha256": "4a9c7ffcc497b3d931684362a05a620a5bad42924cbca8a52430e4c4af220b4f",
+      "policy": "Read-only import. Readiness, artifacts and per-citation states are inherited, not promoted or re-audited."
+    },
+    {
+      "subject": "omics",
+      "path": "B-Omics/studio/index.html",
+      "sha256": "9d5806c2838672d6b4575cfe24eb38599a07c8495554e7e09a79fb5397896b03",
+      "kind": "standalone studio presentation"
+    },
+    {
+      "path": "B-BCI/mind-map/BCI/mind-map-BCI-ml/map-data.json",
+      "sha256": "f73d09e934dae8c51493c4a87553ccc469c5e3f2374844ff9ef0e5dc83045cd9",
+      "kind": "Subject model mind-map branches"
+    },
+    {
+      "subject": "bci",
+      "path": "W-Websites/Studio/website/assets/subject-bci.jpg",
+      "sha256": "732f4054cef313b7a09a8bfedd324b4562e0864c75a0251c9b4d2036cd53a9e7",
+      "kind": "Subject concept artwork; no scientific evidence claim"
+    },
+    {
+      "subject": "bci",
+      "path": "B-BCI/model-registry/registry.json",
+      "sha256": "009d9bdab6b32992fdbae405ad2078dca07ed84e6ae3d5d7ca729f7e8bae3811",
+      "models": 33,
+      "snapshot": "B-BCI/studio/assets/catalog.js",
+      "snapshot_sha256": "5cbc0615f862d30f878a2363b16341e7ba2bfe9e75bdee4e5318be4a56290e71",
+      "policy": "Read-only import. Readiness, artifacts and per-citation states are inherited, not promoted or re-audited."
+    },
+    {
+      "subject": "bci",
+      "path": "B-BCI/studio/index.html",
+      "sha256": "a079fcbb4cf5ff3e269ebd4db4201dd96d9f2caa0871674df59ba39c8235d6e2",
+      "kind": "standalone studio presentation"
+    },
+    {
+      "subject": "econometrics",
+      "path": "W-Websites/Studio/website/assets/subject-econometrics-v2.png",
+      "sha256": "fc4d8eebab5b7011e9bc2c6016be8b6f01fcb3d12970507fc1eab2d79917336e",
+      "kind": "Subject concept artwork; no scientific evidence claim"
+    },
+    {
+      "path": "D-Finance/Options/mind-map/model-mind-map/map-data.json",
+      "sha256": "b2e5b74936145111ee4debc027aceca390bff29bb4af33f042b434956d6dfbd4",
+      "kind": "Subject model mind-map branches"
+    },
+    {
+      "subject": "options",
+      "path": "W-Websites/Studio/website/assets/subject-options.jpg",
+      "sha256": "9e1d264576a9341db8750e11eff9afaf2107177ad77be0442e0d488a6c7edd46",
+      "kind": "Subject concept artwork; no scientific evidence claim"
+    },
+    {
+      "subject": "options",
+      "path": "D-Finance/Options/model-registry/registry.json",
+      "sha256": "7764d053324cdd2a0cd6a3ad687f0ed160aa127045dbd9c4c5f6d0562872aa7b",
+      "models": 18,
+      "snapshot": "D-Finance/Options/studio/assets/catalog.js",
+      "snapshot_sha256": "a73dfcec8212ff0a93b5a372b1f2244c397b3cae740ce0a6db6482cad673bbf9",
+      "policy": "Read-only import. Readiness, artifacts and per-citation states are inherited, not promoted or re-audited."
+    },
+    {
+      "subject": "options",
+      "path": "D-Finance/Options/studio/index.html",
+      "sha256": "412d17c82c91b8221c0baa1dc8c11e2ad609c5c519816c9759728779298ea675",
+      "kind": "standalone studio presentation"
+    },
+    {
+      "path": "D-Finance/Portfolio/mind-map/model-mind-map/map-data.json",
+      "sha256": "a2cad05f38bb500fe01e8a0443619a8f3678b5594c7e37a151ab0010deaf7e47",
+      "kind": "Subject model mind-map branches"
+    },
+    {
+      "subject": "portfolio",
+      "path": "W-Websites/Studio/website/assets/subject-portfolio.jpg",
+      "sha256": "b28940d14efa3649b19b12f8e8e2b2e104e0f33e5b1c07c5773a39a0345338ed",
+      "kind": "Subject concept artwork; no scientific evidence claim"
+    },
+    {
+      "subject": "portfolio",
+      "path": "D-Finance/Portfolio/model-registry/registry.json",
+      "sha256": "309787b0215ddc4a302553d248f837d5c89510af0153279e35f570605bd3ab30",
+      "models": 25,
+      "snapshot": "D-Finance/Portfolio/studio/assets/catalog.js",
+      "snapshot_sha256": "e83b2012400c4609e4b1522ecfe069390ed00dfbb912d745eae0ae0a98f5e5ea",
+      "policy": "Read-only import. Readiness, artifacts and per-citation states are inherited, not promoted or re-audited."
+    },
+    {
+      "subject": "portfolio",
+      "path": "D-Finance/Portfolio/studio/index.html",
+      "sha256": "02d1442281a48985c41d7e734118e1f9f198848a495baa9b71b9ce6282aba927",
+      "kind": "standalone studio presentation"
+    },
+    {
+      "path": "D-Finance/Market/mind-map/model-mind-map/map-data.json",
+      "sha256": "d1a940266c5186664cbc88341b6b6d4ec24394bcdc84a9e763a2ff3a0b002a22",
+      "kind": "Subject model mind-map branches"
+    },
+    {
+      "subject": "market",
+      "path": "W-Websites/Studio/website/assets/subject-market.jpg",
+      "sha256": "28f72aff420f80135c1241b13f40e109cdbc96e85a47a5e64aab2388b05edd4e",
+      "kind": "Subject concept artwork; no scientific evidence claim"
+    },
+    {
+      "subject": "market",
+      "path": "D-Finance/Market/model-registry/registry.json",
+      "sha256": "a1dd2c5761463cc4e7637ba3248016c2cf94bbd57baf8c2d78d31e2d85ab3b3e",
+      "models": 21,
+      "snapshot": "D-Finance/Market/studio/assets/catalog.js",
+      "snapshot_sha256": "32143d3c09885e542dc0856a7e8ce7b533f61a038061fca689c31c743c2ed1e4",
+      "policy": "Read-only import. Readiness, artifacts and per-citation states are inherited, not promoted or re-audited."
+    },
+    {
+      "subject": "market",
+      "path": "D-Finance/Market/studio/index.html",
+      "sha256": "ccaa3f5a7c7a40dbebe62403995d39c1604f7f6e437969bc0270b19fea9b350e",
+      "kind": "standalone studio presentation"
+    },
+    {
+      "path": "D-Finance/Futures/model-mind-map/map-data.json",
+      "sha256": "9587c5d1f658a7433a18b5d19880bc3bd067dd4481f6d72d3a566d81ed0af7e7",
+      "kind": "Subject model mind-map branches"
+    },
+    {
+      "subject": "futures",
+      "path": "W-Websites/Studio/website/assets/subject-futures.jpg",
+      "sha256": "f2efaa9aab9eea63c8954e999e4fb072524baa8f5435b106101213e67f963352",
+      "kind": "Subject concept artwork; no scientific evidence claim"
+    },
+    {
+      "subject": "futures",
+      "path": "D-Finance/Futures/model-registry/registry.json",
+      "sha256": "e8248c0814669be75fe57f4e5765e436cb9c6ec5214cdda3022177f9871ab9bf",
+      "models": 23,
+      "snapshot": "D-Finance/Futures/studio/assets/catalog.js",
+      "snapshot_sha256": "0211d967461c94e6265c4e0eb266676cb6e798ed29173519bfe0273bb36ec0b1",
+      "policy": "Read-only import. Readiness, artifacts and per-citation states are inherited, not promoted or re-audited."
+    },
+    {
+      "subject": "futures",
+      "path": "D-Finance/Futures/studio/index.html",
+      "sha256": "023fe64755716f1b19e63c9306eeda335c844dce6998b328a948e6f017d80f8e",
+      "kind": "standalone studio presentation"
+    },
+    {
+      "subject": "quantum-finance",
+      "path": "W-Websites/Studio/website/assets/subject-quantum-finance-v2.png",
+      "sha256": "fbb9785231336d42c77b7c185d7e13b2600af517b87615a504c80020e584b444",
+      "kind": "Subject concept artwork; no scientific evidence claim"
+    },
+    {
+      "subject": "mathematical-structure-tactics",
+      "path": "W-Websites/Studio/website/assets/subject-mathematical-structure-tactics-v2.png",
+      "sha256": "852350a4032a043f9aaeb2d23216cd6f8f1ca6aa05430c38993b31bf628a6539",
+      "kind": "Subject concept artwork; no scientific evidence claim"
+    },
+    {
+      "subject": "modern-algebra",
+      "path": "W-Websites/Studio/website/assets/subject-modern-algebra-v2.png",
+      "sha256": "54debc4abb6d6b57542fcc6781e58821153e32cb1cde4fb03ad5f18a0c80fd6a",
+      "kind": "Subject concept artwork; no scientific evidence claim"
+    },
+    {
+      "subject": "topology",
+      "path": "W-Websites/Studio/website/assets/subject-topology-v2.png",
+      "sha256": "1192ffa37aa3359d9b32681d17ee46db95cadbdf4c1fe7812e32182a537a1742",
+      "kind": "Subject concept artwork; no scientific evidence claim"
+    },
+    {
+      "subject": "quantum-linear-algebra",
+      "path": "W-Websites/Studio/website/assets/subject-quantum-linear-algebra-v2.png",
+      "sha256": "e560d0781743ce1183a6c0a802f6109307c4f9bd4d2823fdd70d0c49c51cd16b",
+      "kind": "Subject concept artwork; no scientific evidence claim"
+    },
+    {
+      "subject": "group-theory-representation",
+      "path": "W-Websites/Studio/website/assets/subject-group-theory-representation-v2.png",
+      "sha256": "867872ddeaf0694903c93fefbabe169be749f1359625c75414933764410aa83b",
+      "kind": "Subject concept artwork; no scientific evidence claim"
+    },
+    {
+      "subject": "algebraic-topology",
+      "path": "W-Websites/Studio/website/assets/subject-algebraic-topology-v2.png",
+      "sha256": "7c6d285f6116d6d2b4ea432634efa6a955ff516faecc3eefd2dd04a8306ad709",
+      "kind": "Subject concept artwork; no scientific evidence claim"
+    }
+  ]
+}

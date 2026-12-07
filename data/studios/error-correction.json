@@ -1,0 +1,869 @@
+{
+  "reference_reviews": {
+    "reviewed": "2026-12-04",
+    "scope": "Every current external citation has retrieved primary-source identity and high-level scope review. Not a full-text implementation audit or scientific reproduction.",
+    "sources": {
+      "https://arxiv.org/abs/1009.3639": {
+        "title": "Robust randomized benchmarking of quantum processes",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1009.3639",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "0110cf9e66fa36b79a186fa2cb8f102682757adf0b7d3f0215ee591ab8625d15"
+      },
+      "https://arxiv.org/abs/1111.4022": {
+        "title": "Surface code quantum computing by lattice surgery",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1111.4022",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "49bc7b7f487286651741f7636de702fd1b2e3963d86aeaee08fca337ee984bbb"
+      },
+      "https://arxiv.org/abs/1209.2426": {
+        "title": "Magic state distillation with low overhead",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1209.2426",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "396f49bc960ff941e5af75c77f3410abc20bb8dac3f23f8feac1f133622a5838"
+      },
+      "https://arxiv.org/abs/1312.2017": {
+        "title": "Dynamically protected cat-qubits: a new paradigm for universal quantum computation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1312.2017",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "a1ee076a303c484a0ea56e76606c1419620c09e90d11e4117f70f0a7dc1b5078"
+      },
+      "https://arxiv.org/abs/1602.00008": {
+        "title": "New class of quantum error-correcting codes for a bosonic mode",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1602.00008",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "8726b251e27cd11eb4143d4b63d8ca5981392b02d74d5070fb3b90c04f0569cb"
+      },
+      "https://arxiv.org/abs/1603.05681": {
+        "title": "Hybrid Quantum-Classical Hierarchy for Mitigation of Decoherence and Determination of Excited States",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1603.05681",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "e3bf29333f9c9df1cbd750c681f4f56504f95f555d7aa85d4df86316b700427c"
+      },
+      "https://arxiv.org/abs/2307.09025": {
+        "title": "qecGPT: decoding Quantum Error-correcting Codes with Generative Pre-trained Transformers",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/2307.09025",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "506cdc41afab467b67c1f412c4c151754b07aeea6f6dc834ff013469a534030a"
+      },
+      "https://arxiv.org/abs/2503.21374": {
+        "title": "Generative Decoding for Quantum Error-correcting Codes",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/2503.21374",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "0635f146aa7bc450c3a0dfeed6275170b0dde638deea5f5325ebea3772fb38bd"
+      },
+      "https://arxiv.org/abs/quant-ph/0008040": {
+        "title": "Encoding a qubit in an oscillator",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/quant-ph/0008040",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "6a249a82970dc064562a8902785c7ce90b0a4ccf604f6e1042a9d2648ade24a7"
+      },
+      "https://arxiv.org/abs/quant-ph/0605138": {
+        "title": "Topological Quantum Distillation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/quant-ph/0605138",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "8c28bdc97e5b92ea338410ecc4cac2141a098a83ce95a3f2e4ed033fc5805491"
+      },
+      "https://arxiv.org/abs/quant-ph/9512032": {
+        "title": "Good Quantum Error-Correcting Codes Exist",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/quant-ph/9512032",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "07a714293d8b6387a3ee36396a3d6846c36600db22eb1556411abad901823062"
+      },
+      "https://arxiv.org/abs/quant-ph/9705052": {
+        "title": "Stabilizer Codes and Quantum Error Correction",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/quant-ph/9705052",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "20fb324ed2c146c4c389d173fbd28ef17d63111d38458dcda5b26016e75784c4"
+      },
+      "https://arxiv.org/abs/quant-ph/9707021": {
+        "title": "Fault-tolerant quantum computation by anyons",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/quant-ph/9707021",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "d38c00651fad56f1f0288386166be3d2372919dc48ccdfe27d538678d3d96f29"
+      },
+      "https://github.com/NVIDIA/Ising-Decoding": {
+        "title": "GitHub - NVIDIA/Ising-Decoding: A set of training recipes for AI Quantum Error Correction Decoders · GitHub",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://github.com/NVIDIA/Ising-Decoding",
+        "fragment_present": null,
+        "note": "Vendor-authored decoder recipes and external checkpoints; configurations, model license and deployment requirements are release-specific. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "478f9bc91718010a5bbe281f0fda39a5f98691081f30ef239921e35383c197da"
+      },
+      "https://github.com/quantumlib/Stim": {
+        "title": "GitHub - quantumlib/Stim: A fast stabilizer circuit library. · GitHub",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://github.com/quantumlib/Stim",
+        "fragment_present": null,
+        "note": "Official stabilizer-circuit simulation and detector-model software; not a generic non-Clifford statevector simulator. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "98d95145449486b2db3d0b6baf9f1ec9b06cb3926637443efc2f666c91633551"
+      },
+      "https://mitiq.readthedocs.io/en/stable/guide/cdr.html": {
+        "title": "Clifford Data Regression — Mitiq 1.1.0 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://mitiq.readthedocs.io/en/stable/guide/cdr.html",
+        "fragment_present": null,
+        "note": "Official software terminology and technique documentation; mitigation is distinct from fault-tolerant correction. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "c1422d50ed667d2adc81eeea3de4956895f04faa38995486b381683e1f6fc6c3"
+      },
+      "https://mitiq.readthedocs.io/en/stable/guide/ddd.html": {
+        "title": "Digital Dynamical Decoupling — Mitiq 1.1.0 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://mitiq.readthedocs.io/en/stable/guide/ddd.html",
+        "fragment_present": null,
+        "note": "Official software terminology and technique documentation; mitigation is distinct from fault-tolerant correction. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "3ac16b57e87d7118a2598687718191eac414034006cfc364450987d270818a65"
+      },
+      "https://mitiq.readthedocs.io/en/stable/guide/pec.html": {
+        "title": "Probabilistic Error Cancellation — Mitiq 1.1.0 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://mitiq.readthedocs.io/en/stable/guide/pec.html",
+        "fragment_present": null,
+        "note": "Official software terminology and technique documentation; mitigation is distinct from fault-tolerant correction. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "2e4bfd329fdfe0f96171da56ad8a4b86efea587f9accd4c780ad007144ad964e"
+      },
+      "https://mitiq.readthedocs.io/en/stable/guide/pt.html": {
+        "title": "Pauli Twirling — Mitiq 1.1.0 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://mitiq.readthedocs.io/en/stable/guide/pt.html",
+        "fragment_present": null,
+        "note": "Official software terminology and technique documentation; mitigation is distinct from fault-tolerant correction. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "719ea1e433c9df5e07b7b7874e242d0d8bd263f95fae0128f14461ef31f8200c"
+      },
+      "https://mitiq.readthedocs.io/en/stable/guide/rem.html": {
+        "title": "Readout-Error Mitigation — Mitiq 1.1.0 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://mitiq.readthedocs.io/en/stable/guide/rem.html",
+        "fragment_present": null,
+        "note": "Official software terminology and technique documentation; mitigation is distinct from fault-tolerant correction. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "f4d93559fda3580cecc050a7471838489d856f080049236795a4fe34b35ad539"
+      },
+      "https://mitiq.readthedocs.io/en/stable/guide/vd.html": {
+        "title": "Virtual Distillation — Mitiq 1.1.0 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://mitiq.readthedocs.io/en/stable/guide/vd.html",
+        "fragment_present": null,
+        "note": "Official software terminology and technique documentation; mitigation is distinct from fault-tolerant correction. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "e0f43d9732528a2a937c5efd24f301e1c0a4ab8f426e2fabc683995e0041e97e"
+      },
+      "https://mitiq.readthedocs.io/en/stable/guide/zne.html": {
+        "title": "Zero-Noise Extrapolation — Mitiq 1.1.0 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://mitiq.readthedocs.io/en/stable/guide/zne.html",
+        "fragment_present": null,
+        "note": "Official software terminology and technique documentation; mitigation is distinct from fault-tolerant correction. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "6334764101d0086765c4e0e8c1bf28c0df7e8a0908293cf207c7b00466d7ef4e"
+      },
+      "https://pymatching.readthedocs.io/en/stable/": {
+        "title": "PyMatching 2 — PyMatching 2.1.0 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://pymatching.readthedocs.io/en/stable/",
+        "fragment_present": null,
+        "note": "Official minimum-weight matching decoder implementation; graphlike independent-error assumptions matter. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "f3d0a60d760c79c0dfbe56b10c11703af6da80e607de7b90965a71d7f251cf14"
+      },
+      "https://qiskit.github.io/qiskit-aer/tutorials/3_building_noise_models.html": {
+        "title": "Building Noise Models - Qiskit Aer 0.18.4",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://qiskit.github.io/qiskit-aer/tutorials/3_building_noise_models.html",
+        "fragment_present": null,
+        "note": "Official quantum channel/noise-model construction; phenomenological simulation is distinct from device characterization. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "f2ad2aade6b9da156fe683a4941b5e4a40e763c3f4138def25fdb5371c388079"
+      },
+      "https://qldpc.readthedocs.io/autoapi/qldpc/codes/quantum/index.html#qldpc.codes.quantum.BBCode": {
+        "title": "qldpc.codes.quantum — qLDPC  documentation — qLDPC BBCode",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://qldpc.readthedocs.io/autoapi/qldpc/codes/quantum/index.html",
+        "fragment_present": null,
+        "note": "Official construction API for the named code family; not an implementation threshold or hardware claim. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "7101ea09c38ed36b47b4ddb3f5f32a43c7482daf96a582c76566938d02b7fce6"
+      },
+      "https://qldpc.readthedocs.io/autoapi/qldpc/codes/quantum/index.html#qldpc.codes.quantum.BaconShorCode": {
+        "title": "qldpc.codes.quantum — qLDPC  documentation — qLDPC BaconShorCode",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://qldpc.readthedocs.io/autoapi/qldpc/codes/quantum/index.html",
+        "fragment_present": null,
+        "note": "Official construction API for the named code family; not an implementation threshold or hardware claim. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "7101ea09c38ed36b47b4ddb3f5f32a43c7482daf96a582c76566938d02b7fce6"
+      },
+      "https://qldpc.readthedocs.io/autoapi/qldpc/codes/quantum/index.html#qldpc.codes.quantum.FiveQubitCode": {
+        "title": "qldpc.codes.quantum — qLDPC  documentation — qLDPC FiveQubitCode",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://qldpc.readthedocs.io/autoapi/qldpc/codes/quantum/index.html",
+        "fragment_present": null,
+        "note": "Official construction API for the named code family; not an implementation threshold or hardware claim. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "7101ea09c38ed36b47b4ddb3f5f32a43c7482daf96a582c76566938d02b7fce6"
+      },
+      "https://qldpc.readthedocs.io/autoapi/qldpc/codes/quantum/index.html#qldpc.codes.quantum.HGPCode": {
+        "title": "qldpc.codes.quantum — qLDPC  documentation — qLDPC HGPCode",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://qldpc.readthedocs.io/autoapi/qldpc/codes/quantum/index.html",
+        "fragment_present": null,
+        "note": "Official construction API for the named code family; not an implementation threshold or hardware claim. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "7101ea09c38ed36b47b4ddb3f5f32a43c7482daf96a582c76566938d02b7fce6"
+      },
+      "https://qldpc.readthedocs.io/autoapi/qldpc/codes/quantum/index.html#qldpc.codes.quantum.LPCode": {
+        "title": "qldpc.codes.quantum — qLDPC  documentation — qLDPC LPCode",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://qldpc.readthedocs.io/autoapi/qldpc/codes/quantum/index.html",
+        "fragment_present": null,
+        "note": "Official construction API for the named code family; not an implementation threshold or hardware claim. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "7101ea09c38ed36b47b4ddb3f5f32a43c7482daf96a582c76566938d02b7fce6"
+      },
+      "https://qldpc.readthedocs.io/autoapi/qldpc/codes/quantum/index.html#qldpc.codes.quantum.QTCode": {
+        "title": "qldpc.codes.quantum — qLDPC  documentation — qLDPC QTCode",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://qldpc.readthedocs.io/autoapi/qldpc/codes/quantum/index.html",
+        "fragment_present": null,
+        "note": "Official construction API for the named code family; not an implementation threshold or hardware claim. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "7101ea09c38ed36b47b4ddb3f5f32a43c7482daf96a582c76566938d02b7fce6"
+      },
+      "https://qldpc.readthedocs.io/autoapi/qldpc/codes/quantum/index.html#qldpc.codes.quantum.SteaneCode": {
+        "title": "qldpc.codes.quantum — qLDPC  documentation — qLDPC SteaneCode",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://qldpc.readthedocs.io/autoapi/qldpc/codes/quantum/index.html",
+        "fragment_present": null,
+        "note": "Official construction API for the named code family; not an implementation threshold or hardware claim. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "7101ea09c38ed36b47b4ddb3f5f32a43c7482daf96a582c76566938d02b7fce6"
+      },
+      "https://qldpc.readthedocs.io/autoapi/qldpc/codes/quantum/index.html#qldpc.codes.quantum.SurfaceCode": {
+        "title": "qldpc.codes.quantum — qLDPC  documentation — qLDPC SurfaceCode",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://qldpc.readthedocs.io/autoapi/qldpc/codes/quantum/index.html",
+        "fragment_present": null,
+        "note": "Official construction API for the named code family; not an implementation threshold or hardware claim. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "7101ea09c38ed36b47b4ddb3f5f32a43c7482daf96a582c76566938d02b7fce6"
+      },
+      "https://software.roffe.eu/ldpc/bp_decoding_example.html": {
+        "title": "Belief propagation (BP) decoding — ldpc  documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://software.roffe.eu/ldpc/bp_decoding_example.html",
+        "fragment_present": null,
+        "note": "Official BP, OSD, LSD and union-find decoder documentation; choices of matrices, priors and postprocessing remain experiment-specific. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "42a206f4eedeb3db23206c2e57e62778f65fd48941e2742c3531372a161db611"
+      },
+      "https://software.roffe.eu/ldpc/ldpc/bplsd_decoder.html": {
+        "title": "BP+LSD Decoder — ldpc  documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://software.roffe.eu/ldpc/ldpc/bplsd_decoder.html",
+        "fragment_present": null,
+        "note": "Official BP, OSD, LSD and union-find decoder documentation; choices of matrices, priors and postprocessing remain experiment-specific. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "5496f4f78639d0cbc6e00227097b42707dbe8fbb7471ae69fa4cf418a962626c"
+      },
+      "https://software.roffe.eu/ldpc/ldpc/bposd_decoder.html": {
+        "title": "BP+OSD Decoder — ldpc  documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://software.roffe.eu/ldpc/ldpc/bposd_decoder.html",
+        "fragment_present": null,
+        "note": "Official BP, OSD, LSD and union-find decoder documentation; choices of matrices, priors and postprocessing remain experiment-specific. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "8618933b920369769c580b2a8f334cf97b287607e1de0388c9ed5ba7bc09fc60"
+      },
+      "https://software.roffe.eu/ldpc/ldpc/union_find_decoder.html": {
+        "title": "Union Find Decoder — ldpc  documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://software.roffe.eu/ldpc/ldpc/union_find_decoder.html",
+        "fragment_present": null,
+        "note": "Official BP, OSD, LSD and union-find decoder documentation; choices of matrices, priors and postprocessing remain experiment-specific. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "66b02ad7380f3d3b3723d1bb760d624cd3dda288b099ee1783a1818108639684"
+      },
+      "https://www.nature.com/articles/s41586-024-08148-8": {
+        "title": "Learning high-accuracy error decoding for quantum processors | Nature",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://www.nature.com/articles/s41586-024-08148-8?error=cookies_not_supported&code=6eae88b3-d541-48d4-884a-558db402e0c9",
+        "fragment_present": null,
+        "note": "Primary recurrent-transformer logical-decoding paper; publication endpoint access may remain limited. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "f04f5c901d706fddbfba8dea6ebc20c7f96c6a0029926ca55310cec36f4831b0"
+      }
+    }
+  },
+  "sources": [
+    {
+      "title": "Surface-code quantum computation — Fowler et al.",
+      "url": "https://arxiv.org/abs/1208.0928",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Classification and method identity; no local replication or readiness promotion."
+    },
+    {
+      "title": "Minimum-weight matching — PyMatching",
+      "url": "https://pymatching.readthedocs.io/en/latest/index.html",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Classification and method identity; no local replication or readiness promotion."
+    },
+    {
+      "title": "qecGPT generative decoding",
+      "url": "https://arxiv.org/abs/2307.09025",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Named published method identity and task; not local replication."
+    },
+    {
+      "title": "Generative decoding for quantum codes",
+      "url": "https://arxiv.org/abs/2503.21374",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Named published method identity and task; not local replication."
+    },
+    {
+      "title": "AlphaQubit — Bausch et al.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11602728/",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Published method identity and task; no local replication claim."
+    }
+  ],
+  "research": [],
+  "resources": [
+    {
+      "title": "Surface-code quantum computation — Fowler et al.",
+      "href": "https://arxiv.org/abs/1208.0928",
+      "description": "Classification and method identity; no local replication or readiness promotion.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Minimum-weight matching — PyMatching",
+      "href": "https://pymatching.readthedocs.io/en/latest/index.html",
+      "description": "Classification and method identity; no local replication or readiness promotion.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "qecGPT generative decoding",
+      "href": "https://arxiv.org/abs/2307.09025",
+      "description": "Named published method identity and task; not local replication.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Generative decoding for quantum codes",
+      "href": "https://arxiv.org/abs/2503.21374",
+      "description": "Named published method identity and task; not local replication.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "AlphaQubit — Bausch et al.",
+      "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11602728/",
+      "description": "Published method identity and task; no local replication claim.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "A scalable and real-time neural decoder for topological quantum codes",
+      "href": "https://arxiv.org/abs/2512.07737",
+      "description": "AlphaQubit 2 streaming neural decoding for specified surface/color code and latency configurations.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "NVIDIA Ising Decoding: official training and deployment repository",
+      "href": "https://github.com/NVIDIA/ising-decoding",
+      "description": "Pre-decoder recipes, noise/data generation and combination with global decoders.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "NVIDIA Ising introduces AI-powered workflows to build fault-tolerant quantum systems",
+      "href": "https://developer.nvidia.com/blog/nvidia-ising-introduces-ai-powered-workflows-to-build-fault-tolerant-quantum-systems",
+      "description": "Separate calibration vision-language models and neural pre-decoding workflows; release claims are provider-reported.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Fast and accurate AI-based pre-decoders for surface codes",
+      "href": "https://arxiv.org/abs/2604.12841",
+      "description": "Local neural pre-correction followed by a separate global surface-code decoder; hardware-specific end-to-end evaluation.",
+      "kind": "Research paper or official method documentation"
+    }
+  ],
+  "config": {},
+  "use_cases": [
+    {
+      "name": "Noise & characterization",
+      "question": "Which error model is justified by the measurement process?",
+      "scope": "Phenomenological channels and calibration statistics are distinct from a fitted complete device model.",
+      "checks": [
+        "Check CPTP constraints, durations, drift and correlated errors.",
+        "Hold out complete calibration periods and report sampling uncertainty."
+      ],
+      "entries": [
+        {
+          "id": "amplitude-damping",
+          "role": "Physical formulation / reference problem",
+          "fit": "Model energy relaxation using a CPTP amplitude-damping channel.",
+          "limit": "Two-level Markovian relaxation excludes leakage and many correlated effects."
+        },
+        {
+          "id": "pauli-noise",
+          "role": "Physical formulation / reference problem",
+          "fit": "Model incoherent errors with a declared Pauli channel.",
+          "limit": "Twirled Pauli noise need not reproduce coherent, non-Markovian or correlated device errors."
+        },
+        {
+          "id": "phase-damping",
+          "role": "Physical formulation / reference problem",
+          "fit": "Represent a declared pure-dephasing process.",
+          "limit": "Do not identify all phase errors with a single measured T2 without a timing/relaxation convention."
+        },
+        {
+          "id": "randomized-benchmarking",
+          "role": "Randomized survival-decay estimator",
+          "fit": "Estimate average gate performance through randomized survival decay.",
+          "limit": "SPAM robustness does not remove all gate-dependence, leakage or non-Markovian bias."
+        },
+        {
+          "id": "readout-channel",
+          "role": "Readout calibration model",
+          "fit": "Represent measurement misclassification through calibrated conditional probabilities.",
+          "limit": "Drift and correlated readout can invalidate a tensor-product assignment model."
+        },
+        {
+          "id": "thermal-relaxation",
+          "role": "Physical formulation / reference problem",
+          "fit": "Combine declared relaxation and dephasing in a gate-level noise model.",
+          "limit": "Physical constraints on time constants and temperature conventions must be checked."
+        }
+      ]
+    },
+    {
+      "name": "Code constructions",
+      "question": "Which encoding matches the available connectivity and error process?",
+      "scope": "Code families specify algebra or manifolds; extraction circuits and decoders determine performance.",
+      "checks": [
+        "Check stabilizer commutation, logical operators, finite-size distance and boundary conventions.",
+        "Separate code-capacity, phenomenological and circuit-level tests; include bosonic truncation/squeezing."
+      ],
+      "entries": [
+        {
+          "id": "bacon-shor",
+          "role": "Encoding and check construction",
+          "fit": "Trade stabilizer measurements for local gauge measurements.",
+          "limit": "Gauge fixing, correlated faults and extraction schedules affect logical performance."
+        },
+        {
+          "id": "binomial-code",
+          "role": "Encoding and check construction",
+          "fit": "Use binomial Fock-state superpositions for a selected error set.",
+          "limit": "Correction order and photon-number overhead are finite and process-specific."
+        },
+        {
+          "id": "bivariate-bicycle",
+          "role": "Encoding and check construction",
+          "fit": "Generate structured quantum LDPC code instances.",
+          "limit": "A promising family does not establish a local implementation, physical layout or decoder latency."
+        },
+        {
+          "id": "cat-code",
+          "role": "Encoding and check construction",
+          "fit": "Stabilize a bosonic cat manifold through engineered dynamics.",
+          "limit": "Bias preservation, photon loss and gates must be assessed together."
+        },
+        {
+          "id": "color-code",
+          "role": "Encoding and check construction",
+          "fit": "Explore topological stabilizer coding with lattice-dependent transversal gates.",
+          "limit": "Connectivity, boundary type and fault-tolerant schedules must be declared."
+        },
+        {
+          "id": "css-code",
+          "role": "Encoding and check construction",
+          "fit": "Construct quantum codes from compatible classical code pairs.",
+          "limit": "Check orthogonality, ranks, logical operators and actual distance for the chosen instance."
+        },
+        {
+          "id": "five-qubit",
+          "role": "Encoding and check construction",
+          "fit": "Use the smallest perfect single-qubit-error-correcting stabilizer code.",
+          "limit": "A code definition alone does not specify gates, scheduling or threshold."
+        },
+        {
+          "id": "gkp-code",
+          "role": "Encoding and check construction",
+          "fit": "Protect against small phase-space displacement errors.",
+          "limit": "Ideal grid states have infinite energy; finite squeezing and leakage alter logical performance."
+        },
+        {
+          "id": "hypergraph-product",
+          "role": "Encoding and check construction",
+          "fit": "Form a quantum CSS construction from classical code products.",
+          "limit": "Finite-size distance and decoding cost must be computed; asymptotic statements are not benchmarks."
+        },
+        {
+          "id": "lifted-product",
+          "role": "Encoding and check construction",
+          "fit": "Use lifted algebraic products to construct quantum LDPC instances.",
+          "limit": "Commutation and ranks depend on the chosen algebra and lift."
+        },
+        {
+          "id": "quantum-tanner",
+          "role": "Encoding and check construction",
+          "fit": "Construct a quantum LDPC family through local code constraints.",
+          "limit": "Asymptotic existence/results differ from finite hardware scheduling and decoding behavior."
+        },
+        {
+          "id": "repetition-code",
+          "role": "Encoding and check construction",
+          "fit": "Protect one classical basis degree of freedom against bit flips.",
+          "limit": "It does not correct arbitrary quantum Pauli errors and is not a general quantum memory."
+        },
+        {
+          "id": "steane-code",
+          "role": "Encoding and check construction",
+          "fit": "Combine compatible X/Z checks from classical code structure.",
+          "limit": "Distance-three code capacity is different from a complete fault-tolerant extraction circuit."
+        },
+        {
+          "id": "surface-code",
+          "role": "Encoding and check construction",
+          "fit": "Protect logical information with local topological stabilizer checks.",
+          "limit": "Code-capacity, phenomenological and circuit-level thresholds are different experiments."
+        },
+        {
+          "id": "toric-code",
+          "role": "Physical formulation / reference problem",
+          "fit": "Use commuting topological checks on a periodic surface.",
+          "limit": "Periodic logical topology is distinct from a finite planar hardware patch."
+        }
+      ]
+    },
+    {
+      "name": "Syndromes to logical decisions",
+      "question": "Which decoder matches the detector graph and timing budget?",
+      "scope": "Compare traditional and learned logical prediction under identical noise and syndrome contracts.",
+      "checks": [
+        "Hold out whole shots/round sequences and noise parameters; account for degeneracy.",
+        "Measure logical failure probability with uncertainty and end-to-end decoding latency."
+      ],
+      "entries": [
+        {
+          "id": "alphaqubit",
+          "role": "Temporal learned logical decoder",
+          "fit": "Apply a recurrent transformer to temporal quantum-error decoding.",
+          "limit": "Published architecture/data results do not establish local checkpoints or real-time integration; publisher access status stays explicit."
+        },
+        {
+          "id": "bp-lsd",
+          "role": "Logical-class or correction decoder",
+          "fit": "Combine BP information with localized statistics postprocessing.",
+          "limit": "Cluster growth, code structure and error rate affect complexity."
+        },
+        {
+          "id": "bp-osd",
+          "role": "Logical-class or correction decoder",
+          "fit": "Use ordered-statistics postprocessing when iterative BP is insufficient.",
+          "limit": "Postprocessing order and decoding latency must be budgeted; degeneracy remains relevant."
+        },
+        {
+          "id": "bp",
+          "role": "Logical-class or correction decoder",
+          "fit": "Pass probabilistic messages on the factor graph.",
+          "limit": "Short loops and quantum degeneracy can cause failure or biased beliefs."
+        },
+        {
+          "id": "generative-decoding",
+          "role": "Logical-class or correction decoder",
+          "fit": "Use generative models to capture degenerate error distributions.",
+          "limit": "Noise-distribution shift and decoding latency require held-out evaluation."
+        },
+        {
+          "id": "mwpm",
+          "role": "Graph-based correction decoder",
+          "fit": "Find a minimum-weight graphlike error explanation.",
+          "limit": "Independent graphlike errors are an assumption; minimum-weight error is not always maximum-likelihood logical decoding."
+        },
+        {
+          "id": "qecgpt",
+          "role": "Autoregressive logical decoder",
+          "fit": "Learn joint syndrome and logical structure with a causal transformer.",
+          "limit": "Approximate learned probabilities do not establish exact maximum-likelihood decoding or calibration."
+        },
+        {
+          "id": "union-find",
+          "role": "Logical-class or correction decoder",
+          "fit": "Grow and merge syndrome clusters before solving local parity constraints.",
+          "limit": "Decoder assumptions and graph mapping must match the selected code/noise model."
+        }
+      ]
+    },
+    {
+      "name": "Mitigation & suppression",
+      "question": "Can an estimator be improved within a fixed cost budget?",
+      "scope": "Estimator mitigation and pulse/noise suppression do not replace fault-tolerant correction.",
+      "checks": [
+        "Include calibration, reference labels, quasiprobability overhead and total shots.",
+        "Check bias/variance, drift and error-model mismatch against an independent ideal reference."
+      ],
+      "entries": [
+        {
+          "id": "cdr",
+          "role": "Observable estimator / calibration",
+          "fit": "Learn an observable correction from classically accessible training circuits.",
+          "limit": "Training distribution and classical reference cost must be disclosed."
+        },
+        {
+          "id": "dynamical-decoupling",
+          "role": "Physical or measurement protocol",
+          "fit": "Apply cancelling pulse patterns during idle periods.",
+          "limit": "Added pulses can add error; timing and spectral assumptions matter."
+        },
+        {
+          "id": "pauli-twirling",
+          "role": "Physical or measurement protocol",
+          "fit": "Tailor coherent errors into a more stochastic effective description.",
+          "limit": "Randomized compilation assumptions and gate-dependent noise need evaluation."
+        },
+        {
+          "id": "pec",
+          "role": "Observable estimator / calibration",
+          "fit": "Sample weighted operations to cancel a known noise model in expectation.",
+          "limit": "Sampling overhead can grow rapidly and noise-model mismatch introduces bias."
+        },
+        {
+          "id": "readout-mitigation",
+          "role": "Observable estimator / calibration",
+          "fit": "Invert or regularize a readout-assignment model.",
+          "limit": "Correction may yield quasiprobabilities; drift, correlations and variance require checks."
+        },
+        {
+          "id": "symmetry-qse",
+          "role": "Finite subspace / spectral solver",
+          "fit": "Use an expanded variational subspace to reduce selected errors.",
+          "limit": "Overlap conditioning and chosen subspace control both bias and cost."
+        },
+        {
+          "id": "virtual-distillation",
+          "role": "Observable estimator / calibration",
+          "fit": "Suppress incoherent components using higher state powers.",
+          "limit": "Copy/measurement overhead and coherent bias remain; it is not physical recovery of each state."
+        },
+        {
+          "id": "zne",
+          "role": "Observable estimator / calibration",
+          "fit": "Fit a noise-scaling model to estimate an ideal expectation.",
+          "limit": "Extrapolation can amplify variance and model bias; folding is not equivalent to every physical noise increase."
+        }
+      ]
+    },
+    {
+      "name": "Fault-tolerant operations",
+      "question": "How will encoded patches support useful logical operations?",
+      "scope": "Logical circuits require code scheduling, resources, repeated noisy measurements and recovery.",
+      "checks": [
+        "Count acceptance/retry cost, non-Clifford resources and complete logical space/time.",
+        "Validate circuit-level faults, boundaries and decoder integration."
+      ],
+      "entries": [
+        {
+          "id": "lattice-surgery",
+          "role": "Physical or measurement protocol",
+          "fit": "Implement interactions through code deformation and joint logical measurements.",
+          "limit": "Patch geometry, measurement faults and repeated-round decoding are part of the logical operation."
+        },
+        {
+          "id": "magic-distillation",
+          "role": "Physical or measurement protocol",
+          "fit": "Trade multiple imperfect ancillas and Clifford operations for cleaner magic resources.",
+          "limit": "Acceptance probability and total space/time cost must be included; ideal Clifford operations are an assumption."
+        }
+      ]
+    },
+    {
+      "id": "neural-decoder-pipeline",
+      "name": "Neural decoder pipeline comparison",
+      "question": "What accuracy/latency trade-off holds for the complete decoder?",
+      "scope": "Specified code geometry, noise and accelerator configuration.",
+      "checks": [
+        "Compare matched logical error rates.",
+        "Count pre/global-decoder and transfer latency.",
+        "Check backlog across long syndrome streams."
+      ],
+      "limitation": "Published latency is not a device-independent guarantee.",
+      "entries": [
+        {
+          "id": "alphaqubit-2",
+          "role": "Full neural logical decoder",
+          "fit": "Code geometry, syndrome rounds and the supported noise/measurement context.",
+          "limit": "Published low-latency results apply to specified distances and hardware; not arbitrary fault-tolerant deployment."
+        },
+        {
+          "id": "ising-decoding",
+          "role": "Local neural pre-decoder plus a global decoder",
+          "fit": "Space-time detector syndromes, selected surface/color-code geometry and a specified noise model.",
+          "limit": "The cited surface-code preprint is not evidence for color-code performance; use the code-family-specific release and global decoder. Report combined accuracy and hardware-specific end-to-end latency."
+        }
+      ]
+    }
+  ],
+  "context": {
+    "lpm": "Noise, code constructions, decoding, mitigation and logical operations."
+  },
+  "studio_path": "C-Quantum/Error-Correction/studio/index.html",
+  "studio_sha256": "5770d0c1794c6a3220388415437de37e1a4eee2a8a7ec4c2a4ec364f0de2e97c"
+}

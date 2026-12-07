@@ -1,0 +1,220 @@
+{
+  "reference_reviews": {},
+  "sources": [
+    {
+      "title": "Pricing-engine implementations — QuantLib",
+      "url": "https://github.com/lballabio/QuantLib/tree/master/ql/pricingengines",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Classification and method identity; no local replication or readiness promotion."
+    },
+    {
+      "title": "Statistical and machine learning methods — scikit-learn",
+      "url": "https://scikit-learn.org/stable/supervised_learning.html",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Classification and method identity; no local replication or readiness promotion."
+    }
+  ],
+  "research": [
+    {
+      "id": "oic",
+      "title": "Black-Scholes Formula",
+      "publisher": "Options Industry Council",
+      "url": "https://prd-web.optionseducation.org/advancedconcepts/black-scholes-formula",
+      "supports": "Explains vanilla pricing inputs and distinguishes early-exercise modeling from the European formula.",
+      "limitation": "An educational overview, not evidence that a surrogate respects arbitrage or that an option can trade at its theoretical value.",
+      "reviewed": "2026-12-04",
+      "status": "primary_page_reviewed",
+      "method": "Primary landing page/documentation read via web research; not full-paper replication or a release audit."
+    },
+    {
+      "id": "quantlib",
+      "title": "QuantLib: a free/open-source library for quantitative finance",
+      "publisher": "QuantLib project",
+      "url": "https://www.quantlib.org/",
+      "supports": "An implementation ecosystem for quantitative pricing and risk research, with source and documentation links.",
+      "limitation": "Library scope is not validation of every engine, XVA implementation, current calibration or any installed local adapter.",
+      "reviewed": "2026-12-04",
+      "status": "primary_page_reviewed",
+      "method": "Primary landing page/documentation read via web research; not full-paper replication or a release audit."
+    },
+    {
+      "id": "hedging",
+      "title": "Deep Hedging",
+      "publisher": "Bühler, Gonon, Teichmann & Wood · arXiv:1802.03042",
+      "url": "https://arxiv.org/abs/1802.03042",
+      "supports": "Frames derivative hedging under trading frictions and risk objectives using neural policies.",
+      "limitation": "The abstract reports a synthetic Heston experiment. Local PPO/SAC policies and live-market superiority are not established.",
+      "reviewed": "2026-12-04",
+      "status": "primary_page_reviewed",
+      "method": "Primary landing page/documentation read via web research; not full-paper replication or a release audit."
+    }
+  ],
+  "resources": [
+    {
+      "title": "Pricing-engine implementations — QuantLib",
+      "href": "https://github.com/lballabio/QuantLib/tree/master/ql/pricingengines",
+      "description": "Classification and method identity; no local replication or readiness promotion.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Statistical and machine learning methods — scikit-learn",
+      "href": "https://scikit-learn.org/stable/supervised_learning.html",
+      "description": "Classification and method identity; no local replication or readiness promotion.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Deep Hedging",
+      "href": "https://arxiv.org/abs/1802.03042",
+      "description": "Risk-based hedging with market frictions; separate hedge optimization from risk-neutral pricing.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Deep Optimal Stopping",
+      "href": "https://www.jmlr.org/papers/v20/18-232.html",
+      "description": "Learning stopping policies from Monte Carlo paths for finite-exercise problems.",
+      "kind": "Research paper or official method documentation"
+    }
+  ],
+  "config": {},
+  "use_cases": [
+    {
+      "name": "Anchor the pricing contract",
+      "question": "Do numerical prices converge to a compatible analytical reference?",
+      "scope": "Spot, strike, maturity in years, decimal rates/yield/volatility and European exercise.",
+      "checks": [
+        "Check price bounds, dividend-aware parity and limits; refine tree steps and report paired Monte Carlo standard errors."
+      ],
+      "entries": [
+        {
+          "id": "bsm-reference",
+          "role": "unspecified_method",
+          "fit": "Analytical constant-volatility European spot-option reference. Delta/gamma and declared-unit Greeks are included.",
+          "limit": "Local vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence."
+        },
+        {
+          "id": "crr-european-100",
+          "role": "unspecified_method",
+          "fit": "Recombining binomial spot-option pricer with continuous dividend yield.",
+          "limit": "Local vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence."
+        },
+        {
+          "id": "mc-antithetic",
+          "role": "unspecified_method",
+          "fit": "4096 terminal GBM paths as 2048 antithetic pairs; reports paired-sample standard errors.",
+          "limit": "Local vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence."
+        }
+      ]
+    },
+    {
+      "name": "A fast surrogate with a domain",
+      "question": "Where does approximation error grow beyond training support?",
+      "scope": "Training-only reference prices and declared moneyness, maturity and volatility ranges.",
+      "checks": [
+        "Freeze preprocessing; report error by region, boundary and extrapolation; compare latency on common hardware and exercise style."
+      ],
+      "entries": [
+        {
+          "id": "polynomial-surrogate",
+          "role": "unspecified_method",
+          "fit": "Train-only cubic normalized features approximate BSM reference prices; predictions are not clipped.",
+          "limit": "Local vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence."
+        },
+        {
+          "id": "rbf-surrogate",
+          "role": "unspecified_method",
+          "fit": "Fixed RBF kernel learns normalized BSM training prices; reports extrapolation and bound violations.",
+          "limit": "Local vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence."
+        }
+      ]
+    },
+    {
+      "name": "Early exercise changes the target",
+      "question": "Does an American approximation agree across resolution and exercise regimes?",
+      "scope": "Exercise calendar, payoff, dividend conventions and independent numerical reference.",
+      "checks": [
+        "Compare step/mesh refinement and early-exercise premium; evaluate stopping decisions independently of their training paths."
+      ],
+      "entries": [
+        {
+          "id": "lsm",
+          "role": "unspecified_method",
+          "fit": "Regression-based optimal-stopping approximation; separate training/exercise evaluation required.",
+          "limit": "Local vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence."
+        },
+        {
+          "id": "finite-difference",
+          "role": "unspecified_method",
+          "fit": "Grid/boundary/obstacle discretization for early exercise; convergence checks required.",
+          "limit": "Local vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence."
+        }
+      ]
+    },
+    {
+      "name": "Calibrate a consistent surface",
+      "question": "Can prices fit observed quotes without violating static consistency?",
+      "scope": "Dated bid/ask quotes, forwards, discount curve and compatible strike/expiry conventions.",
+      "checks": [
+        "Separate fitting from held-out quotes; check strike monotonicity/convexity and calendar conditions under the declared carry assumptions."
+      ],
+      "entries": [
+        {
+          "id": "heston",
+          "role": "unspecified_method",
+          "fit": "Stochastic-variance pricing and calibration; no Heston adapter or surface calibration supplied.",
+          "limit": "Local vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence."
+        },
+        {
+          "id": "sabr",
+          "role": "unspecified_method",
+          "fit": "Volatility-smile parameterization with declared approximation domain and calibration.",
+          "limit": "Local vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence."
+        },
+        {
+          "id": "dupire",
+          "role": "unspecified_method",
+          "fit": "Requires a smooth arbitrage-aware option surface and derivatives; no market surface provided.",
+          "limit": "Local vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence."
+        },
+        {
+          "id": "implied-vol",
+          "role": "unspecified_method",
+          "fit": "Root-find implied volatility only for eligible prices and a specified exercise/underlying model.",
+          "limit": "Local vanilla spot pricing and static expiry ledgers are synthetic. Cataloged stochastic models and hedging require implementation and independent evidence."
+        }
+      ]
+    },
+    {
+      "id": "learned-stopping-hedging",
+      "name": "Learned exercise and hedge policies",
+      "question": "What value and hedge-risk estimates survive independent simulation?",
+      "scope": "Specified payoff, exercise dates, simulator and transaction costs.",
+      "checks": [
+        "Separate fitting from valuation paths.",
+        "Compare exercise/hedging controls.",
+        "Report risk objectives, confidence intervals and model error."
+      ],
+      "limitation": "Policy optimization is not exact pricing or live-trading evidence.",
+      "entries": [
+        {
+          "id": "deep-hedging",
+          "role": "Friction-aware dynamic hedge policy",
+          "fit": "Derivative payoff, tradable instruments, market paths, constraints and friction/risk model.",
+          "limit": "A hedge objective is not automatically a risk-neutral price; simulation results are not live trading evidence."
+        },
+        {
+          "id": "deep-optimal-stopping",
+          "role": "Learned finite-grid exercise policy",
+          "fit": "Simulated state paths, exercise grid, payoff and discount convention.",
+          "limit": "A fitted policy value is not an exact American price; discretized exercise and simulation model errors remain."
+        }
+      ]
+    }
+  ],
+  "context": {
+    "lpm": "Pricing references, learned surrogates, exercise conventions and hedging."
+  },
+  "studio_path": "D-Finance/Options/studio/index.html",
+  "studio_sha256": "412d17c82c91b8221c0baa1dc8c11e2ad609c5c519816c9759728779298ea675"
+}

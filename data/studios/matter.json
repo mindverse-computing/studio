@@ -1,0 +1,740 @@
+{
+  "reference_reviews": {
+    "reviewed": "2026-12-04",
+    "scope": "Every current external citation has retrieved primary-source identity and high-level scope review. Not a full-text implementation audit or scientific reproduction.",
+    "sources": {
+      "https://arxiv.org/abs/1008.3477": {
+        "title": "The density-matrix renormalization group in the age of matrix product states",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1008.3477",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "2bb4dba5ac74f8bf7188b018353179c99b628f438b1df487f420727c1d52c28e"
+      },
+      "https://arxiv.org/abs/1606.02318": {
+        "title": "Solving the Quantum Many-Body Problem with Artificial Neural Networks",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1606.02318",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "228d5a8767257e63fa361bf55c2a4b0e36599d623c06ea115d2038e63a86a64a"
+      },
+      "https://arxiv.org/abs/1901.05824": {
+        "title": "Time-evolution methods for matrix-product states",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1901.05824",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "796144571d79c76421e2b3e933d57169ead12438e33a19a1fc1910d63c3f428d"
+      },
+      "https://arxiv.org/abs/2002.08953": {
+        "title": "Predicting Many Properties of a Quantum System from Very Few Measurements",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/2002.08953",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "762d4f550e90b6db11e2e9c7eb8ddda667a2234e1fb6545d20c918a3c5526153"
+      },
+      "https://arxiv.org/abs/cond-mat/0506438": {
+        "title": "Anyons in an exactly solved model and beyond",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/cond-mat/0506438",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "3d356eed93e01d223bd566f340b1b8c9b6fe0f32ea2f232bbe83cb24fa7e400a"
+      },
+      "https://arxiv.org/abs/quant-ph/9707021": {
+        "title": "Fault-tolerant quantum computation by anyons",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/quant-ph/9707021",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "d38c00651fad56f1f0288386166be3d2372919dc48ccdfe27d538678d3d96f29"
+      },
+      "https://github.com/CederGroupHub/chgnet": {
+        "title": "GitHub - CederGroupHub/chgnet: Pretrained universal neural network potential for  charge-informed atomistic modeling https://chgnet.lbl.gov · GitHub",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://github.com/CederGroupHub/chgnet",
+        "fragment_present": null,
+        "note": "Author charge-informed graph potential; electronic many-body amplitudes are outside its output contract. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "d5801260473062bff18044539493bbe8553e74e4562c97bab0afed0daba53c5a"
+      },
+      "https://github.com/materialsvirtuallab/m3gnet": {
+        "title": "GitHub - materialyzeai/m3gnet: Materials graph network with 3-body interactions featuring a DFT surrogate crystal relaxer and a state-of-the-art property predictor. · GitHub",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://github.com/materialyzeai/m3gnet",
+        "fragment_present": null,
+        "note": "Author graph interatomic-potential implementation; structural relaxation is distinct from a quantum phase calculation. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "535a81b73b813883b8c865a1d7fed3359c0c65d4e94abdcbcc18439b8ad11ef6"
+      },
+      "https://github.com/microsoft/mattersim": {
+        "title": "GitHub - microsoft/mattersim: MatterSim: A deep learning atomistic model across elements, temperatures and pressures. · GitHub",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://github.com/microsoft/mattersim",
+        "fragment_present": null,
+        "note": "Author material-simulation/interatomic-potential repository; not a general quantum many-body wavefunction model. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "363a6009e037b303bf96b9041a1543f8db70ec525ed402c19dae4927c909d3fc"
+      },
+      "https://netket.readthedocs.io/en/latest/api/_generated/models/netket.models.ARNNDense.html": {
+        "title": "netket.models.ARNNDense — NetKet",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://netket.readthedocs.io/en/latest/api/_generated/models/netket.models.ARNNDense.html",
+        "fragment_present": null,
+        "note": "Official model architecture inventory for neural quantum states; sampling and optimization are separate components. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "3ff8b6e9dc2dabe1974b73df8c4f74ab44b43d421e763c5f64abab8850d2de52"
+      },
+      "https://netket.readthedocs.io/en/latest/api/_generated/models/netket.models.GCNN.html": {
+        "title": "netket.models.GCNN — NetKet",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://netket.readthedocs.io/en/latest/api/_generated/models/netket.models.GCNN.html",
+        "fragment_present": null,
+        "note": "Official model architecture inventory for neural quantum states; sampling and optimization are separate components. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "78d3accafadd48e8899b3680eb854265e627b8ca26e459dd3dc1b3aeecf775d0"
+      },
+      "https://netket.readthedocs.io/en/latest/api/_generated/models/netket.models.Jastrow.html": {
+        "title": "netket.models.Jastrow — NetKet",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://netket.readthedocs.io/en/latest/api/_generated/models/netket.models.Jastrow.html",
+        "fragment_present": null,
+        "note": "Official Jastrow ansatz component; combining it with a fermionic determinant requires an explicit declared model. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "f0cb6d0b08efb13b414da9c4fadb2c1f73c5d4604674806ea469d7e2b80c6dab"
+      },
+      "https://netket.readthedocs.io/en/latest/api/_generated/models/netket.models.Slater2nd.html": {
+        "title": "netket.models.Slater2nd — NetKet",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://netket.readthedocs.io/en/latest/api/_generated/models/netket.models.Slater2nd.html",
+        "fragment_present": null,
+        "note": "Official model architecture inventory for neural quantum states; sampling and optimization are separate components. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "c0f5a505c1b568bd7938b7af4918711b35b3f4a29f6d1302fb71c1683d8c95ad"
+      },
+      "https://netket.readthedocs.io/en/latest/user-guides/varstate.html": {
+        "title": "The Variational State Interface — NetKet",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://netket.readthedocs.io/en/latest/user-guides/varstate.html",
+        "fragment_present": null,
+        "note": "Official variational-state and sampling interface; finite samples and autocorrelation require validation. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "fc2d1d6e5e72c4c28eca453e1e33d6e07748baf7b59f01dcaf5b16878b22b1fa"
+      },
+      "https://qutip.readthedocs.io/en/stable/guide/dynamics/dynamics-floquet.html": {
+        "title": "Floquet Formalism — QuTiP 5.3 Documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://qutip.readthedocs.io/en/stable/guide/dynamics/dynamics-floquet.html",
+        "fragment_present": null,
+        "note": "Official finite-system quantum-object and dynamics solver documentation; truncation and approximation choices remain explicit. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "7def5372c108ac9be2132e4c05ff9851fd50e2d780b211ddd79ea639656ea6c9"
+      },
+      "https://qutip.readthedocs.io/en/stable/guide/dynamics/dynamics-krylov.html": {
+        "title": "Krylov Solver — QuTiP 5.3 Documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://qutip.readthedocs.io/en/stable/guide/dynamics/dynamics-krylov.html",
+        "fragment_present": null,
+        "note": "Official finite-system quantum-object and dynamics solver documentation; truncation and approximation choices remain explicit. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "919f25fe4793d32b0e44425253381f14d75a04ce16e208a371c76d26f7cc428c"
+      },
+      "https://qutip.readthedocs.io/en/stable/guide/dynamics/dynamics-master.html": {
+        "title": "Lindblad Master Equation Solver — QuTiP 5.3 Documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://qutip.readthedocs.io/en/stable/guide/dynamics/dynamics-master.html",
+        "fragment_present": null,
+        "note": "Official finite-system quantum-object and dynamics solver documentation; truncation and approximation choices remain explicit. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "677f3484cdeb4e1992070ab1b1d13aef9547944e5b1d27b1891b9658a14eaaa4"
+      },
+      "https://qutip.readthedocs.io/en/stable/guide/dynamics/dynamics-monte.html": {
+        "title": "Monte Carlo Solver — QuTiP 5.3 Documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://qutip.readthedocs.io/en/stable/guide/dynamics/dynamics-monte.html",
+        "fragment_present": null,
+        "note": "Official finite-system quantum-object and dynamics solver documentation; truncation and approximation choices remain explicit. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "4ff02f1ed662ed7f03e92a0bc8e81831d588ccb8d32a905131fab0374c50f513"
+      },
+      "https://qutip.readthedocs.io/en/stable/guide/guide-steady.html": {
+        "title": "Solving for Steady-State Solutions — QuTiP 5.3 Documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://qutip.readthedocs.io/en/stable/guide/guide-steady.html",
+        "fragment_present": null,
+        "note": "Official finite-system quantum-object and dynamics solver documentation; truncation and approximation choices remain explicit. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "3f15b6c88ac94015ab0a18e39f31d15763e9e0696258803040b35f4fcd83e9f8"
+      },
+      "https://qutip.readthedocs.io/en/stable/guide/guide.html": {
+        "title": "Users Guide — QuTiP 5.3 Documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://qutip.readthedocs.io/en/stable/guide/guide.html",
+        "fragment_present": null,
+        "note": "Official finite-system quantum-object and dynamics solver documentation; truncation and approximation choices remain explicit. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "8ec085a7b08f9a90781e7ee0fef05c7e2e2d36637bd7a2dd47ab9caf8a3aef62"
+      },
+      "https://tenpy.readthedocs.io/en/latest/reference/tenpy.models.aklt.html": {
+        "title": "aklt — TeNPy 1.1.1.dev44+b6d7688 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://tenpy.readthedocs.io/en/latest/reference/tenpy.models.aklt.html",
+        "fragment_present": null,
+        "note": "Official Hamiltonian-model inventory; physical models are distinct from DMRG/TEBD algorithms. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "0eccad743e02a31feb5face0de243186dc19a83a1fec32b3178cfe3d936f3578"
+      },
+      "https://tenpy.readthedocs.io/en/latest/reference/tenpy.models.clock.html": {
+        "title": "clock — TeNPy 1.1.1.dev44+b6d7688 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://tenpy.readthedocs.io/en/latest/reference/tenpy.models.clock.html",
+        "fragment_present": null,
+        "note": "Official Hamiltonian-model inventory; physical models are distinct from DMRG/TEBD algorithms. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "50fbf22e10fcbb5ef7b3d06f9ab2268ff30f7b95c25cbe463ea8a6ebf5d503d0"
+      },
+      "https://tenpy.readthedocs.io/en/latest/reference/tenpy.models.fermions_spinless.html": {
+        "title": "fermions_spinless — TeNPy 1.1.1.dev44+b6d7688 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://tenpy.readthedocs.io/en/latest/reference/tenpy.models.fermions_spinless.html",
+        "fragment_present": null,
+        "note": "Official Hamiltonian-model inventory; physical models are distinct from DMRG/TEBD algorithms. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "c72bf4b86d307f1e52a4a1cf0619b0c7039acc42fa81470cacca5bfd7e5e3b79"
+      },
+      "https://tenpy.readthedocs.io/en/latest/reference/tenpy.models.haldane.html": {
+        "title": "haldane — TeNPy 1.1.1.dev44+b6d7688 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://tenpy.readthedocs.io/en/latest/reference/tenpy.models.haldane.html",
+        "fragment_present": null,
+        "note": "Official Hamiltonian-model inventory; physical models are distinct from DMRG/TEBD algorithms. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "2b2b79b8d7b5cce5fd4a72b0faa686825f4e33fb80008230012e57d10debb6cb"
+      },
+      "https://tenpy.readthedocs.io/en/latest/reference/tenpy.models.hofstadter.html": {
+        "title": "hofstadter — TeNPy 1.1.1.dev44+b6d7688 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://tenpy.readthedocs.io/en/latest/reference/tenpy.models.hofstadter.html",
+        "fragment_present": null,
+        "note": "Official Hamiltonian-model inventory; physical models are distinct from DMRG/TEBD algorithms. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "8f781c5b969ac9c923a9d1311e43f42a807cf114ecd877d29e4ffb71048bc507"
+      },
+      "https://tenpy.readthedocs.io/en/latest/reference/tenpy.models.hubbard.html": {
+        "title": "hubbard — TeNPy 1.1.1.dev44+b6d7688 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://tenpy.readthedocs.io/en/latest/reference/tenpy.models.hubbard.html",
+        "fragment_present": null,
+        "note": "Official Hamiltonian-model inventory; physical models are distinct from DMRG/TEBD algorithms. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "63d0304f94c2a583c2bc0a12152393605c28a96fb0dd7002328c7b5dd6eca3ae"
+      },
+      "https://tenpy.readthedocs.io/en/latest/reference/tenpy.models.pxp.html": {
+        "title": "pxp — TeNPy 1.1.1.dev44+b6d7688 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://tenpy.readthedocs.io/en/latest/reference/tenpy.models.pxp.html",
+        "fragment_present": null,
+        "note": "Official Hamiltonian-model inventory; physical models are distinct from DMRG/TEBD algorithms. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "81d9860e5b15d116fcf68f4c49ae667cd3c45cc9d87411e1020de1e7bf2f15eb"
+      },
+      "https://tenpy.readthedocs.io/en/latest/reference/tenpy.models.spins.html": {
+        "title": "spins — TeNPy 1.1.1.dev44+b6d7688 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://tenpy.readthedocs.io/en/latest/reference/tenpy.models.spins.html",
+        "fragment_present": null,
+        "note": "Official Hamiltonian-model inventory; physical models are distinct from DMRG/TEBD algorithms. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "bad2665552142623e84eff51361db9a2e4b77706be52091f58d2f58f4c51e2ef"
+      },
+      "https://tenpy.readthedocs.io/en/latest/reference/tenpy.models.spins_nnn.html": {
+        "title": "spins_nnn — TeNPy 1.1.1.dev44+b6d7688 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://tenpy.readthedocs.io/en/latest/reference/tenpy.models.spins_nnn.html",
+        "fragment_present": null,
+        "note": "Official Hamiltonian-model inventory; physical models are distinct from DMRG/TEBD algorithms. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "e19d26f7d132b4cd29ce49e81dc42854814d2ff7a3c3f131c840cb8368a34136"
+      },
+      "https://tenpy.readthedocs.io/en/latest/reference/tenpy.models.tf_ising.html": {
+        "title": "tf_ising — TeNPy 1.1.1.dev44+b6d7688 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://tenpy.readthedocs.io/en/latest/reference/tenpy.models.tf_ising.html",
+        "fragment_present": null,
+        "note": "Official Hamiltonian-model inventory; physical models are distinct from DMRG/TEBD algorithms. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "da0cbee55d62ce705d1153859961bb553af39e3b4a4174d86c0c22d72aaea3be"
+      },
+      "https://tenpy.readthedocs.io/en/latest/reference/tenpy.models.tj_model.html": {
+        "title": "tj_model — TeNPy 1.1.1.dev44+b6d7688 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://tenpy.readthedocs.io/en/latest/reference/tenpy.models.tj_model.html",
+        "fragment_present": null,
+        "note": "Official Hamiltonian-model inventory; physical models are distinct from DMRG/TEBD algorithms. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "a180544651b49d46b4b5e95bb2e432f07d80c49f85646b16c9621a74e7546793"
+      },
+      "https://tenpy.readthedocs.io/en/latest/reference/tenpy.models.xxz_chain.html": {
+        "title": "xxz_chain — TeNPy 1.1.1.dev44+b6d7688 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://tenpy.readthedocs.io/en/latest/reference/tenpy.models.xxz_chain.html",
+        "fragment_present": null,
+        "note": "Official Hamiltonian-model inventory; physical models are distinct from DMRG/TEBD algorithms. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "c79af67c78901560c3270daf9823243845e5de8009d490bfd44f12b1330971b7"
+      }
+    }
+  },
+  "sources": [
+    {
+      "title": "Variational quantum states — NetKet",
+      "url": "https://netket.readthedocs.io/en/latest/user-guides/varstate.html",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Classification and method identity; no local replication or readiness promotion."
+    },
+    {
+      "title": "Quantum dynamics and channel methods — QuTiP",
+      "url": "https://qutip.readthedocs.io/en/stable/guide/guide.html",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Classification and method identity; no local replication or readiness promotion."
+    }
+  ],
+  "research": [],
+  "resources": [
+    {
+      "title": "Variational quantum states — NetKet",
+      "href": "https://netket.readthedocs.io/en/latest/user-guides/varstate.html",
+      "description": "Classification and method identity; no local replication or readiness promotion.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Quantum dynamics and channel methods — QuTiP",
+      "href": "https://qutip.readthedocs.io/en/stable/guide/guide.html",
+      "description": "Classification and method identity; no local replication or readiness promotion.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Solving the quantum many-body problem with artificial neural networks",
+      "href": "https://arxiv.org/abs/1606.02318",
+      "description": "Neural variational wavefunctions and optimization for specified many-body systems.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Orb-v3: atomistic simulation at scale",
+      "href": "https://arxiv.org/abs/2504.06231",
+      "description": "Atomistic potential family spanning conservative and non-conservative variants; accuracy/latency/memory trade-offs.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "UMA: A Family of Universal Models for Atoms",
+      "href": "https://proceedings.nips.cc/paper_files/paper/2025/hash/bbf23e81b0ad7637fe9a731d0b676ca6-Abstract-Conference.html",
+      "description": "Cross-domain atomistic graph models and mixture-of-linear-experts scaling; checkpoint-specific domains matter.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "UMA: official model card",
+      "href": "https://huggingface.co/facebook/UMA/blob/main/README.md",
+      "description": "Task selection, current checkpoints and model-specific access/usage conditions; code and weight licenses are not interchangeable.",
+      "kind": "Research paper or official method documentation"
+    }
+  ],
+  "config": {},
+  "use_cases": [
+    {
+      "name": "Hamiltonians & phases",
+      "question": "What microscopic model and observable define the question?",
+      "scope": "Equations, lattice choices and symmetry sectors define a problem; phase labels require finite-size evidence.",
+      "checks": [
+        "Check units, couplings, fermionic signs, boundaries and conserved sectors.",
+        "Use size scaling and appropriate order/topology diagnostics rather than one finite-sample classifier."
+      ],
+      "entries": [
+        {
+          "id": "aklt",
+          "role": "Physical formulation / reference problem",
+          "fit": "Use an exactly structured matrix-product reference for symmetry-protected order.",
+          "limit": "Boundary spin modes and symmetry protection depend on the declared setting."
+        },
+        {
+          "id": "bose-hubbard",
+          "role": "Physical formulation / reference problem",
+          "fit": "Describe interacting lattice bosons and number fluctuations.",
+          "limit": "On-site occupation truncation and finite-size convergence are essential."
+        },
+        {
+          "id": "clock",
+          "role": "Physical formulation / reference problem",
+          "fit": "Generalize spin ordering with discrete on-site phase variables.",
+          "limit": "Local dimension and symmetry class must be retained when comparing to Ising or rotor limits."
+        },
+        {
+          "id": "fermi-hubbard",
+          "role": "Physical formulation / reference problem",
+          "fit": "Study interacting lattice fermions and correlated electronic phases.",
+          "limit": "Finite-temperature, filling, sign problem and geometry are separate difficulty sources."
+        },
+        {
+          "id": "haldane",
+          "role": "Physical formulation / reference problem",
+          "fit": "Use complex hopping to explore Chern-band topology.",
+          "limit": "Interacting extensions, finite boundaries and band occupations require separate treatment."
+        },
+        {
+          "id": "heisenberg",
+          "role": "Physical formulation / reference problem",
+          "fit": "Represent isotropic spin exchange on a declared lattice.",
+          "limit": "Frustration, dimensionality and sign conventions change the physical problem."
+        },
+        {
+          "id": "hofstadter",
+          "role": "Physical formulation / reference problem",
+          "fit": "Model charged-particle hopping in a lattice magnetic field.",
+          "limit": "Rational flux, magnetic unit cell and boundary gauge must be consistent."
+        },
+        {
+          "id": "j1-j2",
+          "role": "Physical formulation / reference problem",
+          "fit": "Compete exchange scales to investigate frustrated magnetic correlations.",
+          "limit": "A finite-cluster pattern is not proof of a thermodynamic spin-liquid phase."
+        },
+        {
+          "id": "kitaev-honeycomb",
+          "role": "Physical formulation / reference problem",
+          "fit": "Study an exactly solvable route to fractionalization and topological phases.",
+          "limit": "Solvable limits and perturbations must be distinguished; not every frustrated magnet realizes this model."
+        },
+        {
+          "id": "pxp",
+          "role": "Physical formulation / reference problem",
+          "fit": "Study nonthermal dynamics and scar-related behavior in a constrained spin system.",
+          "limit": "Finite revivals are not by themselves evidence of stable nonergodicity."
+        },
+        {
+          "id": "spinless-fermions",
+          "role": "Physical formulation / reference problem",
+          "fit": "Model a single fermionic species on a declared lattice.",
+          "limit": "Fermionic signs and filling conventions must agree across implementations."
+        },
+        {
+          "id": "tfim",
+          "role": "Microscopic Hamiltonian reference",
+          "fit": "Study competition between Ising order and transverse quantum fluctuations.",
+          "limit": "Axis conventions and finite-size symmetry sectors must be declared; a tiny gap is not a thermodynamic critical point."
+        },
+        {
+          "id": "tj-model",
+          "role": "Physical formulation / reference problem",
+          "fit": "Study projected charge motion coupled to spin exchange.",
+          "limit": "A projected effective model is not identical to the full Hubbard model outside its reduction regime."
+        },
+        {
+          "id": "toric-code",
+          "role": "Physical formulation / reference problem",
+          "fit": "Connect commuting-projector order with anyonic error syndromes.",
+          "limit": "Topological degeneracy depends on manifold and finite perturbations; no local hardware result is established."
+        },
+        {
+          "id": "xxz",
+          "role": "Physical formulation / reference problem",
+          "fit": "Explore anisotropic nearest-neighbor quantum magnetism.",
+          "limit": "Finite-size, magnetization sectors and boundary conditions affect phase interpretation."
+        }
+      ]
+    },
+    {
+      "name": "Numerical & tensor-network references",
+      "question": "Which controlled approximation fits the state and geometry?",
+      "scope": "Exact diagonalization and compressed tensor methods provide different reference regimes.",
+      "checks": [
+        "Check timestep, truncation, bond dimension, residuals and conserved quantities.",
+        "Benchmark matched small systems; distinguish finite-system exactness from thermodynamic convergence."
+      ],
+      "entries": [
+        {
+          "id": "dmrg",
+          "role": "Variational tensor-network solver",
+          "fit": "Sweep a tensor-network state to minimize energy in a restricted manifold.",
+          "limit": "Entanglement growth and two-dimensional geometries can require large bond dimensions."
+        },
+        {
+          "id": "exact-diagonalization",
+          "role": "Finite subspace / spectral solver",
+          "fit": "Build independent small-system references by diagonalizing the declared Hilbert space.",
+          "limit": "Dense state storage scales exponentially; finite-system exactness is not thermodynamic convergence."
+        },
+        {
+          "id": "krylov-evolution",
+          "role": "State / density time evolution",
+          "fit": "Approximate matrix-exponential action in a Krylov subspace.",
+          "limit": "Krylov dimension, tolerances and long-time error require convergence tests."
+        },
+        {
+          "id": "mps",
+          "role": "Compressed state representation",
+          "fit": "Represent one-dimensional entanglement through a tensor chain.",
+          "limit": "Bond dimension controls representable entanglement; an MPS is a representation, not a unique solver."
+        },
+        {
+          "id": "tdvp",
+          "role": "State / density time evolution",
+          "fit": "Project Schrödinger dynamics onto a tensor-network tangent space.",
+          "limit": "One/two-site variants have different conservation and bond-growth behavior."
+        },
+        {
+          "id": "tebd",
+          "role": "State / density time evolution",
+          "fit": "Alternate local gate evolution and bond truncation.",
+          "limit": "Trotter and truncation errors are distinct; entanglement growth limits accessible times."
+        }
+      ]
+    },
+    {
+      "name": "Neural wavefunctions",
+      "question": "Which representation captures amplitudes, phases and symmetries?",
+      "scope": "A neural ansatz is separate from sampling, optimization and physical observables.",
+      "checks": [
+        "Check sign/phase convention, symmetry, autocorrelation and energy variance.",
+        "Use independent observable estimates and strong numerical baselines with matched resources."
+      ],
+      "entries": [
+        {
+          "id": "autoregressive-nqs",
+          "role": "Quantum-state representation",
+          "fit": "Exploit causal factorization to generate state-distribution samples.",
+          "limit": "Exact sampling of an ansatz is not exactness of the physical wavefunction."
+        },
+        {
+          "id": "gcnn-nqs",
+          "role": "Quantum-state representation",
+          "fit": "Build spatial symmetries into neural quantum-state parameterization.",
+          "limit": "The selected symmetry sector and representation must match the target state."
+        },
+        {
+          "id": "rbm-nqs",
+          "role": "Quantum-state representation",
+          "fit": "Represent a many-body wavefunction using hidden-variable neural correlations.",
+          "limit": "Optimization, sign structure and MCMC mixing must be checked separately from representational capacity."
+        },
+        {
+          "id": "slater-jastrow",
+          "role": "Quantum-state representation",
+          "fit": "Combine a fermion reference with learnable correlations.",
+          "limit": "Nodal structure, symmetry and sign conventions can restrict the variational state."
+        },
+        {
+          "id": "vmc",
+          "role": "Monte Carlo variational estimator",
+          "fit": "Estimate observables and optimize a parameterized many-body state.",
+          "limit": "Autocorrelation, local-energy variance and optimization error need independent diagnostics."
+        }
+      ]
+    },
+    {
+      "name": "Driven/open dynamics & measurement",
+      "question": "Do you need a trajectory, a density matrix or observable estimates?",
+      "scope": "Periodic-drive assumptions, open-system approximations and measurement information contracts define different physical questions.",
+      "checks": [
+        "Check periodicity and unitary convergence for closed driven systems; trace, positivity and trajectory uncertainty for open systems.",
+        "Distinguish Markovian generators, finite-system spectra and statistical estimators."
+      ],
+      "entries": [
+        {
+          "id": "classical-shadows",
+          "role": "Observable estimator / calibration",
+          "fit": "Estimate state properties without storing a full reconstructed density matrix.",
+          "limit": "Shadow norm and measurement ensemble determine information requirements."
+        },
+        {
+          "id": "floquet",
+          "role": "Periodically driven spectrum analysis",
+          "fit": "Analyze quantum evolution with periodic coefficients.",
+          "limit": "Quasienergies are defined modulo drive frequency; micromotion and truncation matter."
+        },
+        {
+          "id": "lindblad",
+          "role": "Physical formulation / reference problem",
+          "fit": "Model specified Markovian open-system dynamics.",
+          "limit": "Complete positivity relies on valid generators; non-Markovian memory is outside this approximation."
+        },
+        {
+          "id": "quantum-trajectories",
+          "role": "State / density time evolution",
+          "fit": "Unravel a Lindblad equation into sampled quantum trajectories.",
+          "limit": "Trajectory variance and ensemble convergence differ from time-discretization error."
+        },
+        {
+          "id": "steadystate",
+          "role": "Stationary density-matrix solver",
+          "fit": "Solve the time-independent open-system stationary problem.",
+          "limit": "Uniqueness, trace, positivity and Liouvillian spectral structure must be verified."
+        }
+      ]
+    },
+    {
+      "name": "Atomistic material surrogates",
+      "question": "Can an atomistic potential support the structural question?",
+      "scope": "Material potentials return energies/forces or property heads, not generic many-body quantum amplitudes.",
+      "checks": [
+        "Hold out chemistry, structure and thermodynamic regimes and assess stability.",
+        "Check force/stress consistency and compare with the stated electronic-structure reference."
+      ],
+      "entries": [
+        {
+          "id": "chgnet",
+          "role": "Atomistic energy/force predictor",
+          "fit": "Use charge-informed materials representations for structure/force modeling.",
+          "limit": "Magnetic-moment outputs do not establish electronic-state amplitudes or quantum spin-liquid identification."
+        },
+        {
+          "id": "m3gnet",
+          "role": "Atomistic energy/force predictor",
+          "fit": "Use a graph potential for atomistic energy and structural relaxation workflows.",
+          "limit": "Release chemistry, training distribution and relaxation stability limit transfer."
+        },
+        {
+          "id": "mattersim",
+          "role": "Atomistic energy/force predictor",
+          "fit": "Use an externally trained interatomic potential for atomistic simulation.",
+          "limit": "This is an atomistic potential, not a quantum many-body wavefunction or universal phase predictor."
+        }
+      ]
+    },
+    {
+      "id": "materials-potentials",
+      "name": "Materials potential qualification",
+      "question": "Which pretrained potential is reliable in the proposed materials regime?",
+      "scope": "Checkpoint-specific atomic structures and dynamical references.",
+      "checks": [
+        "Record domain and conservative/non-conservative variant.",
+        "Test composition and structural holdouts.",
+        "Evaluate stress and trajectory stability."
+      ],
+      "limitation": "A materials potential is not a many-body wavefunction model.",
+      "entries": [
+        {
+          "id": "uma",
+          "role": "Task-conditioned atomic energy/force surrogate",
+          "fit": "Atomic species, positions, periodic cell where relevant, and the checkpoint’s domain/task identifier.",
+          "limit": "Transfer depends on chemistry, task and training domain; it is not a correlated-electron wavefunction solver."
+        },
+        {
+          "id": "orb-v3",
+          "role": "Variant-specific material energy/force potential",
+          "fit": "Supported species, positions, cell and boundary conditions.",
+          "limit": "Force accuracy alone does not establish energy conservation or transfer to unseen chemistry."
+        }
+      ]
+    }
+  ],
+  "context": {
+    "lpm": "Hamiltonians, collective behavior, tensor methods and neural state representations."
+  },
+  "studio_path": "C-Quantum/Matter/studio/index.html",
+  "studio_sha256": "8e2413c3e3dcb0a7c1cca4d819ed063541071ddf3f1d56405a35ce795bbddf87"
+}

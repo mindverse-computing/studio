@@ -1,0 +1,354 @@
+{
+  "reference_reviews": {
+    "reviewed": "2026-12-04",
+    "scope": "Every current external citation has retrieved primary-source identity and high-level scope review. Not a full-text implementation audit or scientific reproduction.",
+    "sources": {
+      "https://arxiv.org/abs/1411.4028": {
+        "title": "A Quantum Approximate Optimization Algorithm",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1411.4028",
+        "fragment_present": null,
+        "note": "Primary approximate-optimization algorithm; finite-depth performance is instance- and parameter-dependent. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper",
+        "retrieval_sha256": "8b6e84033f07ed5582b002bb5d2d3cdb7e2a6a2f43e131fcc389871bad930bad"
+      },
+      "https://arxiv.org/abs/1709.03489": {
+        "title": "From the Quantum Approximate Optimization Algorithm to a Quantum Alternating Operator Ansatz",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1709.03489",
+        "fragment_present": null,
+        "note": "Primary alternating-operator framework; feasible-state preparation and constraint-preserving mixers are problem-specific. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper",
+        "retrieval_sha256": "4c381c2e4ad0baeba707ae6716954bd3fd1b3f19ae9327217d0a505b67ab058c"
+      },
+      "https://arxiv.org/abs/1907.04769": {
+        "title": "Improving Variational Quantum Optimization using CVaR",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1907.04769",
+        "fragment_present": null,
+        "note": "Primary CVaR variational-optimization objective; tail objectives have finite-sample and optimization tradeoffs. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper",
+        "retrieval_sha256": "cfff5defb556be92196eb654037157810d62237de07e4c8fc9e045517d3ee469"
+      },
+      "https://arxiv.org/abs/2009.10095": {
+        "title": "Warm-starting quantum optimization",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/2009.10095",
+        "fragment_present": null,
+        "note": "Primary warm-starting quantum optimization record; include classical relaxation/preparation costs. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper",
+        "retrieval_sha256": "783280e08b6348e360ff8114b1fc9f4d876397b65bf9b4cf968cc4f85d7a0fc7"
+      },
+      "https://docs.dwavequantum.com/en/latest/concepts/models.html": {
+        "title": "Models — D-Wave Quantum Computing Products documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://docs.dwavequantum.com/en/latest/concepts/models.html",
+        "fragment_present": null,
+        "note": "Official model documentation for BQM/QUBO/Ising, CQM and DQM representations; model formulation does not imply quantum execution. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "d7a28a67d40f54bfcdca2daa09c18cb154b49fe7de23f3022296a4060e9cee48"
+      },
+      "https://docs.dwavequantum.com/en/latest/quantum_research/annealing.html": {
+        "title": "Annealing Implementation and Controls — D-Wave Quantum Computing Products documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://docs.dwavequantum.com/en/latest/quantum_research/annealing.html",
+        "fragment_present": null,
+        "note": "Official annealing concepts and controls; physical annealing, classical samplers and hybrid services are different execution roles. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "f207a63901c2534c1df08895c9f1eb0fee1062f00ed0b1a84c2ed6fb468b86c0"
+      },
+      "https://docs.dwavequantum.com/en/latest/quantum_research/embedding_intro.html": {
+        "title": "Minor Embedding — D-Wave Quantum Computing Products documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://docs.dwavequantum.com/en/latest/quantum_research/embedding_intro.html",
+        "fragment_present": null,
+        "note": "Official minor-embedding documentation; chain representation and decoding must be accounted for. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "35367be41643104d32ac95454ce9246e75ea8afd46100cef603abfcee4b77cf9"
+      },
+      "https://qiskit-community.github.io/qiskit-optimization/": {
+        "title": "Qiskit Optimization 0.7.0",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://qiskit-community.github.io/qiskit-optimization/",
+        "fragment_present": null,
+        "note": "Official optimization framework and algorithm inventory; implementation context, not a speedup or local compatibility claim. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "979f67aef9d8a377de8212c4674829c223ec7863081bae76ef8821e94aeffeed"
+      }
+    }
+  },
+  "sources": [
+    {
+      "title": "Optimization representations — D-Wave documentation",
+      "url": "https://docs.dwavequantum.com/en/latest/concepts/models.html",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Classification and method identity; no local replication or readiness promotion."
+    },
+    {
+      "title": "Quantum algorithm families — IBM Quantum",
+      "url": "https://quantum.cloud.ibm.com/learning/en/courses/fundamentals-of-quantum-algorithms",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Classification and method identity; no local replication or readiness promotion."
+    }
+  ],
+  "research": [],
+  "resources": [
+    {
+      "title": "Optimization representations — D-Wave documentation",
+      "href": "https://docs.dwavequantum.com/en/latest/concepts/models.html",
+      "description": "Classification and method identity; no local replication or readiness promotion.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Quantum algorithm families — IBM Quantum",
+      "href": "https://quantum.cloud.ibm.com/learning/en/courses/fundamentals-of-quantum-algorithms",
+      "description": "Classification and method identity; no local replication or readiness promotion.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "A Quantum Approximate Optimization Algorithm",
+      "href": "https://arxiv.org/abs/1411.4028",
+      "description": "Alternating cost/mixer ansatz and original bounded-depth optimization framework.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Warm-starting quantum optimization",
+      "href": "https://quantum-journal.org/papers/q-2021-06-17-479/",
+      "description": "Relaxation-based initial states and corresponding warm-start mixer design.",
+      "kind": "Research paper or official method documentation"
+    }
+  ],
+  "config": {},
+  "use_cases": [
+    {
+      "name": "Represent the original problem",
+      "question": "Does the encoded optimum solve the original task?",
+      "scope": "Formulations are problem representations rather than solver performance claims.",
+      "checks": [
+        "Enumerate small encodings and recompute original objective and constraint residuals.",
+        "Track auxiliary variables, penalty bounds, offsets and output decoding."
+      ],
+      "entries": [
+        {
+          "id": "cqm",
+          "role": "Problem formulation",
+          "fit": "Retain constraints natively rather than assuming a penalty conversion.",
+          "limit": "A native model does not imply direct execution of constraints on an annealer."
+        },
+        {
+          "id": "dqm",
+          "role": "Problem formulation",
+          "fit": "Model choices with multiple cases directly.",
+          "limit": "One-hot binary conversions add variables and constraints."
+        },
+        {
+          "id": "ising",
+          "role": "Problem formulation",
+          "fit": "Represent a cost with ±1 spins and tracked constants.",
+          "limit": "Discarded offsets and sign mistakes can invalidate decoded comparisons."
+        },
+        {
+          "id": "penalty-encoding",
+          "role": "Representation",
+          "fit": "Convert selected constraints using penalties and auxiliary variables.",
+          "limit": "Check all finite states where possible; too-small penalties favor infeasible answers."
+        },
+        {
+          "id": "qubo",
+          "role": "Problem formulation",
+          "fit": "Express a discrete objective as a quadratic binary energy.",
+          "limit": "QUBO is a representation, not a quantum solver; penalty scale can change the encoded optimum."
+        }
+      ]
+    },
+    {
+      "name": "Circuit-based search",
+      "question": "Which state space and distribution does the circuit explore?",
+      "scope": "Depth, mixer, initialization and objective choices define separate experiments.",
+      "checks": [
+        "Validate feasible-subspace preservation and mixer connectivity where claimed.",
+        "Report all starts, shots, optimization calls and cost-matched controls."
+      ],
+      "entries": [
+        {
+          "id": "alternating-operator",
+          "role": "Algorithm",
+          "fit": "Use problem-aware transitions to preserve constraints.",
+          "limit": "Mixer connectivity and feasible-state preparation can be hard."
+        },
+        {
+          "id": "cvar-qaoa",
+          "role": "Objective",
+          "fit": "Optimize a selected favorable loss tail instead of the whole mean.",
+          "limit": "Finite tail counts increase uncertainty; loss sign and minimization convention must be stated."
+        },
+        {
+          "id": "grover-adaptive",
+          "role": "Algorithm",
+          "fit": "Use coherent threshold search within an adaptive optimization loop.",
+          "limit": "Arithmetic precision, oracle width and threshold updates are not free."
+        },
+        {
+          "id": "qaoa",
+          "role": "Algorithm",
+          "fit": "Optimize alternating cost and mixer angles.",
+          "limit": "No fixed-depth generic optimality or speedup guarantee."
+        },
+        {
+          "id": "qrao",
+          "role": "Algorithm",
+          "fit": "Compress selected binary variables into noncommuting observables.",
+          "limit": "Relaxation energy and rounded feasible objective are different quantities."
+        },
+        {
+          "id": "sampling-vqe",
+          "role": "Algorithm",
+          "fit": "Fit a variational distribution to a diagonal objective.",
+          "limit": "Circuit expressivity and cost estimates do not certify feasibility or optimality."
+        },
+        {
+          "id": "warm-start",
+          "role": "Algorithm",
+          "fit": "Use classical solution information to initialize a variational search.",
+          "limit": "Include relaxation costs and compare the classical rounding baseline."
+        },
+        {
+          "id": "xy-mixer",
+          "role": "Primitive",
+          "fit": "Exchange excitations while preserving a cardinality constraint.",
+          "limit": "Preservation alone does not ensure ergodicity or good optimization."
+        }
+      ]
+    },
+    {
+      "name": "Annealing and embeddings",
+      "question": "What is logical and what is physical?",
+      "scope": "Physical sampling, graph embedding and decoding are separate stages.",
+      "checks": [
+        "Check chain maps, schedule support, chain breaks and recomputed logical costs.",
+        "Count physical qubits, programming, sampling and postprocessing cost."
+      ],
+      "entries": [
+        {
+          "id": "chain-decoding",
+          "role": "Inference method",
+          "fit": "Resolve inconsistent chain samples using an explicit rule.",
+          "limit": "Postprocessing can change rankings; feasibility and original energy must be recomputed."
+        },
+        {
+          "id": "gauge-averaging",
+          "role": "Protocol",
+          "fit": "Change equivalent spin encodings to probe systematic bias.",
+          "limit": "Gauge averages do not remove all correlated or time-varying errors."
+        },
+        {
+          "id": "minor-embedding",
+          "role": "Representation",
+          "fit": "Represent logical variables with connected physical chains.",
+          "limit": "Physical qubit overhead, chain strengths and broken-chain decoding affect results."
+        },
+        {
+          "id": "quantum-annealing",
+          "role": "Protocol",
+          "fit": "Evolve a physical annealing system toward low-energy configurations.",
+          "limit": "Open-system effects, embedding, schedule and sampling do not guarantee a ground state."
+        },
+        {
+          "id": "reverse-annealing",
+          "role": "Protocol",
+          "fit": "Explore around an initialized state with a device-specific reverse schedule.",
+          "limit": "Hardware support and schedule semantics must be checked per release/device."
+        }
+      ]
+    },
+    {
+      "name": "Hybrid decomposition",
+      "question": "Which subproblem supplies useful work?",
+      "scope": "Hybrid methods combine distinct solver components and require full workflow accounting.",
+      "checks": [
+        "Check original feasibility after reconstruction and all subproblem residuals.",
+        "Compare matched classical workflows; do not infer quantum contribution from a service label."
+      ],
+      "entries": [
+        {
+          "id": "admm",
+          "role": "Algorithm",
+          "fit": "Coordinate classical and discrete subproblem updates.",
+          "limit": "Nonconvex/discrete subproblems need not satisfy standard convex convergence guarantees."
+        },
+        {
+          "id": "recursive-qaoa",
+          "role": "Algorithm",
+          "fit": "Reduce variables using a minimum-eigensolver-driven workflow.",
+          "limit": "Reduction heuristics can discard good assignments; verify the original problem."
+        }
+      ]
+    },
+    {
+      "name": "Classical controls and certificates",
+      "question": "What is the strongest verified comparison?",
+      "scope": "Exact tiny optima, bounded solvers and stochastic controls have different termination evidence.",
+      "checks": [
+        "Keep optimality gaps and feasibility separate from best observed energy.",
+        "Account for total wall time or query budget and variability across seeds."
+      ],
+      "entries": [
+        {
+          "id": "exact-enumeration",
+          "role": "Classical reference",
+          "fit": "Enumerate a tiny instance to certify the comparison target.",
+          "limit": "Exponential enumeration is a small-instance reference, not a scalable optimizer."
+        },
+        {
+          "id": "milp-control",
+          "role": "Classical reference",
+          "fit": "Compare against a solver with a declared certificate or bound.",
+          "limit": "Timeout incumbents and proven optima must be separated."
+        },
+        {
+          "id": "multi-start",
+          "role": "Classical reference",
+          "fit": "Measure sensitivity to initialization at a fixed total budget.",
+          "limit": "Selecting a best run hides variance unless all starts and costs are reported."
+        },
+        {
+          "id": "simulated-annealing",
+          "role": "Classical reference",
+          "fit": "Use classical thermal search as a cost-matched control.",
+          "limit": "Classical simulation of annealing is not physical quantum annealing."
+        }
+      ]
+    }
+  ],
+  "context": {
+    "lpm": "Representations, feasibility, circuit methods, annealing and classical controls."
+  },
+  "studio_path": "B-Quantum-AI/Optimization/studio/index.html",
+  "studio_sha256": "d2f35bce4a9f7e846c58262b2437feeb96baac18e7af7b67fa669e6039ccef52"
+}

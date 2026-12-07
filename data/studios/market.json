@@ -1,0 +1,259 @@
+{
+  "reference_reviews": {},
+  "sources": [
+    {
+      "title": "Time-series methods — statsmodels",
+      "url": "https://www.statsmodels.org/stable/tsa.html",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Classification and method identity; no local replication or readiness promotion."
+    },
+    {
+      "title": "Statistical and machine learning methods — scikit-learn",
+      "url": "https://scikit-learn.org/stable/supervised_learning.html",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Classification and method identity; no local replication or readiness promotion."
+    }
+  ],
+  "research": [
+    {
+      "id": "vintage",
+      "title": "Using the ALFRED Database: How May It Help You?",
+      "publisher": "Federal Reserve Bank of St. Louis · 2021-08-18",
+      "url": "https://www.stlouisfed.org/open-vault/2021/august/using-the-alfred-database",
+      "supports": "Explains historical data vintages and why available-at-the-time data differ from revised observations.",
+      "limitation": "Data vintages do not identify causal shocks. Actual release timestamps and availability still need reconstruction.",
+      "reviewed": "2026-12-04",
+      "status": "primary_page_reviewed",
+      "method": "Primary landing page/documentation read via web research; not full-paper replication or a release audit."
+    },
+    {
+      "id": "var",
+      "title": "Vector Autoregressions",
+      "publisher": "statsmodels project",
+      "url": "https://www.statsmodels.org/stable/vector_ar.html",
+      "supports": "Documents multivariate autoregressive estimation and analysis.",
+      "limitation": "A predictive VAR or ridge regression is not a structurally identified causal model.",
+      "reviewed": "2026-12-04",
+      "status": "primary_page_reviewed",
+      "method": "Primary landing page/documentation read via web research; not full-paper replication or a release audit."
+    },
+    {
+      "id": "abides",
+      "title": "ABIDES: Towards High-Fidelity Market Simulation for AI Research",
+      "publisher": "Byrd, Hybinette & Balch · arXiv:1904.12066",
+      "url": "https://arxiv.org/abs/1904.12066",
+      "supports": "Describes message-based discrete-event exchange simulation with interacting agents and configurable latencies.",
+      "limitation": "This is a different architecture from the local additive macro-sector generator; no ABIDES integration is claimed.",
+      "reviewed": "2026-12-04",
+      "status": "primary_page_reviewed",
+      "method": "Primary landing page/documentation read via web research; not full-paper replication or a release audit."
+    },
+    {
+      "id": "boe",
+      "title": "Agent-based modeling at central banks: recent developments and new challenges",
+      "publisher": "Bank of England · Staff Working Paper 1,122 · 2025-02-28",
+      "url": "https://www.bankofengland.co.uk/working-paper/2025/agent-based-modeling-at-central-banks-recent-developments-and-new-challenges",
+      "supports": "Surveys policy applications, methodological work and institutional use of agent-based models.",
+      "limitation": "A research survey supports the roadmap, not empirical identification or calibration of the local twin.",
+      "reviewed": "2026-12-04",
+      "status": "primary_page_reviewed",
+      "method": "Primary landing page/documentation read via web research; not full-paper replication or a release audit."
+    }
+  ],
+  "resources": [
+    {
+      "title": "Time-series methods — statsmodels",
+      "href": "https://www.statsmodels.org/stable/tsa.html",
+      "description": "Classification and method identity; no local replication or readiness promotion.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Statistical and machine learning methods — scikit-learn",
+      "href": "https://scikit-learn.org/stable/supervised_learning.html",
+      "description": "Classification and method identity; no local replication or readiness promotion.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Chronos-2: official model card",
+      "href": "https://huggingface.co/amazon/chronos-2",
+      "description": "Checkpoint and documented inference interface for time-series forecasts.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Chronos-2: A foundation model for multivariate time series forecasting",
+      "href": "https://arxiv.org/abs/2610.41956",
+      "description": "Zero-shot multivariate forecasting and covariate modeling; not a financial profit claim.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Chronos-2: From Univariate to Universal Forecasting",
+      "href": "https://arxiv.org/abs/2510.15821v1",
+      "description": "Original 2025 release report; grouped cross-series attention and covariate-informed forecasting.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "TimesFM: official model repository and release notes",
+      "href": "https://github.com/google-research/timesfm/blob/master/README.md",
+      "description": "Version 3.0 checkpoints and distinction between code license and restricted self-hosted weight terms.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "TimesFM-3: A zero-shot foundation model for multivariate forecasting",
+      "href": "https://www.research.google/blog/timesfm-3-a-zero-shot-foundation-model-for-multivariate-forecasting/",
+      "description": "Native multivariate/covariate forecasting and one-pass quantile predictions.",
+      "kind": "Research paper or official method documentation"
+    }
+  ],
+  "config": {},
+  "use_cases": [
+    {
+      "name": "Beat the simplest forecast first",
+      "question": "What incremental information improves next-day sector prediction?",
+      "scope": "Causal sector/macro inputs and next-day simple-return targets.",
+      "checks": [
+        "Freeze training transforms; compare identical horizons and test dates; report errors by sector and regime."
+      ],
+      "entries": [
+        {
+          "id": "sector-ar1",
+          "role": "unspecified_method",
+          "fit": "Multivariate one-lag sector regression with ridge regularization; not a separately estimated scalar AR per sector.",
+          "limit": "Local normalized pressures and agent contributions are hand-specified; no funded exchange or empirically calibrated policy-causality claim."
+        }
+      ]
+    },
+    {
+      "name": "Use the data that actually existed",
+      "question": "How do revisions and release timing affect a historical nowcast?",
+      "scope": "Vintage datasets, release timestamps, mixed frequencies and observation availability.",
+      "checks": [
+        "Reconstruct the information set at each origin; compare revised-data and real-time runs separately; retain missingness."
+      ],
+      "entries": [
+        {
+          "id": "dynamic-factor",
+          "role": "unspecified_method",
+          "fit": "Latent common macro/sector drivers; synthetic generator factors are not estimated latent-factor discovery.",
+          "limit": "Local normalized pressures and agent contributions are hand-specified; no funded exchange or empirically calibrated policy-causality claim."
+        },
+        {
+          "id": "kalman",
+          "role": "unspecified_method",
+          "fit": "Sequential latent state estimation with specified measurement equations and release timing.",
+          "limit": "Local normalized pressures and agent contributions are hand-specified; no funded exchange or empirically calibrated policy-causality claim."
+        }
+      ]
+    },
+    {
+      "name": "From additive contributions to an exchange",
+      "question": "What extra machinery is needed for order-driven agent research?",
+      "scope": "Message events, agent inventories, funding, venue rules and latency assumptions.",
+      "checks": [
+        "Reconcile cash/inventory transfers and event ordering; measure spread, depth and impact under parameter stress."
+      ],
+      "entries": [
+        {
+          "id": "hawkes",
+          "role": "unspecified_method",
+          "fit": "Self-exciting event model requires transaction/event timestamps absent from daily synthetic returns.",
+          "limit": "Local normalized pressures and agent contributions are hand-specified; no funded exchange or empirically calibrated policy-causality claim."
+        }
+      ]
+    },
+    {
+      "name": "Forecast versus structural explanation",
+      "question": "Which assumptions identify the shock of interest?",
+      "scope": "Information timing, explicit structural restrictions and observables consistent with the hypothesis.",
+      "checks": [
+        "Document identifying restrictions; compare alternative orderings/specifications and held-out implications."
+      ],
+      "entries": [
+        {
+          "id": "var",
+          "role": "unspecified_method",
+          "fit": "Full VAR lag selection and stability diagnostics; no dedicated VAR adapter.",
+          "limit": "Local normalized pressures and agent contributions are hand-specified; no funded exchange or empirically calibrated policy-causality claim."
+        },
+        {
+          "id": "svar",
+          "role": "unspecified_method",
+          "fit": "Identification restrictions are required before interpreting shocks as real causal effects.",
+          "limit": "Local normalized pressures and agent contributions are hand-specified; no funded exchange or empirically calibrated policy-causality claim."
+        },
+        {
+          "id": "causal-discovery",
+          "role": "unspecified_method",
+          "fit": "Observational identification assumptions and confounding checks are separate from synthetic paired interventions.",
+          "limit": "Local normalized pressures and agent contributions are hand-specified; no funded exchange or empirically calibrated policy-causality claim."
+        },
+        {
+          "id": "hank",
+          "role": "unspecified_method",
+          "fit": "Distributional households and monetary transmission require separate equilibrium solution.",
+          "limit": "Local normalized pressures and agent contributions are hand-specified; no funded exchange or empirically calibrated policy-causality claim."
+        },
+        {
+          "id": "dsge",
+          "role": "unspecified_method",
+          "fit": "Equilibrium structural macro framework; the local reduced-form twin is not DSGE.",
+          "limit": "Local normalized pressures and agent contributions are hand-specified; no funded exchange or empirically calibrated policy-causality claim."
+        }
+      ]
+    },
+    {
+      "name": "Fit the mechanism, reserve the evidence",
+      "question": "Can several parameter settings explain the same observed moments?",
+      "scope": "Calibration targets, parameter priors, repeated simulations and reserved validation moments/regimes.",
+      "checks": [
+        "Report parameter ensembles, simulation noise and identifiability; test unused moments and sensitivity to structural choices."
+      ],
+      "entries": [
+        {
+          "id": "network-contagion",
+          "role": "unspecified_method",
+          "fit": "Balance-sheet exposures and default propagation are not in the reduced-form price-impact generator.",
+          "limit": "Local normalized pressures and agent contributions are hand-specified; no funded exchange or empirically calibrated policy-causality claim."
+        },
+        {
+          "id": "input-output",
+          "role": "unspecified_method",
+          "fit": "Supply-chain accounting and propagation require calibrated inter-industry flows.",
+          "limit": "Local normalized pressures and agent contributions are hand-specified; no funded exchange or empirically calibrated policy-causality claim."
+        }
+      ]
+    },
+    {
+      "id": "foundation-forecasts",
+      "name": "Pretrained forecaster evaluation",
+      "question": "Do current foundation forecasters beat simple controls on the held-out financial task?",
+      "scope": "As-of data and rolling-origin forecasting; no live execution.",
+      "checks": [
+        "Exclude future covariate leakage.",
+        "Test point error and interval calibration.",
+        "Separate forecast skill from cost-adjusted strategy returns."
+      ],
+      "limitation": "General-purpose forecasting performance does not establish trading profitability.",
+      "entries": [
+        {
+          "id": "chronos-2",
+          "role": "Grouped multivariate quantile forecasting baseline",
+          "fit": "As-of time series with frequency, missingness and genuinely known historical/future covariates.",
+          "limit": "General forecasting benchmarks do not establish return predictability, causal mechanisms or profitable trading."
+        },
+        {
+          "id": "timesfm-3",
+          "role": "Single-pass multivariate forecasting baseline",
+          "fit": "As-of time series with frequency, missingness and genuinely known historical/future covariates.",
+          "limit": "General forecasting benchmarks do not establish return predictability, causal mechanisms or profitable trading."
+        }
+      ]
+    }
+  ],
+  "context": {
+    "lpm": "Forecasts, macro states, synthetic agents and conditional scenario mechanisms."
+  },
+  "studio_path": "D-Finance/Market/studio/index.html",
+  "studio_sha256": "ccaa3f5a7c7a40dbebe62403995d39c1604f7f6e437969bc0270b19fea9b350e"
+}

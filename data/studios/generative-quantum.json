@@ -1,0 +1,598 @@
+{
+  "reference_reviews": {
+    "reviewed": "2026-12-04",
+    "scope": "Every current external citation has retrieved primary-source identity and high-level scope review. Not a full-text implementation audit or scientific reproduction.",
+    "sources": {
+      "https://arxiv.org/abs/1304.3061": {
+        "title": "A variational eigenvalue solver on a quantum processor",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1304.3061",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "1975167e74ff52f23f5cc27a3885001d57a0279354c714aa791f1c5073009f33"
+      },
+      "https://arxiv.org/abs/1709.01662": {
+        "title": "Unsupervised Generative Modeling Using Matrix Product States",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1709.01662",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "71844def34294c3a2035809dac63e22ca34ab576da963e6680b6e8fb4a9f7ac4"
+      },
+      "https://arxiv.org/abs/1804.09139": {
+        "title": "Quantum generative adversarial learning",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1804.09139",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "c3e95a0b7b6aae05198b73c0414a0f120cd1c3d80f48af134dcce132ba1b3a8c"
+      },
+      "https://arxiv.org/abs/2104.07715": {
+        "title": "Quantum Architecture Search via Deep Reinforcement Learning",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/2104.07715",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "1c74429cde8bdded592641d174c1f86c4a3033e4e2cdaf53c2697c932200c8c1"
+      },
+      "https://arxiv.org/abs/2307.09025": {
+        "title": "qecGPT: decoding Quantum Error-correcting Codes with Generative Pre-trained Transformers",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/2307.09025",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "506cdc41afab467b67c1f412c4c151754b07aeea6f6dc834ff013469a534030a"
+      },
+      "https://arxiv.org/abs/2309.17368": {
+        "title": "Machine Learning for Practical Quantum Error Mitigation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/2309.17368",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "fba676da327468c4653af25f9f8ca831d5555aabc80f5a5bb307220bfd6ee249"
+      },
+      "https://arxiv.org/abs/2311.02041": {
+        "title": "Quantum circuit synthesis with diffusion models",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/2311.02041",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "4997a530d6c63aa00081545c37c51ba5e1747926f87eebe5fe93607776e4caf9"
+      },
+      "https://arxiv.org/abs/2311.15444": {
+        "title": "Quantum Diffusion Models",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/2311.15444",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "9bdd1f8eebb54b4e24da6e4cbed8fc7c67e84baca3cbd4f40c981e9597f23879"
+      },
+      "https://arxiv.org/abs/2401.09253": {
+        "title": "The generative quantum eigensolver (GQE) and its application for ground state search",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/2401.09253",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "11775acae8768fbd4ab86cfe4ce96777e4ee2f09c7aa28d0c83426fb0383489f"
+      },
+      "https://arxiv.org/abs/2401.11576": {
+        "title": "Quantum Architecture Search with Unsupervised Representation Learning",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/2401.11576",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "b823fa7cee7ad0d30eae18262106023008ffd38c260524bcb0f3830cab26b5db"
+      },
+      "https://arxiv.org/abs/2402.03500": {
+        "title": "Curriculum reinforcement learning for quantum architecture search under hardware errors",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/2402.03500",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "174f3ad701b9977e050b2f1ba6b43ad9f15cdfb2048ac1a2dcfc507335e01991"
+      },
+      "https://arxiv.org/abs/2402.14396": {
+        "title": "Quantum Circuit Optimization with AlphaTensor",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/2402.14396",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "a4603cf2a66e3dc5343bc53572137edfc54a3326de3e2010bde89c93feac2209"
+      },
+      "https://arxiv.org/abs/2405.14283": {
+        "title": "Diffusion-based Quantum Error Mitigation using Stochastic Differential Equation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/2405.14283",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "2ec0051ad45f7964fcc601cf54b4845640fbe75b4f0caaa737a28e835ac2e72b"
+      },
+      "https://arxiv.org/abs/2501.16986": {
+        "title": "Generative quantum combinatorial optimization by means of a novel conditional generative quantum eigensolver",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/2501.16986",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "fd65cf177b94ee341bc3f459b6c766af266953cb0f548510faea1a739b62c33a"
+      },
+      "https://arxiv.org/abs/2503.21374": {
+        "title": "Generative Decoding for Quantum Error-correcting Codes",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/2503.21374",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "0635f146aa7bc450c3a0dfeed6275170b0dde638deea5f5325ebea3772fb38bd"
+      },
+      "https://arxiv.org/abs/2504.16350": {
+        "title": "QAOA-GPT: Efficient Generation of Adaptive and Regular Quantum Approximate Optimization Algorithm Circuits",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/2504.16350",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "71a75e0e750ee20ebb2f85bbf29ae3f20b7b31bc1b57cb9026e3837edfc442e7"
+      },
+      "https://arxiv.org/abs/2506.01666": {
+        "title": "Synthesis of discrete-continuous quantum circuits with multimodal diffusion models",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/2506.01666",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "251fa1cb4bdcfbb987e9b66f988248b2a164d2e35f65a6b7f623d23b87446f7e"
+      },
+      "https://arxiv.org/abs/2509.08351": {
+        "title": "Generative quantum eigensolver with constrained circuit-cutting overhead",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/2509.08351",
+        "fragment_present": null,
+        "note": "Primary author paper record; supports the named method, not a local reproduction or universal capability. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper_record",
+        "retrieval_sha256": "52ae86ecae1e5170c50c779e7d1c086eb9aade87372ca39cc4b25b0d0bc2aed5"
+      },
+      "https://github.com/FlorianFuerrutter/genQC": {
+        "title": "GitHub - FlorianFuerrutter/genQC: Generative Quantum Circuits · GitHub",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://github.com/FlorianFuerrutter/genQC",
+        "fragment_present": null,
+        "note": "Author code and release information for diffusion circuit generation; external weights are not locally registered. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "38422a6668ad2872e2839d9ebc5048991c5dbd76cbaad8780fa583f7f48f81c0"
+      },
+      "https://pennylane.ai/demos/tutorial_qcbm": {
+        "title": "Quantum circuit Born machines | PennyLane Demos",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://pennylane.ai/demos/tutorial_qcbm",
+        "fragment_present": null,
+        "note": "Official worked implementation of probability learning by Born measurement; no general quantum-advantage claim. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "af1fdbc66ecb0aa1b5e745ced0a9482d533cc39cf9b65c6cb68bd306afbbc388"
+      },
+      "https://quantum.cloud.ibm.com/docs/en/api/qiskit/synthesis": {
+        "title": "synthesis (latest version) | IBM Quantum Documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://quantum.cloud.ibm.com/docs/en/api/qiskit/synthesis",
+        "fragment_present": null,
+        "note": "Official deterministic circuit-synthesis APIs; targets and gate basis define equivalence and cost. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "f026225bd88f4f2ef5fa86d5a18533f87cc3af7dc69b3ff011cecb1bbd78c712"
+      }
+    }
+  },
+  "sources": [
+    {
+      "title": "Diffusion circuit synthesis — Fürrutter et al.",
+      "url": "https://arxiv.org/abs/2311.02041",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Classification and method identity; no local replication or readiness promotion."
+    },
+    {
+      "title": "Generative quantum eigensolver — Nakaji et al.",
+      "url": "https://arxiv.org/abs/2401.09253",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Classification and method identity; no local replication or readiness promotion."
+    },
+    {
+      "title": "Quantum generative adversarial networks — Lloyd and Weedbrook",
+      "url": "https://arxiv.org/abs/1804.08641",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Classification and method identity; no local replication or readiness promotion."
+    },
+    {
+      "title": "AlphaTensor-Quantum: circuit optimization",
+      "url": "https://arxiv.org/abs/2402.14396",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Named published method identity and task; not local replication."
+    },
+    {
+      "title": "Quantum architecture search with representation learning",
+      "url": "https://arxiv.org/abs/2401.11576",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Named published method identity and task; not local replication."
+    },
+    {
+      "title": "Conditional generative quantum eigensolver",
+      "url": "https://arxiv.org/abs/2501.16986",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Named published method identity and task; not local replication."
+    },
+    {
+      "title": "Multimodal diffusion circuit synthesis",
+      "url": "https://arxiv.org/abs/2506.01666",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Named published method identity and task; not local replication."
+    },
+    {
+      "title": "Generative quantum error decoding",
+      "url": "https://arxiv.org/abs/2503.21374",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Named published method identity and task; not local replication."
+    },
+    {
+      "title": "qecGPT generative decoder",
+      "url": "https://arxiv.org/abs/2307.09025",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Named published method identity and task; not local replication."
+    },
+    {
+      "title": "Quantum diffusion models",
+      "url": "https://arxiv.org/abs/2311.15444",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Named published method identity and task; not local replication."
+    }
+  ],
+  "research": [],
+  "resources": [
+    {
+      "title": "Diffusion circuit synthesis — Fürrutter et al.",
+      "href": "https://arxiv.org/abs/2311.02041",
+      "description": "Classification and method identity; no local replication or readiness promotion.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Generative quantum eigensolver — Nakaji et al.",
+      "href": "https://arxiv.org/abs/2401.09253",
+      "description": "Classification and method identity; no local replication or readiness promotion.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Quantum generative adversarial networks — Lloyd and Weedbrook",
+      "href": "https://arxiv.org/abs/1804.08641",
+      "description": "Classification and method identity; no local replication or readiness promotion.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "AlphaTensor-Quantum: circuit optimization",
+      "href": "https://arxiv.org/abs/2402.14396",
+      "description": "Named published method identity and task; not local replication.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Quantum architecture search with representation learning",
+      "href": "https://arxiv.org/abs/2401.11576",
+      "description": "Named published method identity and task; not local replication.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Conditional generative quantum eigensolver",
+      "href": "https://arxiv.org/abs/2501.16986",
+      "description": "Named published method identity and task; not local replication.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Multimodal diffusion circuit synthesis",
+      "href": "https://arxiv.org/abs/2506.01666",
+      "description": "Named published method identity and task; not local replication.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Generative quantum error decoding",
+      "href": "https://arxiv.org/abs/2503.21374",
+      "description": "Named published method identity and task; not local replication.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "qecGPT generative decoder",
+      "href": "https://arxiv.org/abs/2307.09025",
+      "description": "Named published method identity and task; not local replication.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Quantum diffusion models",
+      "href": "https://arxiv.org/abs/2311.15444",
+      "description": "Named published method identity and task; not local replication.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Quantum circuit optimization with AlphaTensor",
+      "href": "https://www.nature.com/articles/s42256-025-01001-1",
+      "description": "Reinforcement-learning tensor decomposition for quantum-circuit T-count optimization.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Reusability report: Optimizing T count in general quantum circuits with AlphaTensor-Quantum",
+      "href": "https://www.nature.com/articles/s42256-025-01166-9",
+      "description": "Independent reusability/generalization study; does not imply every circuit family benefits.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Generative flow-based warm start of the variational quantum eigensolver",
+      "href": "https://www.nature.com/articles/s41534-025-01159-x",
+      "description": "Conditional normalizing flows propose variational parameters; numerical molecular benchmarks and warm-start scope.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Quantum circuit synthesis with diffusion models",
+      "href": "https://www.nature.com/articles/s42256-024-00831-9",
+      "description": "Denoising-diffusion circuit generation and the genQC implementation.",
+      "kind": "Research paper or official method documentation"
+    }
+  ],
+  "config": {},
+  "use_cases": [
+    {
+      "name": "Circuit synthesis & editing",
+      "question": "Which target behavior should the generated circuit realize?",
+      "scope": "Separate syntax, state preparation, unitary equivalence, masks and hardware constraints.",
+      "checks": [
+        "Hold out equivalent operators rather than merely different token strings.",
+        "Evaluate independent fidelity/equivalence, compiled cost, sample yield and post-optimization calls."
+      ],
+      "entries": [
+        {
+          "id": "genqc",
+          "role": "Candidate or state sampler",
+          "fit": "Denoise circuit embeddings for entanglement and unitary-synthesis tasks.",
+          "limit": "Published architecture, vocabulary and training distribution differ from tiny local reductions."
+        },
+        {
+          "id": "masked-circuit-editing",
+          "role": "Candidate or state sampler",
+          "fit": "Use the author diffusion framework for masked synthesis/editing.",
+          "limit": "A mask fixes syntax/positions, not target-state fidelity or hardware feasibility."
+        },
+        {
+          "id": "multimodal-diffusion",
+          "role": "Candidate or state sampler",
+          "fit": "Couple discrete and continuous diffusion processes for circuit synthesis.",
+          "limit": "Angle periodicity, gate validity and post-optimization cost must be verified."
+        }
+      ]
+    },
+    {
+      "name": "Hamiltonian & combinatorial design",
+      "question": "Can circuit proposals improve an end-to-end search budget?",
+      "scope": "Classical generative models propose computations; energies/costs still require evaluation.",
+      "checks": [
+        "Use held-out Hamiltonians/graphs and disclose teacher, conditioning and target access.",
+        "Compare with retrieval, random/exhaustive search and conventional optimization at equal total cost."
+      ],
+      "entries": [
+        {
+          "id": "conditional-gqe",
+          "role": "Candidate or state sampler",
+          "fit": "Condition encoder–decoder generation on a family of optimization instances.",
+          "limit": "Interpolation across known instances is not unseen-size or unseen-Hamiltonian generalization."
+        },
+        {
+          "id": "cutting-gqe",
+          "role": "Candidate or state sampler",
+          "fit": "Include a circuit-cutting cost in energy-guided sequence generation.",
+          "limit": "Crossing counts alone are not executed quasiprobability overhead or end-to-end speedup."
+        },
+        {
+          "id": "gpt-qe",
+          "role": "Circuit proposal generator for energy search",
+          "fit": "Train a causal transformer to generate low-energy quantum operator sequences.",
+          "limit": "Teacher/evaluation cost and ansatz support remain part of any efficiency claim."
+        }
+      ]
+    },
+    {
+      "name": "Architecture search & controls",
+      "question": "When is learned search useful beyond a strong simple control?",
+      "scope": "Nongenerative synthesis and variational controls remain visible beside learned generators.",
+      "checks": [
+        "Account for oracle calls, graph repair and privileged state information.",
+        "Test unseen circuit/equivalence groups, seeds and hardware/noise shifts."
+      ],
+      "entries": [
+        {
+          "id": "alphatensor-quantum",
+          "role": "T-count tensor-decomposition search",
+          "fit": "Use deep RL to discover lower-cost tensor decomposition constructions.",
+          "limit": "This is specialized circuit optimization, not a generic state-preparation generator."
+        },
+        {
+          "id": "deterministic-synthesis",
+          "role": "Quantum/classical algorithm",
+          "fit": "Use exact/approximate synthesis algorithms as verified generation controls.",
+          "limit": "Matrix input and exponential classical storage are privileged resources for large systems."
+        },
+        {
+          "id": "latent-qas",
+          "role": "Candidate or state sampler",
+          "fit": "Learn unsupervised circuit representations and search in latent space.",
+          "limit": "Graph validity repair, expensive objective calls and train/test circuit equivalence need audit."
+        },
+        {
+          "id": "rl-qas",
+          "role": "Learned circuit-search policy",
+          "fit": "Construct circuits sequentially using actor–critic or policy-gradient search.",
+          "limit": "Privileged state/reward access and simulator cost can dominate the proposed advantage."
+        }
+      ]
+    },
+    {
+      "name": "Quantum & quantum-inspired generators",
+      "question": "Is the generator a quantum process or a classical representation?",
+      "scope": "Born machines, adversarial quantum learning, tensor models and quantum diffusion have different access assumptions.",
+      "checks": [
+        "Check normalization and measurement/sample costs with held-out distributions.",
+        "Compare distribution quality and resource use with suitable classical generators."
+      ],
+      "entries": [
+        {
+          "id": "mps-born",
+          "role": "Born-rule distribution sampler",
+          "fit": "Learn a classical generative distribution using a quantum-inspired tensor-network representation.",
+          "limit": "Quantum-inspired classical modeling is distinct from execution on quantum hardware; bond dimension and ordering limit expressivity."
+        },
+        {
+          "id": "qcbm",
+          "role": "Born-rule distribution sampler",
+          "fit": "Fit a circuit-induced distribution by a declared statistical loss.",
+          "limit": "Measurement cost, barren plateaus and classical baselines must be assessed."
+        },
+        {
+          "id": "qgan",
+          "role": "Candidate or state sampler",
+          "fit": "Train adversarial generators and discriminators with quantum information processors.",
+          "limit": "Classical-data and quantum-state learning have different information-access contracts."
+        },
+        {
+          "id": "quantum-diffusion",
+          "role": "Candidate or state sampler",
+          "fit": "Explore a quantum formulation of diffusion-based generation.",
+          "limit": "Quantum diffusion is distinct from a classical diffusion network that outputs quantum circuits."
+        }
+      ]
+    },
+    {
+      "name": "Generative decoding & estimation",
+      "question": "Does generation support a correction decision or an estimator?",
+      "scope": "Logical decoding, expectation regression and state inference are distinct tasks; only some are generative.",
+      "checks": [
+        "Fix code/noise, logical convention, calibration and state-access assumptions.",
+        "Check failure probability or estimator bias/variance, credible coverage and latency as appropriate."
+      ],
+      "entries": [
+        {
+          "id": "generative-logical-decoder",
+          "role": "Logical-class or correction decoder",
+          "fit": "Represent error degeneracy through learned generative distributions.",
+          "limit": "Threshold, calibration and runtime claims require a complete declared noise/circuit study."
+        },
+        {
+          "id": "qecgpt",
+          "role": "Autoregressive logical decoder",
+          "fit": "Model joint error-correction information with a transformer.",
+          "limit": "A generative decoder is not the same as an architecture-only transformer or an exact logical maximum-likelihood oracle."
+        }
+      ]
+    },
+    {
+      "id": "generative-vqe-warm-start",
+      "name": "Generative VQE warm starts",
+      "question": "Can a classical flow reduce VQE search cost on held-out molecular configurations?",
+      "scope": "Conditional variational-parameter generation followed by circuit-energy evaluation.",
+      "checks": [
+        "Hold out geometries or systems and fix the ansatz/Hamiltonian mapping.",
+        "Include classical flow-training cost and all circuit evaluations.",
+        "Compare cold starts and conventional optimizers at matched precision."
+      ],
+      "limitation": "The reported numerical molecular experiments do not establish noisy-hardware advantage.",
+      "entries": [
+        {
+          "id": "flow-vqe",
+          "role": "Classical conditional-flow parameter proposal for VQE",
+          "fit": "Hamiltonian/system context, a fixed parameterized circuit and energy/preference training observations.",
+          "limit": "Numerical savings depend on ansatz, problem family and baselines; do not infer noisy-hardware advantage."
+        }
+      ]
+    }
+  ],
+  "context": {
+    "lpm": "Generated circuits, state models, architecture search and independent verification."
+  },
+  "studio_path": "C-Quantum/Generative-Quantum/studio/index.html",
+  "studio_sha256": "24bc20b16885351ae02fb5dfa88d173e41da9404ce572b88740d6252200f9ed6"
+}

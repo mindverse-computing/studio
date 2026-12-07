@@ -1,0 +1,687 @@
+{
+  "reference_reviews": {
+    "reviewed": "2026-12-04",
+    "scope": "Complete source-record audit of 85 original registry URLs / 105 citations plus three editorial URLs. Current 86 registry URLs / 101 citations have explicit outcomes. Primary landing records/abstracts and claim relevance; not a full-text implementation audit, replication or license check.",
+    "audit_path": "../model-registry/docs/external-reference-audit-2026-12-04.md",
+    "sources": {
+      "https://arxiv.org/abs/1312.0041": {
+        "title": "On Dynamic Mode Decomposition: Theory and Applications",
+        "note": "Primary method or official architecture record for Dynamic mode decomposition; source scope does not establish local fluid-task execution, a compatible checkpoint or universal flow applicability.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/1506.04214": {
+        "title": "Convolutional LSTM Network: A Machine Learning Approach for Precipitation Nowcasting",
+        "note": "Primary method or official architecture record for Convolutional LSTM; source scope does not establish local fluid-task execution, a compatible checkpoint or universal flow applicability.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/1509.03580": {
+        "title": "Discovering governing equations from data: Sparse identification of nonlinear dynamical systems",
+        "note": "Primary method or official architecture record for Sparse identification of nonlinear dynamics; source scope does not establish local fluid-task execution, a compatible checkpoint or universal flow applicability.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/1512.03385": {
+        "title": "Deep Residual Learning for Image Recognition",
+        "note": "Primary method or official architecture record for Residual convolutional surrogate; source scope does not establish local fluid-task execution, a compatible checkpoint or universal flow applicability.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/1612.00593": {
+        "title": "PointNet: Deep Learning on Point Sets for 3D Classification and Segmentation",
+        "note": "Primary method or official architecture record for PointNet geometry encoder; source scope does not establish local fluid-task execution, a compatible checkpoint or universal flow applicability.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/1612.01474": {
+        "title": "Simple and Scalable Predictive Uncertainty Estimation using Deep Ensembles",
+        "note": "Primary method or official architecture record for Deep ensembles; source scope does not establish local fluid-task execution, a compatible checkpoint or universal flow applicability.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/1707.06347": {
+        "title": "Proximal Policy Optimization Algorithms",
+        "note": "Primary method or official architecture record for PPO flow control; source scope does not establish local fluid-task execution, a compatible checkpoint or universal flow applicability.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/1711.10561": {
+        "title": "Physics Informed Deep Learning (Part I): Data-driven Solutions of Nonlinear Partial Differential Equations",
+        "note": "Primary method or official architecture record for Physics-informed neural network; source scope does not establish local fluid-task execution, a compatible checkpoint or universal flow applicability.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/1801.01290": {
+        "title": "Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor",
+        "note": "Primary method or official architecture record for SAC flow control; source scope does not establish local fluid-task execution, a compatible checkpoint or universal flow applicability.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/1808.04327": {
+        "title": "Hidden Fluid Mechanics: A Navier-Stokes Informed Deep Learning Framework for Assimilating Flow Visualization Data",
+        "note": "Official formulation, implementation or source record supporting the stated Hidden Fluid Mechanics method; local execution and physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/1903.00104": {
+        "title": "A composite neural network that learns from multi-fidelity data: Application to function approximation and inverse PDE problems",
+        "note": "Primary method or official architecture record for Multi-fidelity neural surrogate; source scope does not establish local fluid-task execution, a compatible checkpoint or universal flow applicability.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/1905.11075": {
+        "title": "Machine Learning for Fluid Mechanics",
+        "note": "Fluid-ML review context for Autoencoder reduced-order dynamics; not the original formulation or proof of a particular trained implementation. Fluid-ML review context for Balanced POD / input-output reduction; not the original formulation or proof of a particular trained implementation. Fluid-ML review context for CNN subgrid / LES closure; not the original formulation or proof of a particular trained implementation. Fluid-ML review context for Convolutional autoencoder; not the original formulation or proof of a particular trained implementation. Fluid-ML review context for Field inversion and ML closure; not the original formulation or proof of a particular trained implementation. Fluid-ML review context for POD-Galerkin reduced-order model; not the original formulation or proof of a particular trained implementation. Fluid-ML review context for Random-forest turbulence closure; not the original formulation or proof of a particular trained implementation.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/1910.03193": {
+        "title": "DeepONet: Learning nonlinear operators for identifying differential equations based on the universal approximation theorem of operators",
+        "note": "Primary method or official architecture record for DeepONet; source scope does not establish local fluid-task execution, a compatible checkpoint or universal flow applicability.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/1912.00873": {
+        "title": "Variational Physics-Informed Neural Networks For Solving Partial Differential Equations",
+        "note": "Primary method or official architecture record for Variational PINN; source scope does not establish local fluid-task execution, a compatible checkpoint or universal flow applicability.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2002.09405": {
+        "title": "Learning to Simulate Complex Physics with Graph Networks",
+        "note": "Primary method or official architecture record for Graph Network Simulator; source scope does not establish local fluid-task execution, a compatible checkpoint or universal flow applicability.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2003.06097": {
+        "title": "B-PINNs: Bayesian Physics-Informed Neural Networks for Forward and Inverse PDE Problems with Noisy Data",
+        "note": "Primary method or official architecture record for Bayesian PINN; source scope does not establish local fluid-task execution, a compatible checkpoint or universal flow applicability.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2003.06496": {
+        "title": "NSFnets (Navier-Stokes Flow nets): Physics-informed neural networks for the incompressible Navier-Stokes equations",
+        "note": "Primary method or official architecture record for NSFnets / Navier-Stokes PINN; source scope does not establish local fluid-task execution, a compatible checkpoint or universal flow applicability.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2006.09661": {
+        "title": "Implicit Neural Representations with Periodic Activation Functions",
+        "note": "Primary method or official architecture record for Sinusoidal representation network; source scope does not establish local fluid-task execution, a compatible checkpoint or universal flow applicability.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2010.03409": {
+        "title": "Learning Mesh-Based Simulation with Graph Networks",
+        "note": "Primary method or official architecture record for MeshGraphNet; source scope does not establish local fluid-task execution, a compatible checkpoint or universal flow applicability.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2010.08895": {
+        "title": "Fourier Neural Operator for Parametric Partial Differential Equations",
+        "note": "Primary method or official architecture record for Fourier neural operator; source scope does not establish local fluid-task execution, a compatible checkpoint or universal flow applicability.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2103.10974": {
+        "title": "Learning the solution operator of parametric partial differential equations with physics-informed DeepOnets",
+        "note": "Primary method or official architecture record for Physics-informed DeepONet; source scope does not establish local fluid-task execution, a compatible checkpoint or universal flow applicability.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2104.08426": {
+        "title": "Exact imposition of boundary conditions with distance functions in physics-informed deep neural networks",
+        "note": "Primary method or official architecture record for Hard-boundary / constrained PINN; source scope does not establish local fluid-task execution, a compatible checkpoint or universal flow applicability.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2107.07871": {
+        "title": "Finite Basis Physics-Informed Neural Networks (FBPINNs): a scalable domain decomposition approach for solving differential equations",
+        "note": "Primary method or official architecture record for Finite-basis PINN; source scope does not establish local fluid-task execution, a compatible checkpoint or universal flow applicability.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2111.02801": {
+        "title": "Gradient-enhanced physics-informed neural networks for forward and inverse PDE problems",
+        "note": "Primary method or official architecture record for Gradient-enhanced PINN; source scope does not establish local fluid-task execution, a compatible checkpoint or universal flow applicability.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2111.03794": {
+        "title": "Physics-Informed Neural Operator for Learning Partial Differential Equations",
+        "note": "Primary method or official architecture record for Physics-informed neural operator; source scope does not establish local fluid-task execution, a compatible checkpoint or universal flow applicability.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2111.13587": {
+        "title": "Adaptive Fourier Neural Operators: Efficient Token Mixers for Transformers",
+        "note": "Primary method or official architecture record for Adaptive Fourier neural operator; source scope does not establish local fluid-task execution, a compatible checkpoint or universal flow applicability.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2204.11127": {
+        "title": "U-NO: U-shaped Neural Operators",
+        "note": "Primary method or official architecture record for U-shaped neural operator; source scope does not establish local fluid-task execution, a compatible checkpoint or universal flow applicability.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2205.02191": {
+        "title": "Wavelet neural operator: a neural operator for parametric partial differential equations",
+        "note": "Primary method or official architecture record for Wavelet neural operator; source scope does not establish local fluid-task execution, a compatible checkpoint or universal flow applicability.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2207.05209": {
+        "title": "Fourier Neural Operator with Learned Deformations for PDEs on General Geometries",
+        "note": "Primary method or official architecture record for Geometry-aware Fourier neural operator; source scope does not establish local fluid-task execution, a compatible checkpoint or universal flow applicability.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2302.01178": {
+        "title": "Convolutional Neural Operators for robust and accurate learning of PDEs",
+        "note": "Primary method or official architecture record for Convolutional neural operator; source scope does not establish local fluid-task execution, a compatible checkpoint or universal flow applicability.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2306.03838": {
+        "title": "Spherical Fourier Neural Operators: Learning Stable Dynamics on the Sphere",
+        "note": "Primary method or official architecture record for Spherical Fourier neural operator; source scope does not establish local fluid-task execution, a compatible checkpoint or universal flow applicability.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2308.05732": {
+        "title": "PDE-Refiner: Achieving Accurate Long Rollouts with Neural PDE Solvers",
+        "note": "Primary method or official architecture record for PDE-Refiner; source scope does not establish local fluid-task execution, a compatible checkpoint or universal flow applicability.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2309.00583": {
+        "title": "Geometry-Informed Neural Operator for Large-Scale 3D PDEs",
+        "note": "Primary method or official architecture record for Geometry-informed neural operator; source scope does not establish local fluid-task execution, a compatible checkpoint or universal flow applicability.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2402.02366": {
+        "title": "Transolver: A Fast Transformer Solver for PDEs on General Geometries",
+        "note": "Primary method or official architecture record for Transolver / PhysicsAttention; source scope does not establish local fluid-task execution, a compatible checkpoint or universal flow applicability.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2403.03542": {
+        "title": "DPOT: Auto-Regressive Denoising Operator Transformer for Large-Scale PDE Pre-Training",
+        "note": "Primary method or official architecture record for DPOT denoising operator transformer; source scope does not establish local fluid-task execution, a compatible checkpoint or universal flow applicability.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2405.19101": {
+        "title": "Poseidon: Efficient Foundation Models for PDEs",
+        "note": "Primary method or official architecture record for Poseidon PDE foundation model; source scope does not establish local fluid-task execution, a compatible checkpoint or universal flow applicability.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2501.13350": {
+        "title": "DoMINO: A Decomposable Multi-scale Iterative Neural Operator for Modeling Large Scale Engineering Simulations",
+        "note": "Primary method or official architecture record for DoMINO; source scope does not establish local fluid-task execution, a compatible checkpoint or universal flow applicability.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2502.02414": {
+        "title": "Transolver++: An Accurate Neural Solver for PDEs on Million-Scale Geometries",
+        "note": "Primary method or official architecture record for Transolver++; source scope does not establish local fluid-task execution, a compatible checkpoint or universal flow applicability.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2502.04317": {
+        "title": "Factorized Implicit Global Convolution for Automotive Computational Fluid Dynamics Prediction",
+        "note": "Primary method or official architecture record for FIGConvNet; source scope does not establish local fluid-task execution, a compatible checkpoint or universal flow applicability.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://arxiv.org/abs/2511.15856": {
+        "title": "GLOBE: Accurate Surrogates for Boundary-Driven PDEs via Domain-Inspired Architectures and Equivariance",
+        "note": "Primary method or official architecture record for GLOBE boundary-driven PDE surrogate; source scope does not establish local fluid-task execution, a compatible checkpoint or universal flow applicability.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://collaborate.princeton.edu/en/publications/model-reduction-for-fluids-using-balanced-proper-orthogonal-decom/": {
+        "title": "Model reduction for fluids, using balanced proper orthogonal decomposition - Princeton University",
+        "note": "Official formulation, implementation or source record supporting the stated Balanced POD / input-output reduction method; local execution and physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://cpp.openfoam.org/v13/classFoam_1_1LESModels_1_1Smagorinsky.html": {
+        "title": "OpenFOAM Foundation v13: Smagorinsky SGS model",
+        "note": "Official formulation, implementation or source record supporting the stated Smagorinsky LES closure method; local execution and physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://cpp.openfoam.org/v13/classFoam_1_1RASModels_1_1kEpsilon.html": {
+        "title": "OpenFOAM Foundation v13: standard k-epsilon model",
+        "note": "Official formulation, implementation or source record supporting the stated Standard k-epsilon turbulence model method; local execution and physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://dedalus-project.readthedocs.io/en/latest/pages/examples/ivp_2d_shear_flow.html": {
+        "title": "Periodic shear flow (2D IVP) — Dedalus Project documentation",
+        "note": "Official formulation, implementation or source record supporting the stated Fourier/pseudospectral flow solver method; local execution and physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://doc.cfd.direct/notes/cfd-general-principles/": {
+        "title": "Notes on CFD: General Principles",
+        "note": "Official formulation, implementation or source record supporting the stated Direct numerical simulation method; local execution and physical validation remain separate. Official formulation, implementation or source record supporting the stated Large eddy simulation method; local execution and physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://docs.fenicsproject.org/dolfinx/main/python/demos/demo_stokes.html": {
+        "title": "DOLFINx: Stokes equations using Taylor–Hood elements",
+        "note": "Official mixed finite-element Stokes formulation with velocity/pressure boundary and solver treatment; not a nonlinear Navier–Stokes benchmark.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://docs.nvidia.com/physicsnemo/26.11/user-guide/model_architectures.html": {
+        "title": "PhysicsNeMo 26.11: Model Architectures",
+        "note": "Official formulation, implementation or source record supporting the stated CNN / U-Net field surrogate method; local execution and physical validation remain separate. Primary method or official architecture record for GeoTransolver; source scope does not establish local fluid-task execution, a compatible checkpoint or universal flow applicability. Official formulation, implementation or source record supporting the stated Multilayer-perceptron surrogate method; local execution and physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://docs.nvidia.com/physicsnemo/latest/physicsnemo/api/models/geotransolver.html": {
+        "title": "GeoTransolver — NVIDIA PhysicsNeMo Framework",
+        "note": "Primary method or official architecture record for GeoTransolver; source scope does not establish local fluid-task execution, a compatible checkpoint or universal flow applicability.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://docs.nvidia.com/physicsnemo/latest/physicsnemo/examples/cfd/darcy_fno/README.html": {
+        "title": "Fourier Neural Operator for Darcy Flow — NVIDIA PhysicsNeMo Framework",
+        "note": "Official formulation, implementation or source record supporting the stated Darcy porous-medium flow method; local execution and physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://docs.oceanparcels.org/en/stable/user_guide/example_diffusion.html": {
+        "title": "Parcels: Diffusion and stochastic particle integration",
+        "note": "Official derivation connecting advection-diffusion, stochastic particle displacement and Euler–Maruyama integration; diffusion convention and drift must be specified.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://doi.org/10.1007/s00332-015-9258-5": {
+        "title": "A Data–Driven Approximation of the Koopman Operator: Extending Dynamic Mode Decomposition",
+        "note": "Primary method or official architecture record for Extended DMD / Koopman approximation; source scope does not establish local fluid-task execution, a compatible checkpoint or universal flow applicability.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://doi.org/10.1007/s10236-003-0036-9": {
+        "title": "The Ensemble Kalman Filter: theoretical formulation and practical implementation",
+        "note": "Official formulation, implementation or source record supporting the stated Ensemble Kalman state estimation method; local execution and physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://doi.org/10.1017/jfm.2016.615": {
+        "title": "Reynolds averaged turbulence modelling using deep neural networks with embedded invariance",
+        "note": "Official formulation, implementation or source record supporting the stated Tensor-basis neural network method; local execution and physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://doi.org/10.1073/pnas.1517384113": {
+        "title": "Discovering governing equations from data by sparse identification of nonlinear dynamical systems",
+        "note": "Primary method or official architecture record for Sparse identification of nonlinear dynamics; source scope does not establish local fluid-task execution, a compatible checkpoint or universal flow applicability.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://emcee.readthedocs.io/en/stable/": {
+        "title": "emcee — emcee",
+        "note": "Official formulation, implementation or source record supporting the stated MCMC fluid parameter inference method; local execution and physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://github.com/NVIDIA/physicsnemo/tree/main/examples/weather/corrdiff": {
+        "title": "PhysicsNeMo: CorrDiff atmospheric-downscaling example (deprecated)",
+        "note": "Official CorrDiff atmospheric-downscaling recipe; explicitly deprecated in favor of regional weather diffusion. It does not establish a general-purpose fluid diffusion surrogate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://github.com/Xiangyu-Hu/SPHinXsys": {
+        "title": "GitHub - Xiangyu-Hu/SPHinXsys: SPHinXsys provides C++ APIs for engineering simulation and optimization. It aims at complex systems driven by fluid, structure, multi-body dynamics and beyond. The multi-physics library is based on a unique and unified computational framework by which strong coupling has been achieved for all involved physics. · GitHub",
+        "note": "Official formulation, implementation or source record supporting the stated Smoothed particle hydrodynamics method; local execution and physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://jsdokken.com/dolfinx-tutorial/stable/chapter2/navierstokes.html": {
+        "title": "The Navier-Stokes equations — FEniCSx tutorial",
+        "note": "Official formulation, implementation or source record supporting the stated Finite-element flow discretization method; local execution and physical validation remain separate. Official formulation, implementation or source record supporting the stated Incompressible Navier-Stokes method; local execution and physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://mfem.org/tutorial/examples/": {
+        "title": "MFEM tutorial: Example 9 — discontinuous Galerkin advection",
+        "note": "Official formulation, implementation or source record supporting the stated Discontinuous Galerkin transport method; local execution and physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://openturns.github.io/openturns/1.22/theory/meta_modeling/chaos_basis.html": {
+        "title": "OpenTURNS: Polynomial chaos basis",
+        "note": "Official formulation of orthogonal polynomial chaos expansions for random responses; not evidence of a specific fitted fluid surrogate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://pages.nist.gov/fipy/en/latest/generated/examples.convection.exponential1D.mesh1D.html": {
+        "title": "FiPy: one-dimensional steady convection-diffusion example",
+        "note": "Official steady one-dimensional convection-diffusion formulation and numerical example; not a general unsteady-flow validation.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://palabos.unige.ch/": {
+        "title": "Home - Palabos - UNIGE",
+        "note": "Official formulation, implementation or source record supporting the stated Lattice Boltzmann flow simulation method; local execution and physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://scikit-learn.org/stable/modules/clustering.html": {
+        "title": "scikit-learn: Clustering",
+        "note": "Official formulation, implementation or source record supporting the stated DBSCAN flow-feature clustering method; local execution and physical validation remain separate. Official formulation, implementation or source record supporting the stated K-means fluid-state clustering method; local execution and physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://scikit-learn.org/stable/modules/cross_decomposition.html": {
+        "title": "1.8. Cross decomposition — scikit-learn 1.9.1 documentation",
+        "note": "Official formulation, implementation or source record supporting the stated Partial least squares fluid regression method; local execution and physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://scikit-learn.org/stable/modules/decomposition.html": {
+        "title": "2.5. Decomposing signals in components (matrix factorization problems) — scikit-learn 1.9.1 documentation",
+        "note": "Official formulation, implementation or source record supporting the stated PCA diagnostic compression method; local execution and physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://scikit-learn.org/stable/modules/ensemble.html": {
+        "title": "scikit-learn: Ensembles and random forests",
+        "note": "Official formulation, implementation or source record supporting the stated Random-forest surrogate method; local execution and physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://scikit-learn.org/stable/modules/gaussian_process.html": {
+        "title": "scikit-learn: Gaussian Processes",
+        "note": "Official formulation, implementation or source record supporting the stated Gaussian-process regression / kriging method; local execution and physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://scikit-learn.org/stable/modules/kernel_ridge.html": {
+        "title": "1.3. Kernel ridge regression — scikit-learn 1.9.1 documentation",
+        "note": "Official formulation, implementation or source record supporting the stated Kernel ridge fluid surrogate method; local execution and physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://scikit-learn.org/stable/modules/linear_model.html": {
+        "title": "scikit-learn: Linear Models",
+        "note": "Official formulation, implementation or source record supporting the stated Elastic-net fluid regression method; local execution and physical validation remain separate. Official formulation, implementation or source record supporting the stated Logistic fluid classifier method; local execution and physical validation remain separate. Official formulation, implementation or source record supporting the stated Ridge fluid regression method; local execution and physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://scikit-learn.org/stable/modules/mixture.html": {
+        "title": "2.1. Gaussian mixture models — scikit-learn 1.9.1 documentation",
+        "note": "Official formulation, implementation or source record supporting the stated Gaussian-mixture flow-state model method; local execution and physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://scikit-learn.org/stable/modules/svm.html": {
+        "title": "1.4. Support Vector Machines — scikit-learn 1.9.1 documentation",
+        "note": "Official formulation, implementation or source record supporting the stated Support-vector fluid classifier method; local execution and physical validation remain separate. Official formulation, implementation or source record supporting the stated Support-vector fluid regression method; local execution and physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://scikit-optimize.readthedocs.io/en/latest/auto_examples/bayesian-optimization.html": {
+        "title": "Bayesian optimization with skopt",
+        "note": "Official worked example of GP-based acquisition and sequential expensive black-box queries; not a demonstrated fluid controller.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://sparta.github.io/": {
+        "title": "SPARTA Direct Simulation Monte Carlo (DSMC) Simulator — SPARTA",
+        "note": "Official formulation, implementation or source record supporting the stated Direct simulation Monte Carlo method; local execution and physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://su2code.github.io/docs_v7/Setup-Guide-Shape-Optimization/": {
+        "title": "SU2: Shape Optimization with the Discrete Adjoint",
+        "note": "Official guide describes adjoint shape sensitivities and optimization; the page labels setup recommendations as draft, not validated engineering settings.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://su2code.github.io/docs_v7/Theory/": {
+        "title": "Governing Equations in SU2",
+        "note": "Official formulation, implementation or source record supporting the stated Compressible Navier-Stokes method; local execution and physical validation remain separate. Official formulation, implementation or source record supporting the stated Reynolds-averaged Navier-Stokes method; local execution and physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://tmbwg.github.io/turbmodels/spalart.html": {
+        "title": "The Spalart-Allmaras Turbulence Model",
+        "note": "Official formulation, implementation or source record supporting the stated Spalart-Allmaras turbulence model method; local execution and physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://tmbwg.github.io/turbmodels/sst.html": {
+        "title": "The Menter Shear Stress Transport Turbulence Model",
+        "note": "Official formulation, implementation or source record supporting the stated k-omega SST turbulence model method; local execution and physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/abs/dynamic-mode-decomposition-of-numerical-and-experimental-data/AA4C763B525515AD4521A6CC5E10DBD4": {
+        "title": "Dynamic mode decomposition of numerical and experimental data",
+        "note": "Primary method or official architecture record for Dynamic mode decomposition; source scope does not establish local fluid-task execution, a compatible checkpoint or universal flow applicability.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://www.clawpack.org/riemann_book/html/Burgers.html": {
+        "title": "Clawpack: Burgers' equation",
+        "note": "Official formulation, implementation or source record supporting the stated Viscous Burgers flow method; local execution and physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://www.clawpack.org/riemann_book/html/Euler.html": {
+        "title": "Clawpack: The Euler equations of gas dynamics",
+        "note": "Official formulation, implementation or source record supporting the stated Compressible Euler flow method; local execution and physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://www.clawpack.org/riemann_book/html/FV_compare.html": {
+        "title": "Clawpack: Comparison of full finite volume discretizations using approximate Riemann solvers",
+        "note": "Official formulation, implementation or source record supporting the stated Finite-volume CFD method; local execution and physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://www.clawpack.org/riemann_book/html/Shallow_water.html": {
+        "title": "Clawpack: The shallow water equations",
+        "note": "Official formulation, implementation or source record supporting the stated Shallow-water flow method; local execution and physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://www.do-mpc.com/en/latest/": {
+        "title": "Model predictive control python toolbox — do-mpc 5.1.2 documentation",
+        "note": "Official formulation, implementation or source record supporting the stated Model predictive fluid control method; local execution and physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://www.global-sci.com/cicp/article/view/6911": {
+        "title": "Extended Physics-Informed Neural Networks (XPINNs): A Generalized Space-Time Domain Decomposition Based Deep Learning Framework for Nonlinear Partial Differential Equations",
+        "note": "Primary method or official architecture record for XPINN / domain-decomposed PINN; source scope does not establish local fluid-task execution, a compatible checkpoint or universal flow applicability.",
+        "access_mode": "primary_record_retrieved"
+      },
+      "https://www.sciencedirect.com/science/article/pii/S0021999115007524": {
+        "title": "A paradigm for data-driven predictive modeling using field inversion and machine learning",
+        "note": "Publisher-indexed primary abstract identifies the field-inversion/ML closure-modeling paradigm. Direct page retrieval failed during this audit; full text and implementation were not checked.",
+        "access_mode": "publisher_indexed_record_only"
+      },
+      "https://xgboost.readthedocs.io/en/stable/": {
+        "title": "XGBoost Documentation — xgboost 3.4.2 documentation",
+        "note": "Official formulation, implementation or source record supporting the stated Gradient-boosted surrogate method; local execution and physical validation remain separate.",
+        "access_mode": "primary_record_retrieved"
+      }
+    }
+  },
+  "sources": [
+    {
+      "title": "Machine Learning for Fluid Mechanics — Brunton et al.",
+      "url": "https://arxiv.org/abs/1905.11075",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Classification and method identity; no local replication or readiness promotion."
+    },
+    {
+      "title": "Neural operators — author documentation",
+      "url": "https://neuraloperator.github.io/dev/theory_guide/neural_operators.html",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Classification and method identity; no local replication or readiness promotion."
+    },
+    {
+      "title": "Physics-informed neural networks — Raissi et al.",
+      "url": "https://arxiv.org/abs/1711.10561",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Classification and method identity; no local replication or readiness promotion."
+    }
+  ],
+  "research": [],
+  "resources": [
+    {
+      "title": "Machine Learning for Fluid Mechanics — Brunton et al.",
+      "href": "https://arxiv.org/abs/1905.11075",
+      "description": "Classification and method identity; no local replication or readiness promotion.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Neural operators — author documentation",
+      "href": "https://neuraloperator.github.io/dev/theory_guide/neural_operators.html",
+      "description": "Classification and method identity; no local replication or readiness promotion.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Physics-informed neural networks — Raissi et al.",
+      "href": "https://arxiv.org/abs/1711.10561",
+      "description": "Classification and method identity; no local replication or readiness promotion.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Learning nonlinear operators via DeepONet based on the universal approximation theorem of operators",
+      "href": "https://www.nature.com/articles/s42256-021-00302-5",
+      "description": "Branch/trunk operator architecture; approximation results and empirical task scope.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "A paradigm for data-driven predictive modeling using field inversion and machine learning",
+      "href": "https://www.sciencedirect.com/science/article/pii/S0021999115007524",
+      "description": "Model-consistent field inversion followed by regression of corrections; publisher metadata inspected.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Fourier Neural Operator for Parametric Partial Differential Equations",
+      "href": "https://arxiv.org/abs/2010.08895",
+      "description": "Spectral-kernel neural operator for parametric function-to-function maps.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Physics-informed neural networks: A deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations",
+      "href": "https://www.sciencedirect.com/science/article/pii/S0021999118307125",
+      "description": "Residual-based forward/inverse neural PDE fitting; original method identity, not a guarantee of solver accuracy.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Poseidon: Efficient Foundation Models for PDEs",
+      "href": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/84e1b1ec17bb11c57234e96433022a9a-Abstract-Conference.html",
+      "description": "Multiscale operator transformer, fluid pretraining and downstream PDE transfer.",
+      "kind": "Research paper or official method documentation"
+    }
+  ],
+  "config": {},
+  "use_cases": [
+    {
+      "name": "Aerodynamics & geometry",
+      "question": "How can a change in shape affect pressure, wall shear, and flow fields?",
+      "scope": "Geometry-aware methods are candidates for a configured dataset and operating regime. Held-out shapes, boundary conditions, surface/volume outputs and load integration must be assessed separately.",
+      "checks": [
+        "Hold out complete geometries and operating conditions.",
+        "Check surface pressure, wall shear and integrated forces against a compatible CFD reference."
+      ],
+      "entries": [
+        {
+          "id": "domino",
+          "role": "Surface/volume field surrogate",
+          "fit": "Geometry-local multiscale operator for external aerodynamics.",
+          "limit": "No local task adapter; each release has its own geometry sampling and output-head contract."
+        },
+        {
+          "id": "gino",
+          "role": "Geometry-aware operator candidate",
+          "fit": "Map irregular geometry through graph transforms to latent field operators.",
+          "limit": "Geometry encoding and the field decoder must match the target mesh and query locations."
+        },
+        {
+          "id": "geo-fno",
+          "role": "Geometry mapping candidate",
+          "fit": "Transform irregular domains to a spectral computational representation.",
+          "limit": "Degenerate deformations or changed topology can invalidate the learned mapping."
+        },
+        {
+          "id": "figconvnet",
+          "role": "Geometry-to-field candidate",
+          "fit": "Use factorized 3D representations for field or scalar engineering predictions.",
+          "limit": "Arbitrary aircraft or vehicle geometry generalization is not established by the architecture."
+        },
+        {
+          "id": "geotransolver",
+          "role": "Geometry-aware attention candidate",
+          "fit": "Explore geometry-conditioned physical-state attention.",
+          "limit": "Requires a compatible task adapter and validation on withheld shapes."
+        },
+        {
+          "id": "transolver",
+          "role": "Untrained architecture check",
+          "fit": "Physical-state attention is a candidate for irregular field prediction.",
+          "limit": "The local forward/backward check does not supply a trained aerodynamic predictor."
+        }
+      ]
+    },
+    {
+      "name": "Porous media & transport",
+      "question": "How does permeability determine pressure and flux?",
+      "scope": "Darcy-flow surrogates must declare spatial dimension, permeability parameterization, interface conditions, forcing and pressure/flux outputs. Validate generalization across held-out geometries and coefficient fields.",
+      "checks": [
+        "Hold out full permeability fields or layer-parameter cases.",
+        "Measure flux and interface continuity as well as pressure-field error."
+      ],
+      "entries": [
+        {
+          "id": "fno",
+          "role": "Native 2D synthetic adapter",
+          "fit": "Predict pressure from heterogeneous coefficient fields on a 16×16 grid.",
+          "limit": "Local evidence covers the declared supervised Darcy task with a hard zero-boundary mask, not a general flow checkpoint."
+        },
+        {
+          "id": "pino",
+          "role": "Physics-informed operator candidate",
+          "fit": "Add compatible PDE losses to a configured operator-learning task.",
+          "limit": "The native local Darcy FNO uses supervised loss; it is not a demonstrated PINO adapter."
+        },
+        {
+          "id": "deeponet",
+          "role": "Branch/trunk operator candidate",
+          "fit": "Encode coefficient samples and evaluate pressure at declared query coordinates.",
+          "limit": "Sensors, geometry and boundary conditions require a task-specific implementation."
+        },
+        {
+          "id": "transolver",
+          "role": "Untrained architecture check",
+          "fit": "Consider physical-state attention for a compatible Darcy field dataset.",
+          "limit": "Architecture execution alone establishes no pressure or flux accuracy."
+        }
+      ]
+    },
+    {
+      "name": "Vortices & turbulence",
+      "question": "Which structures and transfers must a flow model preserve?",
+      "scope": "Distinguish smooth decaying vortex benchmarks from turbulent forecasting. Assess conservation, energy spectra, long-horizon stability and a-posteriori closure performance under held-out conditions.",
+      "checks": [
+        "Separate smooth-vortex benchmarks from turbulent flow validation.",
+        "Measure energy, divergence, spectra or stresses as appropriate; test coupled or autoregressive stability."
+      ],
+      "entries": [
+        {
+          "id": "pinn",
+          "role": "Native smooth-vortex adapter",
+          "fit": "Fit u, v and p for the fixed-viscosity periodic Taylor–Green problem.",
+          "limit": "The 120-step local study is not a converged turbulence solver or a model of unseen initial conditions."
+        },
+        {
+          "id": "meshgraphnet",
+          "role": "Mesh-rollout candidate",
+          "fit": "Predict mesh-node state updates using graph message passing.",
+          "limit": "The local probe reports missing compatible torch-scatter support; no runnable local predictor is supplied."
+        },
+        {
+          "id": "cnn-les",
+          "role": "Learned LES-closure candidate",
+          "fit": "Represent spatial subgrid terms in a specified filtered host solver.",
+          "limit": "Offline errors do not establish stable coupled LES; changing filter or grid changes the target."
+        },
+        {
+          "id": "tbnn",
+          "role": "Reynolds-stress closure candidate",
+          "fit": "Build tensor invariance into anisotropy regression.",
+          "limit": "Invariance alone does not ensure realizability or coupled-solver stability."
+        }
+      ]
+    },
+    {
+      "name": "Inference & control",
+      "question": "What can sparse observations identify, and how should actions be chosen?",
+      "scope": "Parameter inference, state estimation and closed-loop control are distinct tasks. A viscosity fit does not establish calibrated uncertainty or a deployable flow controller.",
+      "checks": [
+        "Evaluate identifiability and withheld observations for inverse problems.",
+        "Validate entire held-out closed-loop trajectories, constraints and actuation costs for control."
+      ],
+      "entries": [
+        {
+          "id": "ppo-control",
+          "role": "Policy-learning candidate",
+          "fit": "Learn actions for a defined flow-control environment and reward.",
+          "limit": "No local flow adapter is established; reward exploitation and simulator mismatch require testing."
+        },
+        {
+          "id": "sac-control",
+          "role": "Continuous-control candidate",
+          "fit": "Explore entropy-regularized actor–critic learning for continuous actuation.",
+          "limit": "A general RL algorithm has no demonstrated fluid competence without a validated task and environment."
+        }
+      ]
+    },
+    {
+      "id": "operator-transfer",
+      "name": "Pretrained solution-operator adaptation",
+      "question": "Can a pretrained PDE operator transfer to a new flow family?",
+      "scope": "Fluid initial-condition and regime holdouts.",
+      "checks": [
+        "Match discretization and field units.",
+        "Hold out complete flow conditions.",
+        "Compare refined numerical solutions and adaptation budgets."
+      ],
+      "limitation": "Fine-tuning and resolution transfer must be reported separately.",
+      "entries": [
+        {
+          "id": "poseidon",
+          "role": "Pretrained PDE solution-operator transfer",
+          "fit": "Initial/conditioning fields, task parameters and requested evaluation times.",
+          "limit": "Pretraining on fluid equations is not universal solver accuracy or guaranteed extrapolation."
+        },
+        {
+          "id": "fno",
+          "role": "Fourier neural-operator baseline",
+          "fit": "Fit the operator on matched field discretizations and independent initial-condition splits.",
+          "limit": "A learned operator baseline needs task-specific training and rollout validation."
+        }
+      ]
+    }
+  ],
+  "context": {
+    "lpm": "Flow fields, geometries, transport and inverse problems with explicit reference conditions."
+  },
+  "studio_path": "A-Physics/Fluid/studio/index.html",
+  "studio_sha256": "eab0ad470a0467829d5f8feee89b5d33540ef5af7b2e0ca67034c31c064cce24"
+}

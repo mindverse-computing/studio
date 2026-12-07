@@ -1,0 +1,232 @@
+{
+  "reference_reviews": {},
+  "sources": [
+    {
+      "title": "Portfolio optimization — Boyd et al.",
+      "url": "https://www.cvxgrp.org/cvx_short_course/docs/applications/notebooks/portfolio_optimization.html",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Classification and method identity; no local replication or readiness promotion."
+    },
+    {
+      "title": "Statistical and machine learning methods — scikit-learn",
+      "url": "https://scikit-learn.org/stable/supervised_learning.html",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Classification and method identity; no local replication or readiness promotion."
+    }
+  ],
+  "research": [
+    {
+      "id": "risk",
+      "title": "Risk Models",
+      "publisher": "PyPortfolioOpt project",
+      "url": "https://pyportfolioopt.readthedocs.io/en/latest/RiskModels.html",
+      "supports": "Documents sample, exponentially weighted and shrinkage covariance estimators used in allocation research.",
+      "limitation": "Covariance is estimated; inputs, annualization and positive-semidefinite checks remain part of the experiment.",
+      "reviewed": "2026-12-04",
+      "status": "primary_page_reviewed",
+      "method": "Primary landing page/documentation read via web research; not full-paper replication or a release audit."
+    },
+    {
+      "id": "cvx",
+      "title": "Optimization-based policies",
+      "publisher": "Cvxportfolio project",
+      "url": "https://www.cvxportfolio.com/en/stable/optimization_policies.html",
+      "supports": "Documents objectives, constraints and single/multi-period allocation policies.",
+      "limitation": "API documentation does not qualify the local optimizer, liability adapter or expected return forecast.",
+      "reviewed": "2026-12-04",
+      "status": "primary_page_reviewed",
+      "method": "Primary landing page/documentation read via web research; not full-paper replication or a release audit."
+    },
+    {
+      "id": "costs",
+      "title": "Cost models",
+      "publisher": "Cvxportfolio project",
+      "url": "https://www.cvxportfolio.com/en/stable/costs.html",
+      "supports": "Distinguishes transaction costs and holding costs, including their simulation and objective roles.",
+      "limitation": "Example stock-market defaults cannot be assumed to fit a different instrument, venue or historical period.",
+      "reviewed": "2026-12-04",
+      "status": "primary_page_reviewed",
+      "method": "Primary landing page/documentation read via web research; not full-paper replication or a release audit."
+    }
+  ],
+  "resources": [
+    {
+      "title": "Portfolio optimization — Boyd et al.",
+      "href": "https://www.cvxgrp.org/cvx_short_course/docs/applications/notebooks/portfolio_optimization.html",
+      "description": "Classification and method identity; no local replication or readiness promotion.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Statistical and machine learning methods — scikit-learn",
+      "href": "https://scikit-learn.org/stable/supervised_learning.html",
+      "description": "Classification and method identity; no local replication or readiness promotion.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Building Diversified Portfolios that Outperform Out-of-Sample",
+      "href": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2708678",
+      "description": "Hierarchical clustering and recursive risk-based portfolio allocation; out-of-sample setup and constraints matter.",
+      "kind": "Research paper or official method documentation"
+    }
+  ],
+  "config": {},
+  "use_cases": [
+    {
+      "name": "Make the control investable",
+      "question": "Do active decisions improve on controls under common accounting?",
+      "scope": "Total-return proxies, initial holdings/cash, rebalance dates and fee units.",
+      "checks": [
+        "Reconcile split-entry funding, drift, costs and ending wealth; compare periodic equal weight to buy-and-hold explicitly."
+      ],
+      "entries": [
+        {
+          "id": "equal-weight",
+          "role": "unspecified_method",
+          "fit": "One-sixth in each risky asset, rebalance every twenty days; pay entry and rebalance costs.",
+          "limit": "The local universe is seven synthetic proxies, long-only and unleveraged. Market data, liabilities, impact and deep RL are separate extensions."
+        }
+      ]
+    },
+    {
+      "name": "Covariance is an estimated input",
+      "question": "How sensitive is allocation to the risk estimator?",
+      "scope": "Training-only aligned returns, sample length and annualization convention.",
+      "checks": [
+        "Compare sample/shrinkage estimates; verify positive semidefiniteness; report weights, concentration and held-out risk."
+      ],
+      "entries": [
+        {
+          "id": "ledoit-wolf",
+          "role": "unspecified_method",
+          "fit": "Analytical covariance shrinkage; local optimizer uses a stabilized sample covariance, not this estimator.",
+          "limit": "The local universe is seven synthetic proxies, long-only and unleveraged. Market data, liabilities, impact and deep RL are separate extensions."
+        },
+        {
+          "id": "minimum-variance",
+          "role": "unspecified_method",
+          "fit": "Training sample covariance, long-only fully funded, forty-percent bound including cash in the optimizer.",
+          "limit": "The local universe is seven synthetic proxies, long-only and unleveraged. Market data, liabilities, impact and deep RL are separate extensions."
+        },
+        {
+          "id": "inverse-volatility",
+          "role": "unspecified_method",
+          "fit": "Frozen training volatility allocation across six risky assets, with a forty-percent risky target cap.",
+          "limit": "The local universe is seven synthetic proxies, long-only and unleveraged. Market data, liabilities, impact and deep RL are separate extensions."
+        },
+        {
+          "id": "hrp",
+          "role": "unspecified_method",
+          "fit": "Hierarchical covariance clustering and recursive bisection.",
+          "limit": "The local universe is seven synthetic proxies, long-only and unleveraged. Market data, liabilities, impact and deep RL are separate extensions."
+        }
+      ]
+    },
+    {
+      "name": "Explain the risk budget",
+      "question": "Do component contributions match the intended allocation?",
+      "scope": "A declared covariance/risk measure, budgets and feasible-set constraints.",
+      "checks": [
+        "Reconcile component contributions to total risk; stress correlation and volatility; report infeasible budgets."
+      ],
+      "entries": [
+        {
+          "id": "risk-parity",
+          "role": "unspecified_method",
+          "fit": "SLSQP equalizes training variance contributions among six risky assets; cash weight zero.",
+          "limit": "The local universe is seven synthetic proxies, long-only and unleveraged. Market data, liabilities, impact and deep RL are separate extensions."
+        },
+        {
+          "id": "risk-budgeting",
+          "role": "unspecified_method",
+          "fit": "User-defined risk contribution budgets require an explicit risk measure.",
+          "limit": "The local universe is seven synthetic proxies, long-only and unleveraged. Market data, liabilities, impact and deep RL are separate extensions."
+        },
+        {
+          "id": "maximum-diversification",
+          "role": "unspecified_method",
+          "fit": "Maximize a declared diversification ratio with solver and constraint checks.",
+          "limit": "The local universe is seven synthetic proxies, long-only and unleveraged. Market data, liabilities, impact and deep RL are separate extensions."
+        }
+      ]
+    },
+    {
+      "name": "Optimize the decision after costs",
+      "question": "How much does turnover control change feasible allocations?",
+      "scope": "Current holdings, forecast/risk inputs, trade costs and hard bounds.",
+      "checks": [
+        "Track post-trade funding and constraint residuals; separate cost forecasts from realized simulation costs; compare no-trade."
+      ],
+      "entries": [
+        {
+          "id": "mean-variance",
+          "role": "unspecified_method",
+          "fit": "Frozen training means/covariance; annualized mean minus five times annualized variance.",
+          "limit": "The local universe is seven synthetic proxies, long-only and unleveraged. Market data, liabilities, impact and deep RL are separate extensions."
+        },
+        {
+          "id": "mpc",
+          "role": "unspecified_method",
+          "fit": "Multi-period scenario, cost and constraint model with receding-horizon controls.",
+          "limit": "The local universe is seven synthetic proxies, long-only and unleveraged. Market data, liabilities, impact and deep RL are separate extensions."
+        },
+        {
+          "id": "robust-optimization",
+          "role": "unspecified_method",
+          "fit": "Uncertainty sets must be specified and justified before solving.",
+          "limit": "The local universe is seven synthetic proxies, long-only and unleveraged. Market data, liabilities, impact and deep RL are separate extensions."
+        }
+      ]
+    },
+    {
+      "name": "Tail loss and liabilities",
+      "question": "What changes when the objective includes scenarios or liabilities?",
+      "scope": "Loss scenarios, confidence level, liability dates and funding/discount conventions.",
+      "checks": [
+        "Declare loss sign and horizon; test scenario adequacy, funding shortfall and held-out tail exceedances."
+      ],
+      "entries": [
+        {
+          "id": "cvar-minimization",
+          "role": "unspecified_method",
+          "fit": "HiGHS solves the training historical 95% CVaR linear program under long-only forty-percent bounds.",
+          "limit": "The local universe is seven synthetic proxies, long-only and unleveraged. Market data, liabilities, impact and deep RL are separate extensions."
+        },
+        {
+          "id": "scenario-stochastic",
+          "role": "unspecified_method",
+          "fit": "Multi-stage scenario trees and non-anticipativity constraints.",
+          "limit": "The local universe is seven synthetic proxies, long-only and unleveraged. Market data, liabilities, impact and deep RL are separate extensions."
+        }
+      ]
+    },
+    {
+      "name": "Sequential policy evidence",
+      "question": "Is the proposed policy supported by observed actions and costs?",
+      "scope": "Causal state histories, logged actions, transition and cost assumptions.",
+      "checks": [
+        "Compare frozen controls on new paths; diagnose action coverage, policy instability and parameter sensitivity before policy-value claims."
+      ],
+      "entries": [
+        {
+          "id": "ppo",
+          "role": "unspecified_method",
+          "fit": "No PPO adapter or pretrained policy supplied; not interchangeable with local tabular Q.",
+          "limit": "The local universe is seven synthetic proxies, long-only and unleveraged. Market data, liabilities, impact and deep RL are separate extensions."
+        },
+        {
+          "id": "sac",
+          "role": "unspecified_method",
+          "fit": "Continuous-action stochastic policy needs cost-aware constrained allocation and independent evaluation.",
+          "limit": "The local universe is seven synthetic proxies, long-only and unleveraged. Market data, liabilities, impact and deep RL are separate extensions."
+        }
+      ]
+    }
+  ],
+  "context": {
+    "lpm": "Risk estimation, constrained allocation, costs and sequential decisions."
+  },
+  "studio_path": "D-Finance/Portfolio/studio/index.html",
+  "studio_sha256": "02d1442281a48985c41d7e734118e1f9f198848a495baa9b71b9ce6282aba927"
+}

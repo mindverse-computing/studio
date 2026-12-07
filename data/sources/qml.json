@@ -1,0 +1,1792 @@
+{
+  "schema_version": 1,
+  "title": "Quantum Machine Learning model registry",
+  "coverage_reviewed": "2026-12-05",
+  "references_reviewed": "2026-12-05",
+  "coverage_claim": "Research methods and explicitly typed literature resources; original implementation evidence and dated Studio literature reviews remain separate.",
+  "classification_sources": [
+    {
+      "title": "Quantum neural networks and kernels — Qiskit Machine Learning",
+      "url": "https://stfc.github.io/qiskit-machine-learning/",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Classification and method identity; no local replication or readiness promotion."
+    }
+  ],
+  "models": [
+    {
+      "schema_version": 1,
+      "id": "amplitude-encoding",
+      "name": "Amplitude feature encoding",
+      "card_version": "1.0.1",
+      "family": "encoding",
+      "entry_type": "representation",
+      "summary": "Represent a vector in state amplitudes.",
+      "review_status": "draft",
+      "updated": "2026-12-04",
+      "coverage_reviewed": "2026-12-04",
+      "introduced": {
+        "value": null,
+        "precision": "unknown",
+        "kind": "unresolved",
+        "source": null,
+        "note": "No earliest-introduction claim established; current documentation/review date is separate."
+      },
+      "modalities": [
+        "classical data/quantum states/learned outputs"
+      ],
+      "tasks": [
+        "encoding"
+      ],
+      "aliases": [],
+      "input_signature": "Normalized vector and coherent preparation procedure",
+      "output_signature": "Quantum state with encoded amplitudes",
+      "fitting_kind": "finite_representation_or_physical_configuration",
+      "inference_kind": "construct_declared_problem_or_operator",
+      "application_scope": "Represent a vector in state amplitudes.",
+      "local_readiness": "literature_only",
+      "local_readiness_basis": "Primary method/official implementation record reviewed; no local execution or fitted artifact established by this catalog.",
+      "local_sources": [],
+      "references": [
+        {
+          "title": "Quantum algorithm for solving linear systems of equations",
+          "url": "https://arxiv.org/abs/0811.3171",
+          "status": "web_reviewed",
+          "accessed": "2026-12-04",
+          "supports": "Primary quantum linear-systems algorithm; output-state access, conditioning and matrix input assumptions are essential. Card-specific application: Represent a vector in state amplitudes.",
+          "review_depth": "source_identity_and_high_level_scope"
+        }
+      ],
+      "artifact": {
+        "status": "not_registered",
+        "uri": null,
+        "sha256": null,
+        "parameter_count": null,
+        "checkpoint_bytes": null,
+        "license": null
+      },
+      "mlflow": {
+        "registered_model_name": "qml-amplitude-encoding",
+        "run_id": null,
+        "model_version": null,
+        "artifact_uri": null,
+        "dataset_digest": null
+      },
+      "use_case_role": "Representation",
+      "evaluation": "Loading arbitrary classical vectors can cost linear work; full output readout is not free.\n\n- Freeze preprocessing, Gram centering, PSD handling and all training-only choices.\n- Compare classical kernels under the same split and data-access budget.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "limitation": "Loading arbitrary classical vectors can cost linear work; full output readout is not free.\n\n- Freeze preprocessing, Gram centering, PSD handling and all training-only choices.\n- Compare classical kernels under the same split and data-access budget.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "markdown_path": "markdown/amplitude-encoding.md",
+      "html_path": "html/cards/amplitude-encoding.html",
+      "source_sha256": "bf6cba5e14826a71e41d7aca10904d39c351ef05f5cbdb60139ce27a593ee953",
+      "body_markdown": "# Amplitude feature encoding\n\n## Method scope\n\nRepresent a vector in state amplitudes.\n\n## Inputs\n\nNormalized vector and coherent preparation procedure\n\n## Outputs\n\nQuantum state with encoded amplitudes\n\n## Fitting and inference\n\n{\n  \"fitting\": \"finite_representation_or_physical_configuration\",\n  \"inference\": \"construct_declared_problem_or_operator\"\n}\n\n## Evaluation and limitations\n\nLoading arbitrary classical vectors can cost linear work; full output readout is not free.\n\n- Freeze preprocessing, Gram centering, PSD handling and all training-only choices.\n- Compare classical kernels under the same split and data-access budget.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.\n\n## References and evidence\n\n[\n  {\n    \"title\": \"Quantum algorithm for solving linear systems of equations\",\n    \"url\": \"https://arxiv.org/abs/0811.3171\",\n    \"status\": \"web_reviewed\",\n    \"accessed\": \"2026-12-04\",\n    \"supports\": \"Primary quantum linear-systems algorithm; output-state access, conditioning and matrix input assumptions are essential. Card-specific application: Represent a vector in state amplitudes.\",\n    \"review_depth\": \"source_identity_and_high_level_scope\"\n  }\n]"
+    },
+    {
+      "schema_version": 1,
+      "id": "angle-encoding",
+      "name": "Angle feature encoding",
+      "card_version": "1.0.1",
+      "family": "encoding",
+      "entry_type": "representation",
+      "summary": "Map features into rotation angles with an explicit information contract.",
+      "review_status": "draft",
+      "updated": "2026-12-04",
+      "coverage_reviewed": "2026-12-04",
+      "introduced": {
+        "value": null,
+        "precision": "unknown",
+        "kind": "unresolved",
+        "source": null,
+        "note": "No earliest-introduction claim established; current documentation/review date is separate."
+      },
+      "modalities": [
+        "classical data/quantum states/learned outputs"
+      ],
+      "tasks": [
+        "encoding"
+      ],
+      "aliases": [],
+      "input_signature": "Scaled classical features and chosen rotation map",
+      "output_signature": "Parameterized feature state or circuit",
+      "fitting_kind": "finite_representation_or_physical_configuration",
+      "inference_kind": "construct_declared_problem_or_operator",
+      "application_scope": "Map features into rotation angles with an explicit information contract.",
+      "local_readiness": "literature_only",
+      "local_readiness_basis": "Primary method/official implementation record reviewed; no local execution or fitted artifact established by this catalog.",
+      "local_sources": [],
+      "references": [
+        {
+          "title": "Quantum machine learning in feature Hilbert spaces",
+          "url": "https://arxiv.org/abs/1803.07128",
+          "status": "web_reviewed",
+          "accessed": "2026-12-04",
+          "supports": "Primary feature-Hilbert-space perspective on quantum learning; representation and information-access assumptions determine the learning problem. Card-specific application: Map features into rotation angles with an explicit information contract.",
+          "review_depth": "source_identity_and_high_level_scope"
+        }
+      ],
+      "artifact": {
+        "status": "not_registered",
+        "uri": null,
+        "sha256": null,
+        "parameter_count": null,
+        "checkpoint_bytes": null,
+        "license": null
+      },
+      "mlflow": {
+        "registered_model_name": "qml-angle-encoding",
+        "run_id": null,
+        "model_version": null,
+        "artifact_uri": null,
+        "dataset_digest": null
+      },
+      "use_case_role": "Representation",
+      "evaluation": "Preprocessing, periodic aliasing and qubit count affect the representation.\n\n- Freeze preprocessing, Gram centering, PSD handling and all training-only choices.\n- Compare classical kernels under the same split and data-access budget.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "limitation": "Preprocessing, periodic aliasing and qubit count affect the representation.\n\n- Freeze preprocessing, Gram centering, PSD handling and all training-only choices.\n- Compare classical kernels under the same split and data-access budget.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "markdown_path": "markdown/angle-encoding.md",
+      "html_path": "html/cards/angle-encoding.html",
+      "source_sha256": "7aa58e4974026bc80a01929307a0b309a3ecd2ca2a3a6485d13f989a5f4239dd",
+      "body_markdown": "# Angle feature encoding\n\n## Method scope\n\nMap features into rotation angles with an explicit information contract.\n\n## Inputs\n\nScaled classical features and chosen rotation map\n\n## Outputs\n\nParameterized feature state or circuit\n\n## Fitting and inference\n\n{\n  \"fitting\": \"finite_representation_or_physical_configuration\",\n  \"inference\": \"construct_declared_problem_or_operator\"\n}\n\n## Evaluation and limitations\n\nPreprocessing, periodic aliasing and qubit count affect the representation.\n\n- Freeze preprocessing, Gram centering, PSD handling and all training-only choices.\n- Compare classical kernels under the same split and data-access budget.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.\n\n## References and evidence\n\n[\n  {\n    \"title\": \"Quantum machine learning in feature Hilbert spaces\",\n    \"url\": \"https://arxiv.org/abs/1803.07128\",\n    \"status\": \"web_reviewed\",\n    \"accessed\": \"2026-12-04\",\n    \"supports\": \"Primary feature-Hilbert-space perspective on quantum learning; representation and information-access assumptions determine the learning problem. Card-specific application: Map features into rotation angles with an explicit information contract.\",\n    \"review_depth\": \"source_identity_and_high_level_scope\"\n  }\n]"
+    },
+    {
+      "schema_version": 1,
+      "id": "autoencoder",
+      "name": "Quantum autoencoder",
+      "card_version": "1.0.0",
+      "family": "quantum-data",
+      "entry_type": "neural_architecture",
+      "summary": "Learn a compact representation of a specified state ensemble.",
+      "review_status": "draft",
+      "updated": "2026-12-04",
+      "coverage_reviewed": "2026-12-04",
+      "introduced": {
+        "value": null,
+        "precision": "unknown",
+        "kind": "unresolved",
+        "source": null,
+        "note": "No earliest-introduction claim established; current documentation/review date is separate."
+      },
+      "modalities": [
+        "classical data/quantum states/learned outputs"
+      ],
+      "tasks": [
+        "quantum-data"
+      ],
+      "aliases": [],
+      "input_signature": "Prepared training-state ensemble and compression circuit",
+      "output_signature": "Encoded subsystem and reconstruction-fidelity estimate",
+      "fitting_kind": "supervised_or_distributional_training",
+      "inference_kind": "measured_prediction_or_generation",
+      "application_scope": "Learn a compact representation of a specified state ensemble.",
+      "local_readiness": "catalogue_only",
+      "local_readiness_basis": "Primary method/official implementation record reviewed; no local execution or fitted artifact established by this catalog.",
+      "local_sources": [],
+      "references": [
+        {
+          "title": "Quantum autoencoders for efficient compression of quantum data",
+          "url": "https://arxiv.org/abs/1612.02806",
+          "status": "web_reviewed",
+          "accessed": "2026-12-04",
+          "supports": "Primary quantum autoencoder compression framework; state-ensemble and reconstruction fidelity define the target. Card-specific application: Learn a compact representation of a specified state ensemble.",
+          "review_depth": "source_identity_and_high_level_scope"
+        }
+      ],
+      "artifact": {
+        "status": "not_registered",
+        "uri": null,
+        "sha256": null,
+        "parameter_count": null,
+        "checkpoint_bytes": null,
+        "license": null
+      },
+      "mlflow": {
+        "registered_model_name": "qml-autoencoder",
+        "run_id": null,
+        "model_version": null,
+        "artifact_uri": null,
+        "dataset_digest": null
+      },
+      "use_case_role": "Neural architecture",
+      "evaluation": "A compressed subsystem is not a classical latent vector; reconstruction must be independently checked.\n\n- Hold out state families and check independent fidelity or decision risk.\n- Include preparation/copy access, pooling, measurement and reconstruction cost.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "limitation": "A compressed subsystem is not a classical latent vector; reconstruction must be independently checked.\n\n- Hold out state families and check independent fidelity or decision risk.\n- Include preparation/copy access, pooling, measurement and reconstruction cost.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "markdown_path": "markdown/autoencoder.md",
+      "html_path": "html/cards/autoencoder.html",
+      "source_sha256": "98a583803e31f1ca8d87c04a4cfe2a9a53cc65929d710851402fc2e5f3bbc4f5",
+      "body_markdown": "# Quantum autoencoder\n\n## Method scope\n\nLearn a compact representation of a specified state ensemble.\n\n## Inputs\n\nPrepared training-state ensemble and compression circuit\n\n## Outputs\n\nEncoded subsystem and reconstruction-fidelity estimate\n\n## Fitting and inference\n\n{\n  \"fitting\": \"supervised_or_distributional_training\",\n  \"inference\": \"measured_prediction_or_generation\"\n}\n\n## Evaluation and limitations\n\nA compressed subsystem is not a classical latent vector; reconstruction must be independently checked.\n\n- Hold out state families and check independent fidelity or decision risk.\n- Include preparation/copy access, pooling, measurement and reconstruction cost.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.\n\n## References and evidence\n\n[\n  {\n    \"title\": \"Quantum autoencoders for efficient compression of quantum data\",\n    \"url\": \"https://arxiv.org/abs/1612.02806\",\n    \"status\": \"web_reviewed\",\n    \"accessed\": \"2026-12-04\",\n    \"supports\": \"Primary quantum autoencoder compression framework; state-ensemble and reconstruction fidelity define the target. Card-specific application: Learn a compact representation of a specified state ensemble.\",\n    \"review_depth\": \"source_identity_and_high_level_scope\"\n  }\n]"
+    },
+    {
+      "schema_version": 1,
+      "id": "basis-encoding",
+      "name": "Computational-basis encoding",
+      "card_version": "1.0.1",
+      "family": "encoding",
+      "entry_type": "representation",
+      "summary": "Encode discrete features in a register basis.",
+      "review_status": "draft",
+      "updated": "2026-12-04",
+      "coverage_reviewed": "2026-12-04",
+      "introduced": {
+        "value": null,
+        "precision": "unknown",
+        "kind": "unresolved",
+        "source": null,
+        "note": "No earliest-introduction claim established; current documentation/review date is separate."
+      },
+      "modalities": [
+        "classical data/quantum states/learned outputs"
+      ],
+      "tasks": [
+        "encoding"
+      ],
+      "aliases": [],
+      "input_signature": "Finite binary feature string and endian convention",
+      "output_signature": "Basis state carrying the selected bits",
+      "fitting_kind": "finite_representation_or_physical_configuration",
+      "inference_kind": "construct_declared_problem_or_operator",
+      "application_scope": "Encode discrete features in a register basis.",
+      "local_readiness": "literature_only",
+      "local_readiness_basis": "Primary method/official implementation record reviewed; no local execution or fitted artifact established by this catalog.",
+      "local_sources": [],
+      "references": [
+        {
+          "title": "Quantum machine learning in feature Hilbert spaces",
+          "url": "https://arxiv.org/abs/1803.07128",
+          "status": "web_reviewed",
+          "accessed": "2026-12-04",
+          "supports": "Primary feature-Hilbert-space perspective on quantum learning; representation and information-access assumptions determine the learning problem. Card-specific application: Encode discrete features in a register basis.",
+          "review_depth": "source_identity_and_high_level_scope"
+        }
+      ],
+      "artifact": {
+        "status": "not_registered",
+        "uri": null,
+        "sha256": null,
+        "parameter_count": null,
+        "checkpoint_bytes": null,
+        "license": null
+      },
+      "mlflow": {
+        "registered_model_name": "qml-basis-encoding",
+        "run_id": null,
+        "model_version": null,
+        "artifact_uri": null,
+        "dataset_digest": null
+      },
+      "use_case_role": "Representation",
+      "evaluation": "A basis state alone does not create a useful learning advantage.\n\n- Freeze preprocessing, Gram centering, PSD handling and all training-only choices.\n- Compare classical kernels under the same split and data-access budget.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "limitation": "A basis state alone does not create a useful learning advantage.\n\n- Freeze preprocessing, Gram centering, PSD handling and all training-only choices.\n- Compare classical kernels under the same split and data-access budget.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "markdown_path": "markdown/basis-encoding.md",
+      "html_path": "html/cards/basis-encoding.html",
+      "source_sha256": "a3c47961acb0510af8f74b01080dc962cabbcc85ce205959628570df55ed63f0",
+      "body_markdown": "# Computational-basis encoding\n\n## Method scope\n\nEncode discrete features in a register basis.\n\n## Inputs\n\nFinite binary feature string and endian convention\n\n## Outputs\n\nBasis state carrying the selected bits\n\n## Fitting and inference\n\n{\n  \"fitting\": \"finite_representation_or_physical_configuration\",\n  \"inference\": \"construct_declared_problem_or_operator\"\n}\n\n## Evaluation and limitations\n\nA basis state alone does not create a useful learning advantage.\n\n- Freeze preprocessing, Gram centering, PSD handling and all training-only choices.\n- Compare classical kernels under the same split and data-access budget.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.\n\n## References and evidence\n\n[\n  {\n    \"title\": \"Quantum machine learning in feature Hilbert spaces\",\n    \"url\": \"https://arxiv.org/abs/1803.07128\",\n    \"status\": \"web_reviewed\",\n    \"accessed\": \"2026-12-04\",\n    \"supports\": \"Primary feature-Hilbert-space perspective on quantum learning; representation and information-access assumptions determine the learning problem. Card-specific application: Encode discrete features in a register basis.\",\n    \"review_depth\": \"source_identity_and_high_level_scope\"\n  }\n]"
+    },
+    {
+      "schema_version": 1,
+      "id": "bayesian-network-inference",
+      "name": "Quantum inference in a supplied Bayesian network",
+      "card_version": "1.0.0",
+      "family": "probabilistic-inference",
+      "entry_type": "algorithm",
+      "summary": "Encode the supplied joint distribution and amplify evidence before estimating a conditional query.",
+      "review_status": "draft",
+      "updated": "2026-12-04",
+      "coverage_reviewed": "2026-12-04",
+      "introduced": {
+        "value": null,
+        "precision": "unknown",
+        "kind": "unresolved",
+        "source": null,
+        "note": "No earliest-introduction claim established; current documentation/review date is separate."
+      },
+      "modalities": [
+        "classical data/quantum states/learned outputs"
+      ],
+      "tasks": [
+        "probabilistic-inference"
+      ],
+      "aliases": [],
+      "input_signature": "Given conditional probability tables, query/evidence variables and coherent joint-state preparation",
+      "output_signature": "Conditional posterior estimate, evidence success rate and convergence diagnostics",
+      "fitting_kind": "supplied_conditional_tables_not_learned",
+      "inference_kind": "evidence_conditioning_and_posterior_estimation",
+      "application_scope": "Encode the supplied joint distribution and amplify evidence before estimating a conditional query.",
+      "local_readiness": "literature_only",
+      "local_readiness_basis": "Primary method/official implementation record reviewed; no local execution or fitted artifact established by this catalog.",
+      "local_sources": [],
+      "references": [
+        {
+          "title": "Quantum Inference on Bayesian Networks",
+          "url": "https://arxiv.org/abs/1402.7359",
+          "status": "web_reviewed",
+          "accessed": "2026-12-04",
+          "supports": "Primary inference in supplied Bayesian networks using coherent q-sampling and evidence amplification; this is not learning conditional tables or fitting a QNN. Card-specific application: Encode the supplied joint distribution and amplify evidence before estimating a conditional query.",
+          "review_depth": "source_identity_and_high_level_scope"
+        }
+      ],
+      "artifact": {
+        "status": "not_registered",
+        "uri": null,
+        "sha256": null,
+        "parameter_count": null,
+        "checkpoint_bytes": null,
+        "license": null
+      },
+      "mlflow": {
+        "registered_model_name": "qml-bayesian-network-inference",
+        "run_id": null,
+        "model_version": null,
+        "artifact_uri": null,
+        "dataset_digest": null
+      },
+      "use_case_role": "Inference in a supplied probabilistic model",
+      "evaluation": "The tables are supplied, not trained; rare or impossible evidence, oracle/preparation cost and nonconverged returns limit the conclusion.\n\n- Freeze preprocessing and learned choices; for inference verify joint normalization, evidence probability and exact tiny posteriors.\n- Use held-out learning checks or independent posterior checks as appropriate, with complete preparation and measurement costs.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "limitation": "The tables are supplied, not trained; rare or impossible evidence, oracle/preparation cost and nonconverged returns limit the conclusion.\n\n- Freeze preprocessing and learned choices; for inference verify joint normalization, evidence probability and exact tiny posteriors.\n- Use held-out learning checks or independent posterior checks as appropriate, with complete preparation and measurement costs.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "markdown_path": "markdown/bayesian-network-inference.md",
+      "html_path": "html/cards/bayesian-network-inference.html",
+      "source_sha256": "6b93e1b6b23f1b14e66a9ae397612fa6a6cda823223e9c3f1093d43fabe60700",
+      "body_markdown": "# Quantum inference in a supplied Bayesian network\n\n## Method scope\n\nEncode the supplied joint distribution and amplify evidence before estimating a conditional query.\n\n## Inputs\n\nGiven conditional probability tables, query/evidence variables and coherent joint-state preparation\n\n## Outputs\n\nConditional posterior estimate, evidence success rate and convergence diagnostics\n\n## Fitting and inference\n\n{\n  \"fitting\": \"supplied_conditional_tables_not_learned\",\n  \"inference\": \"evidence_conditioning_and_posterior_estimation\"\n}\n\n## Evaluation and limitations\n\nThe tables are supplied, not trained; rare or impossible evidence, oracle/preparation cost and nonconverged returns limit the conclusion.\n\n- Freeze preprocessing and learned choices; for inference verify joint normalization, evidence probability and exact tiny posteriors.\n- Use held-out learning checks or independent posterior checks as appropriate, with complete preparation and measurement costs.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.\n\n## References and evidence\n\n[\n  {\n    \"title\": \"Quantum Inference on Bayesian Networks\",\n    \"url\": \"https://arxiv.org/abs/1402.7359\",\n    \"status\": \"web_reviewed\",\n    \"accessed\": \"2026-12-04\",\n    \"supports\": \"Primary inference in supplied Bayesian networks using coherent q-sampling and evidence amplification; this is not learning conditional tables or fitting a QNN. Card-specific application: Encode the supplied joint distribution and amplify evidence before estimating a conditional query.\",\n    \"review_depth\": \"source_identity_and_high_level_scope\"\n  }\n]"
+    },
+    {
+      "schema_version": 1,
+      "id": "born-machine",
+      "name": "Quantum circuit Born machine",
+      "card_version": "1.0.0",
+      "family": "generative",
+      "entry_type": "generative_model",
+      "summary": "Fit the Born distribution of a parameterized circuit.",
+      "review_status": "draft",
+      "updated": "2026-12-04",
+      "coverage_reviewed": "2026-12-04",
+      "introduced": {
+        "value": null,
+        "precision": "unknown",
+        "kind": "unresolved",
+        "source": null,
+        "note": "No earliest-introduction claim established; current documentation/review date is separate."
+      },
+      "modalities": [
+        "classical data/quantum states/learned outputs"
+      ],
+      "tasks": [
+        "generative"
+      ],
+      "aliases": [],
+      "input_signature": "Training samples, circuit distribution and statistical loss",
+      "output_signature": "Generated bitstrings and fitted probabilities",
+      "fitting_kind": "distributional_variational_training",
+      "inference_kind": "quantum_circuit_sampling",
+      "application_scope": "Fit the Born distribution of a parameterized circuit.",
+      "local_readiness": "catalogue_only",
+      "local_readiness_basis": "Primary method/official implementation record reviewed; no local execution or fitted artifact established by this catalog.",
+      "local_sources": [],
+      "references": [
+        {
+          "title": "Differentiable Learning of Quantum Circuit Born Machine",
+          "url": "https://arxiv.org/abs/1804.04168",
+          "status": "web_reviewed",
+          "accessed": "2026-12-04",
+          "supports": "Primary circuit-centric quantum generative modeling record; fitted Born distributions require sampling and classical controls. Card-specific application: Fit the Born distribution of a parameterized circuit.",
+          "review_depth": "source_identity_and_high_level_scope"
+        }
+      ],
+      "artifact": {
+        "status": "not_registered",
+        "uri": null,
+        "sha256": null,
+        "parameter_count": null,
+        "checkpoint_bytes": null,
+        "license": null
+      },
+      "mlflow": {
+        "registered_model_name": "qml-born-machine",
+        "run_id": null,
+        "model_version": null,
+        "artifact_uri": null,
+        "dataset_digest": null
+      },
+      "use_case_role": "Generative model",
+      "evaluation": "Finite-sample distribution quality and classical generative controls are necessary.\n\n- Check normalization, distributional metrics, mode coverage and held-out targets.\n- Use strong classical generators and include all discriminator/teacher/sampling calls.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "limitation": "Finite-sample distribution quality and classical generative controls are necessary.\n\n- Check normalization, distributional metrics, mode coverage and held-out targets.\n- Use strong classical generators and include all discriminator/teacher/sampling calls.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "markdown_path": "markdown/born-machine.md",
+      "html_path": "html/cards/born-machine.html",
+      "source_sha256": "436aed5b1c0e6d64adb9abf3e40735b9639bdda588fe6957e502b8cad8adae86",
+      "body_markdown": "# Quantum circuit Born machine\n\n## Method scope\n\nFit the Born distribution of a parameterized circuit.\n\n## Inputs\n\nTraining samples, circuit distribution and statistical loss\n\n## Outputs\n\nGenerated bitstrings and fitted probabilities\n\n## Fitting and inference\n\n{\n  \"fitting\": \"distributional_variational_training\",\n  \"inference\": \"quantum_circuit_sampling\"\n}\n\n## Evaluation and limitations\n\nFinite-sample distribution quality and classical generative controls are necessary.\n\n- Check normalization, distributional metrics, mode coverage and held-out targets.\n- Use strong classical generators and include all discriminator/teacher/sampling calls.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.\n\n## References and evidence\n\n[\n  {\n    \"title\": \"Differentiable Learning of Quantum Circuit Born Machine\",\n    \"url\": \"https://arxiv.org/abs/1804.04168\",\n    \"status\": \"web_reviewed\",\n    \"accessed\": \"2026-12-04\",\n    \"supports\": \"Primary circuit-centric quantum generative modeling record; fitted Born distributions require sampling and classical controls. Card-specific application: Fit the Born distribution of a parameterized circuit.\",\n    \"review_depth\": \"source_identity_and_high_level_scope\"\n  }\n]"
+    },
+    {
+      "schema_version": 1,
+      "id": "classical-shadows",
+      "name": "Shadow-based observable learning",
+      "card_version": "1.0.0",
+      "family": "quantum-data",
+      "entry_type": "estimator",
+      "summary": "Use measurement-efficient summaries for specified downstream targets.",
+      "review_status": "draft",
+      "updated": "2026-12-04",
+      "coverage_reviewed": "2026-12-04",
+      "introduced": {
+        "value": null,
+        "precision": "unknown",
+        "kind": "unresolved",
+        "source": null,
+        "note": "No earliest-introduction claim established; current documentation/review date is separate."
+      },
+      "modalities": [
+        "classical data/quantum states/learned outputs"
+      ],
+      "tasks": [
+        "quantum-data"
+      ],
+      "aliases": [],
+      "input_signature": "Randomized quantum measurements and fixed observable targets",
+      "output_signature": "Classical shadow features and estimated observables",
+      "fitting_kind": "statistical_estimation_or_diagnostic_configuration",
+      "inference_kind": "measured_estimation_or_analysis",
+      "application_scope": "Use measurement-efficient summaries for specified downstream targets.",
+      "local_readiness": "literature_only",
+      "local_readiness_basis": "Primary method/official implementation record reviewed; no local execution or fitted artifact established by this catalog.",
+      "local_sources": [],
+      "references": [
+        {
+          "title": "Predicting Many Properties of a Quantum System from Very Few Measurements",
+          "url": "https://arxiv.org/abs/2002.08953",
+          "status": "web_reviewed",
+          "accessed": "2026-12-04",
+          "supports": "Primary randomized-measurement classical-shadow framework; prediction guarantees depend on observables and measurement ensembles. Card-specific application: Use measurement-efficient summaries for specified downstream targets.",
+          "review_depth": "source_identity_and_high_level_scope"
+        }
+      ],
+      "artifact": {
+        "status": "not_registered",
+        "uri": null,
+        "sha256": null,
+        "parameter_count": null,
+        "checkpoint_bytes": null,
+        "license": null
+      },
+      "mlflow": {
+        "registered_model_name": "qml-classical-shadows",
+        "run_id": null,
+        "model_version": null,
+        "artifact_uri": null,
+        "dataset_digest": null
+      },
+      "use_case_role": "Estimator",
+      "evaluation": "Sample requirements depend on measurement and target classes; arbitrary state reconstruction is not implied.\n\n- Hold out state families and check independent fidelity or decision risk.\n- Include preparation/copy access, pooling, measurement and reconstruction cost.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "limitation": "Sample requirements depend on measurement and target classes; arbitrary state reconstruction is not implied.\n\n- Hold out state families and check independent fidelity or decision risk.\n- Include preparation/copy access, pooling, measurement and reconstruction cost.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "markdown_path": "markdown/classical-shadows.md",
+      "html_path": "html/cards/classical-shadows.html",
+      "source_sha256": "5fa615f9c6cb5fba22f82ae8f48dd53718bc3113b380811feff42883aa4d7442",
+      "body_markdown": "# Shadow-based observable learning\n\n## Method scope\n\nUse measurement-efficient summaries for specified downstream targets.\n\n## Inputs\n\nRandomized quantum measurements and fixed observable targets\n\n## Outputs\n\nClassical shadow features and estimated observables\n\n## Fitting and inference\n\n{\n  \"fitting\": \"statistical_estimation_or_diagnostic_configuration\",\n  \"inference\": \"measured_estimation_or_analysis\"\n}\n\n## Evaluation and limitations\n\nSample requirements depend on measurement and target classes; arbitrary state reconstruction is not implied.\n\n- Hold out state families and check independent fidelity or decision risk.\n- Include preparation/copy access, pooling, measurement and reconstruction cost.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.\n\n## References and evidence\n\n[\n  {\n    \"title\": \"Predicting Many Properties of a Quantum System from Very Few Measurements\",\n    \"url\": \"https://arxiv.org/abs/2002.08953\",\n    \"status\": \"web_reviewed\",\n    \"accessed\": \"2026-12-04\",\n    \"supports\": \"Primary randomized-measurement classical-shadow framework; prediction guarantees depend on observables and measurement ensembles. Card-specific application: Use measurement-efficient summaries for specified downstream targets.\",\n    \"review_depth\": \"source_identity_and_high_level_scope\"\n  }\n]"
+    },
+    {
+      "schema_version": 1,
+      "id": "data-reupload",
+      "name": "Data re-uploading classifier",
+      "card_version": "1.0.0",
+      "family": "variational",
+      "entry_type": "neural_architecture",
+      "summary": "Alternate data-dependent and trainable single/multiqubit operations.",
+      "review_status": "draft",
+      "updated": "2026-12-04",
+      "coverage_reviewed": "2026-12-04",
+      "introduced": {
+        "value": null,
+        "precision": "unknown",
+        "kind": "unresolved",
+        "source": null,
+        "note": "No earliest-introduction claim established; current documentation/review date is separate."
+      },
+      "modalities": [
+        "classical data/quantum states/learned outputs"
+      ],
+      "tasks": [
+        "variational"
+      ],
+      "aliases": [],
+      "input_signature": "Repeated feature encodings, trainable rotations and labels",
+      "output_signature": "Fitted measured classification scores",
+      "fitting_kind": "supervised_or_distributional_training",
+      "inference_kind": "measured_prediction_or_generation",
+      "application_scope": "Alternate data-dependent and trainable single/multiqubit operations.",
+      "local_readiness": "catalogue_only",
+      "local_readiness_basis": "Primary method/official implementation record reviewed; no local execution or fitted artifact established by this catalog.",
+      "local_sources": [],
+      "references": [
+        {
+          "title": "Data re-uploading for a universal quantum classifier",
+          "url": "https://arxiv.org/abs/1907.02085",
+          "status": "web_reviewed",
+          "accessed": "2026-12-04",
+          "supports": "Primary data re-uploading classifier record; encoding repetitions and trainable rotations determine expressive capacity. Card-specific application: Alternate data-dependent and trainable single/multiqubit operations.",
+          "review_depth": "source_identity_and_high_level_scope"
+        }
+      ],
+      "artifact": {
+        "status": "not_registered",
+        "uri": null,
+        "sha256": null,
+        "parameter_count": null,
+        "checkpoint_bytes": null,
+        "license": null
+      },
+      "mlflow": {
+        "registered_model_name": "qml-data-reupload",
+        "run_id": null,
+        "model_version": null,
+        "artifact_uri": null,
+        "dataset_digest": null
+      },
+      "use_case_role": "Neural architecture",
+      "evaluation": "Capacity, regularization, shots and held-out data determine performance.\n\n- Check gradient chain rules, observable ranges, outcome aggregation and label controls.\n- Report quantum/classical parameters, circuit calls and held-out uncertainty.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "limitation": "Capacity, regularization, shots and held-out data determine performance.\n\n- Check gradient chain rules, observable ranges, outcome aggregation and label controls.\n- Report quantum/classical parameters, circuit calls and held-out uncertainty.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "markdown_path": "markdown/data-reupload.md",
+      "html_path": "html/cards/data-reupload.html",
+      "source_sha256": "cbe013a13bdb9339872edca182ffe08a5d0bbeef7785ff9b5c6d091d2e57cd28",
+      "body_markdown": "# Data re-uploading classifier\n\n## Method scope\n\nAlternate data-dependent and trainable single/multiqubit operations.\n\n## Inputs\n\nRepeated feature encodings, trainable rotations and labels\n\n## Outputs\n\nFitted measured classification scores\n\n## Fitting and inference\n\n{\n  \"fitting\": \"supervised_or_distributional_training\",\n  \"inference\": \"measured_prediction_or_generation\"\n}\n\n## Evaluation and limitations\n\nCapacity, regularization, shots and held-out data determine performance.\n\n- Check gradient chain rules, observable ranges, outcome aggregation and label controls.\n- Report quantum/classical parameters, circuit calls and held-out uncertainty.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.\n\n## References and evidence\n\n[\n  {\n    \"title\": \"Data re-uploading for a universal quantum classifier\",\n    \"url\": \"https://arxiv.org/abs/1907.02085\",\n    \"status\": \"web_reviewed\",\n    \"accessed\": \"2026-12-04\",\n    \"supports\": \"Primary data re-uploading classifier record; encoding repetitions and trainable rotations determine expressive capacity. Card-specific application: Alternate data-dependent and trainable single/multiqubit operations.\",\n    \"review_depth\": \"source_identity_and_high_level_scope\"\n  }\n]"
+    },
+    {
+      "schema_version": 1,
+      "id": "estimator-qnn",
+      "name": "Expectation-value QNN",
+      "card_version": "1.0.1",
+      "family": "variational",
+      "entry_type": "neural_architecture",
+      "summary": "Construct a differentiable expectation-based predictor.",
+      "review_status": "draft",
+      "updated": "2026-12-04",
+      "coverage_reviewed": "2026-12-04",
+      "introduced": {
+        "value": null,
+        "precision": "unknown",
+        "kind": "unresolved",
+        "source": null,
+        "note": "No earliest-introduction claim established; current documentation/review date is separate."
+      },
+      "modalities": [
+        "classical data/quantum states/learned outputs"
+      ],
+      "tasks": [
+        "variational"
+      ],
+      "aliases": [],
+      "input_signature": "Feature circuit, trainable parameters and observables",
+      "output_signature": "Measured expectation outputs",
+      "fitting_kind": "parameterized_architecture_not_fitted_here",
+      "inference_kind": "measured_expectation_outputs",
+      "application_scope": "Construct a differentiable expectation-based predictor.",
+      "local_readiness": "catalogue_only",
+      "local_readiness_basis": "Primary method/official implementation record reviewed; no local execution or fitted artifact established by this catalog.",
+      "local_sources": [],
+      "references": [
+        {
+          "title": "Qiskit Machine Learning 0.9.1",
+          "url": "https://stfc.github.io/qiskit-machine-learning/",
+          "status": "web_reviewed",
+          "accessed": "2026-12-04",
+          "supports": "Official quantum-kernel and neural-network software documentation; interfaces do not establish generalization or quantum advantage. Card-specific application: Construct a differentiable expectation-based predictor.",
+          "review_depth": "source_identity_and_high_level_scope"
+        }
+      ],
+      "artifact": {
+        "status": "not_registered",
+        "uri": null,
+        "sha256": null,
+        "parameter_count": null,
+        "checkpoint_bytes": null,
+        "license": null
+      },
+      "mlflow": {
+        "registered_model_name": "qml-estimator-qnn",
+        "run_id": null,
+        "model_version": null,
+        "artifact_uri": null,
+        "dataset_digest": null
+      },
+      "use_case_role": "Neural architecture",
+      "evaluation": "Observable range and shot resolution constrain output interpretation.\n\n- Check gradient chain rules, observable ranges, outcome aggregation and label controls.\n- Report quantum/classical parameters, circuit calls and held-out uncertainty.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "limitation": "Observable range and shot resolution constrain output interpretation.\n\n- Check gradient chain rules, observable ranges, outcome aggregation and label controls.\n- Report quantum/classical parameters, circuit calls and held-out uncertainty.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "markdown_path": "markdown/estimator-qnn.md",
+      "html_path": "html/cards/estimator-qnn.html",
+      "source_sha256": "2e6ec14d68c7720fbd52b5cee9a5766853665cf54e34ad940099e45528ade60f",
+      "body_markdown": "# Expectation-value QNN\n\n## Method scope\n\nConstruct a differentiable expectation-based predictor.\n\n## Inputs\n\nFeature circuit, trainable parameters and observables\n\n## Outputs\n\nMeasured expectation outputs\n\n## Fitting and inference\n\n{\n  \"fitting\": \"parameterized_architecture_not_fitted_here\",\n  \"inference\": \"measured_expectation_outputs\"\n}\n\n## Evaluation and limitations\n\nObservable range and shot resolution constrain output interpretation.\n\n- Check gradient chain rules, observable ranges, outcome aggregation and label controls.\n- Report quantum/classical parameters, circuit calls and held-out uncertainty.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.\n\n## References and evidence\n\n[\n  {\n    \"title\": \"Qiskit Machine Learning 0.9.1\",\n    \"url\": \"https://stfc.github.io/qiskit-machine-learning/\",\n    \"status\": \"web_reviewed\",\n    \"accessed\": \"2026-12-04\",\n    \"supports\": \"Official quantum-kernel and neural-network software documentation; interfaces do not establish generalization or quantum advantage. Card-specific application: Construct a differentiable expectation-based predictor.\",\n    \"review_depth\": \"source_identity_and_high_level_scope\"\n  }\n]"
+    },
+    {
+      "schema_version": 1,
+      "id": "fidelity-kernel",
+      "name": "Fidelity quantum kernel",
+      "card_version": "1.0.1",
+      "family": "kernels",
+      "entry_type": "kernel_method",
+      "summary": "Use prepared-state overlap as a learning kernel.",
+      "review_status": "draft",
+      "updated": "2026-12-04",
+      "coverage_reviewed": "2026-12-04",
+      "introduced": {
+        "value": null,
+        "precision": "unknown",
+        "kind": "unresolved",
+        "source": null,
+        "note": "No earliest-introduction claim established; current documentation/review date is separate."
+      },
+      "modalities": [
+        "classical data/quantum states/learned outputs"
+      ],
+      "tasks": [
+        "kernels"
+      ],
+      "aliases": [],
+      "input_signature": "Feature-map circuits for x and x prime",
+      "output_signature": "Estimated squared state overlap K(x,x prime)",
+      "fitting_kind": "fixed_feature_map_configuration",
+      "inference_kind": "measured_state_overlap",
+      "application_scope": "Use prepared-state overlap as a learning kernel.",
+      "local_readiness": "literature_only",
+      "local_readiness_basis": "Primary method/official implementation record reviewed; no local execution or fitted artifact established by this catalog.",
+      "local_sources": [],
+      "references": [
+        {
+          "title": "Supervised learning with quantum enhanced feature spaces",
+          "url": "https://arxiv.org/abs/1804.11326",
+          "status": "web_reviewed",
+          "accessed": "2026-12-04",
+          "supports": "Primary supervised learning with quantum-enhanced feature spaces record; dataset-specific experiments do not establish universal advantage. Card-specific application: Use prepared-state overlap as a learning kernel.",
+          "review_depth": "source_identity_and_high_level_scope"
+        },
+        {
+          "title": "Supervised learning with quantum-enhanced feature spaces",
+          "url": "https://www.nature.com/articles/s41586-019-0980-2",
+          "publication_type": "peer_reviewed",
+          "year": 2019,
+          "venue": "Nature",
+          "authors": "Havlíček et al.",
+          "supports": "Quantum feature maps and kernel-based supervised classification; not a general advantage claim.",
+          "review_basis": "Primary publisher/author abstract or official model documentation inspected; no local replication.",
+          "accessed": "2026-12-06",
+          "review_origin": "Studio primary-literature review",
+          "status": "web_reviewed"
+        }
+      ],
+      "artifact": {
+        "status": "not_registered",
+        "uri": null,
+        "sha256": null,
+        "parameter_count": null,
+        "checkpoint_bytes": null,
+        "license": null
+      },
+      "mlflow": {
+        "registered_model_name": "qml-fidelity-kernel",
+        "run_id": null,
+        "model_version": null,
+        "artifact_uri": null,
+        "dataset_digest": null
+      },
+      "use_case_role": "Kernel method",
+      "evaluation": "Shot/noise estimates may be indefinite; the embedding must be assessed against classical kernels.\n\n- Freeze preprocessing, Gram centering, PSD handling and all training-only choices.\n- Compare classical kernels under the same split and data-access budget.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "limitation": "Shot/noise estimates may be indefinite; the embedding must be assessed against classical kernels.\n\n- Freeze preprocessing, Gram centering, PSD handling and all training-only choices.\n- Compare classical kernels under the same split and data-access budget.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "markdown_path": "markdown/fidelity-kernel.md",
+      "html_path": "html/cards/fidelity-kernel.html",
+      "source_sha256": "5b5b5f3f9322cf2907f00918a189b3a5af8e4d8e265ba1089bb4cc809ab14ecb",
+      "body_markdown": "# Fidelity quantum kernel\n\n## Method scope\n\nUse prepared-state overlap as a learning kernel.\n\n## Inputs\n\nFeature-map circuits for x and x prime\n\n## Outputs\n\nEstimated squared state overlap K(x,x prime)\n\n## Fitting and inference\n\n{\n  \"fitting\": \"fixed_feature_map_configuration\",\n  \"inference\": \"measured_state_overlap\"\n}\n\n## Evaluation and limitations\n\nShot/noise estimates may be indefinite; the embedding must be assessed against classical kernels.\n\n- Freeze preprocessing, Gram centering, PSD handling and all training-only choices.\n- Compare classical kernels under the same split and data-access budget.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.\n\n## References and evidence\n\n[\n  {\n    \"title\": \"Supervised learning with quantum enhanced feature spaces\",\n    \"url\": \"https://arxiv.org/abs/1804.11326\",\n    \"status\": \"web_reviewed\",\n    \"accessed\": \"2026-12-04\",\n    \"supports\": \"Primary supervised learning with quantum-enhanced feature spaces record; dataset-specific experiments do not establish universal advantage. Card-specific application: Use prepared-state overlap as a learning kernel.\",\n    \"review_depth\": \"source_identity_and_high_level_scope\"\n  }\n]",
+      "literature_review": {
+        "scope": "Use a quantum feature-state overlap as a kernel, then fit a classical learning rule.",
+        "evaluation_protocol": "Hold out examples before kernel/feature-map selection; compare classical kernels and include shot uncertainty.",
+        "limitations": "A hard-to-simulate feature map alone does not establish a predictive advantage.",
+        "external_availability": "Inspect the cited paper and official implementation for the exact configuration; no local artifact is registered.",
+        "local_validation": "Not rerun. Existing source readiness and artifact evidence are preserved.",
+        "reviewed": "2026-12-06",
+        "source_keys": [
+          "quantum-kernel"
+        ],
+        "provenance": "Studio literature review; original registry record retained separately."
+      }
+    },
+    {
+      "schema_version": 1,
+      "id": "hybrid-network",
+      "name": "Hybrid classical–quantum network",
+      "card_version": "1.0.0",
+      "family": "hybrid",
+      "entry_type": "neural_architecture",
+      "summary": "Compose a quantum layer with classical preprocessing/postprocessing.",
+      "review_status": "draft",
+      "updated": "2026-12-04",
+      "coverage_reviewed": "2026-12-04",
+      "introduced": {
+        "value": null,
+        "precision": "unknown",
+        "kind": "unresolved",
+        "source": null,
+        "note": "No earliest-introduction claim established; current documentation/review date is separate."
+      },
+      "modalities": [
+        "classical data/quantum states/learned outputs"
+      ],
+      "tasks": [
+        "hybrid"
+      ],
+      "aliases": [],
+      "input_signature": "Classical layers, circuit interface and gradient chain",
+      "output_signature": "End-to-end predictor and parameter gradients",
+      "fitting_kind": "supervised_or_distributional_training",
+      "inference_kind": "measured_prediction_or_generation",
+      "application_scope": "Compose a quantum layer with classical preprocessing/postprocessing.",
+      "local_readiness": "catalogue_only",
+      "local_readiness_basis": "Primary method/official implementation record reviewed; no local execution or fitted artifact established by this catalog.",
+      "local_sources": [],
+      "references": [
+        {
+          "title": "Qiskit Machine Learning 0.9.1",
+          "url": "https://stfc.github.io/qiskit-machine-learning/",
+          "status": "web_reviewed",
+          "accessed": "2026-12-04",
+          "supports": "Official quantum-kernel and neural-network software documentation; interfaces do not establish generalization or quantum advantage. Card-specific application: Compose a quantum layer with classical preprocessing/postprocessing.",
+          "review_depth": "source_identity_and_high_level_scope"
+        }
+      ],
+      "artifact": {
+        "status": "not_registered",
+        "uri": null,
+        "sha256": null,
+        "parameter_count": null,
+        "checkpoint_bytes": null,
+        "license": null
+      },
+      "mlflow": {
+        "registered_model_name": "qml-hybrid-network",
+        "run_id": null,
+        "model_version": null,
+        "artifact_uri": null,
+        "dataset_digest": null
+      },
+      "use_case_role": "Neural architecture",
+      "evaluation": "Count classical parameters, circuit calls and optimization costs separately.\n\n- Check gradient chain rules, observable ranges, outcome aggregation and label controls.\n- Report quantum/classical parameters, circuit calls and held-out uncertainty.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "limitation": "Count classical parameters, circuit calls and optimization costs separately.\n\n- Check gradient chain rules, observable ranges, outcome aggregation and label controls.\n- Report quantum/classical parameters, circuit calls and held-out uncertainty.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "markdown_path": "markdown/hybrid-network.md",
+      "html_path": "html/cards/hybrid-network.html",
+      "source_sha256": "571f765d844c1fa3886acaffb7299db55929e422773b7f4fd58b0d07801a0f8f",
+      "body_markdown": "# Hybrid classical–quantum network\n\n## Method scope\n\nCompose a quantum layer with classical preprocessing/postprocessing.\n\n## Inputs\n\nClassical layers, circuit interface and gradient chain\n\n## Outputs\n\nEnd-to-end predictor and parameter gradients\n\n## Fitting and inference\n\n{\n  \"fitting\": \"supervised_or_distributional_training\",\n  \"inference\": \"measured_prediction_or_generation\"\n}\n\n## Evaluation and limitations\n\nCount classical parameters, circuit calls and optimization costs separately.\n\n- Check gradient chain rules, observable ranges, outcome aggregation and label controls.\n- Report quantum/classical parameters, circuit calls and held-out uncertainty.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.\n\n## References and evidence\n\n[\n  {\n    \"title\": \"Qiskit Machine Learning 0.9.1\",\n    \"url\": \"https://stfc.github.io/qiskit-machine-learning/\",\n    \"status\": \"web_reviewed\",\n    \"accessed\": \"2026-12-04\",\n    \"supports\": \"Official quantum-kernel and neural-network software documentation; interfaces do not establish generalization or quantum advantage. Card-specific application: Compose a quantum layer with classical preprocessing/postprocessing.\",\n    \"review_depth\": \"source_identity_and_high_level_scope\"\n  }\n]"
+    },
+    {
+      "schema_version": 1,
+      "id": "kernel-pca",
+      "name": "Quantum-kernel PCA workflow",
+      "card_version": "1.0.1",
+      "family": "kernels",
+      "entry_type": "statistical_model",
+      "summary": "Use a quantum-derived Gram matrix in classical spectral preprocessing.",
+      "review_status": "draft",
+      "updated": "2026-12-04",
+      "coverage_reviewed": "2026-12-04",
+      "introduced": {
+        "value": null,
+        "precision": "unknown",
+        "kind": "unresolved",
+        "source": null,
+        "note": "No earliest-introduction claim established; current documentation/review date is separate."
+      },
+      "modalities": [
+        "classical data/quantum states/learned outputs"
+      ],
+      "tasks": [
+        "kernels"
+      ],
+      "aliases": [],
+      "input_signature": "Training Gram matrix and retained eigenspace",
+      "output_signature": "Kernel principal-component coordinates",
+      "fitting_kind": "training_gram_spectral_decomposition",
+      "inference_kind": "centered_out_of_sample_kernel_projection",
+      "application_scope": "Use a quantum-derived Gram matrix in classical spectral preprocessing.",
+      "local_readiness": "catalogue_only",
+      "local_readiness_basis": "Primary method/official implementation record reviewed; no local execution or fitted artifact established by this catalog.",
+      "local_sources": [],
+      "references": [
+        {
+          "title": "Qiskit Machine Learning 0.9.1",
+          "url": "https://stfc.github.io/qiskit-machine-learning/",
+          "status": "web_reviewed",
+          "accessed": "2026-12-04",
+          "supports": "Official quantum-kernel and neural-network software documentation; interfaces do not establish generalization or quantum advantage. Card-specific application: Use a quantum-derived Gram matrix in classical spectral preprocessing.",
+          "review_depth": "source_identity_and_high_level_scope"
+        }
+      ],
+      "artifact": {
+        "status": "not_registered",
+        "uri": null,
+        "sha256": null,
+        "parameter_count": null,
+        "checkpoint_bytes": null,
+        "license": null
+      },
+      "mlflow": {
+        "registered_model_name": "qml-kernel-pca",
+        "run_id": null,
+        "model_version": null,
+        "artifact_uri": null,
+        "dataset_digest": null
+      },
+      "use_case_role": "Statistical model",
+      "evaluation": "Training centering, PSD handling and out-of-sample extension must be frozen.\n\n- Freeze preprocessing, Gram centering, PSD handling and all training-only choices.\n- Compare classical kernels under the same split and data-access budget.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "limitation": "Training centering, PSD handling and out-of-sample extension must be frozen.\n\n- Freeze preprocessing, Gram centering, PSD handling and all training-only choices.\n- Compare classical kernels under the same split and data-access budget.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "markdown_path": "markdown/kernel-pca.md",
+      "html_path": "html/cards/kernel-pca.html",
+      "source_sha256": "9a137b80fd27a720ac776a30243150a711cf49e0a279c4bedae722cbef697bd7",
+      "body_markdown": "# Quantum-kernel PCA workflow\n\n## Method scope\n\nUse a quantum-derived Gram matrix in classical spectral preprocessing.\n\n## Inputs\n\nTraining Gram matrix and retained eigenspace\n\n## Outputs\n\nKernel principal-component coordinates\n\n## Fitting and inference\n\n{\n  \"fitting\": \"training_gram_spectral_decomposition\",\n  \"inference\": \"centered_out_of_sample_kernel_projection\"\n}\n\n## Evaluation and limitations\n\nTraining centering, PSD handling and out-of-sample extension must be frozen.\n\n- Freeze preprocessing, Gram centering, PSD handling and all training-only choices.\n- Compare classical kernels under the same split and data-access budget.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.\n\n## References and evidence\n\n[\n  {\n    \"title\": \"Qiskit Machine Learning 0.9.1\",\n    \"url\": \"https://stfc.github.io/qiskit-machine-learning/\",\n    \"status\": \"web_reviewed\",\n    \"accessed\": \"2026-12-04\",\n    \"supports\": \"Official quantum-kernel and neural-network software documentation; interfaces do not establish generalization or quantum advantage. Card-specific application: Use a quantum-derived Gram matrix in classical spectral preprocessing.\",\n    \"review_depth\": \"source_identity_and_high_level_scope\"\n  }\n]"
+    },
+    {
+      "schema_version": 1,
+      "id": "learned-measurement",
+      "name": "Variational quantum measurement model",
+      "card_version": "1.0.0",
+      "family": "quantum-data",
+      "entry_type": "statistical_model",
+      "summary": "Fit a readout transformation for a state-discrimination task.",
+      "review_status": "draft",
+      "updated": "2026-12-04",
+      "coverage_reviewed": "2026-12-04",
+      "introduced": {
+        "value": null,
+        "precision": "unknown",
+        "kind": "unresolved",
+        "source": null,
+        "note": "No earliest-introduction claim established; current documentation/review date is separate."
+      },
+      "modalities": [
+        "classical data/quantum states/learned outputs"
+      ],
+      "tasks": [
+        "quantum-data"
+      ],
+      "aliases": [],
+      "input_signature": "State ensemble, labels and parameterized measurement circuit",
+      "output_signature": "Decision probabilities under the learned POVM implementation",
+      "fitting_kind": "supervised_or_distributional_training",
+      "inference_kind": "measured_prediction_or_generation",
+      "application_scope": "Fit a readout transformation for a state-discrimination task.",
+      "local_readiness": "catalogue_only",
+      "local_readiness_basis": "Primary method/official implementation record reviewed; no local execution or fitted artifact established by this catalog.",
+      "local_sources": [],
+      "references": [
+        {
+          "title": "Quantum Convolutional Neural Networks",
+          "url": "https://arxiv.org/abs/1810.03787",
+          "status": "web_reviewed",
+          "accessed": "2026-12-04",
+          "supports": "Primary quantum convolutional neural-network architecture; quantum state access and pooling/readout assumptions differ from classical-image learning. Card-specific application: Fit a readout transformation for a state-discrimination task.",
+          "review_depth": "source_identity_and_high_level_scope"
+        }
+      ],
+      "artifact": {
+        "status": "not_registered",
+        "uri": null,
+        "sha256": null,
+        "parameter_count": null,
+        "checkpoint_bytes": null,
+        "license": null
+      },
+      "mlflow": {
+        "registered_model_name": "qml-learned-measurement",
+        "run_id": null,
+        "model_version": null,
+        "artifact_uri": null,
+        "dataset_digest": null
+      },
+      "use_case_role": "Statistical model",
+      "evaluation": "Training-state access and complete held-out state families must be disclosed.\n\n- Hold out state families and check independent fidelity or decision risk.\n- Include preparation/copy access, pooling, measurement and reconstruction cost.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "limitation": "Training-state access and complete held-out state families must be disclosed.\n\n- Hold out state families and check independent fidelity or decision risk.\n- Include preparation/copy access, pooling, measurement and reconstruction cost.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "markdown_path": "markdown/learned-measurement.md",
+      "html_path": "html/cards/learned-measurement.html",
+      "source_sha256": "90bf85abcbde1a78bcd693b4e16b9920ee7150b6dddb59a26ccdcb7ffd6f9599",
+      "body_markdown": "# Variational quantum measurement model\n\n## Method scope\n\nFit a readout transformation for a state-discrimination task.\n\n## Inputs\n\nState ensemble, labels and parameterized measurement circuit\n\n## Outputs\n\nDecision probabilities under the learned POVM implementation\n\n## Fitting and inference\n\n{\n  \"fitting\": \"supervised_or_distributional_training\",\n  \"inference\": \"measured_prediction_or_generation\"\n}\n\n## Evaluation and limitations\n\nTraining-state access and complete held-out state families must be disclosed.\n\n- Hold out state families and check independent fidelity or decision risk.\n- Include preparation/copy access, pooling, measurement and reconstruction cost.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.\n\n## References and evidence\n\n[\n  {\n    \"title\": \"Quantum Convolutional Neural Networks\",\n    \"url\": \"https://arxiv.org/abs/1810.03787\",\n    \"status\": \"web_reviewed\",\n    \"accessed\": \"2026-12-04\",\n    \"supports\": \"Primary quantum convolutional neural-network architecture; quantum state access and pooling/readout assumptions differ from classical-image learning. Card-specific application: Fit a readout transformation for a state-discrimination task.\",\n    \"review_depth\": \"source_identity_and_high_level_scope\"\n  }\n]"
+    },
+    {
+      "schema_version": 1,
+      "id": "parameter-shift",
+      "name": "Parameter-shift gradient estimator",
+      "card_version": "1.0.0",
+      "family": "training",
+      "entry_type": "estimator",
+      "summary": "Compute derivatives using a valid shift rule.",
+      "review_status": "draft",
+      "updated": "2026-12-04",
+      "coverage_reviewed": "2026-12-04",
+      "introduced": {
+        "value": null,
+        "precision": "unknown",
+        "kind": "unresolved",
+        "source": null,
+        "note": "No earliest-introduction claim established; current documentation/review date is separate."
+      },
+      "modalities": [
+        "classical data/quantum states/learned outputs"
+      ],
+      "tasks": [
+        "training"
+      ],
+      "aliases": [],
+      "input_signature": "Applicable rotation generator and shifted expectation measurements",
+      "output_signature": "Analytic expectation derivatives estimated from shots",
+      "fitting_kind": "statistical_estimation_or_diagnostic_configuration",
+      "inference_kind": "measured_estimation_or_analysis",
+      "application_scope": "Compute derivatives using a valid shift rule.",
+      "local_readiness": "literature_only",
+      "local_readiness_basis": "Primary method/official implementation record reviewed; no local execution or fitted artifact established by this catalog.",
+      "local_sources": [],
+      "references": [
+        {
+          "title": "Evaluating analytic gradients on quantum hardware",
+          "url": "https://arxiv.org/abs/1811.11184",
+          "status": "web_reviewed",
+          "accessed": "2026-12-04",
+          "supports": "Primary analytic-gradient framework for quantum expectations; applicable generator spectra and measurement budgets must be declared. Card-specific application: Compute derivatives using a valid shift rule.",
+          "review_depth": "source_identity_and_high_level_scope"
+        }
+      ],
+      "artifact": {
+        "status": "not_registered",
+        "uri": null,
+        "sha256": null,
+        "parameter_count": null,
+        "checkpoint_bytes": null,
+        "license": null
+      },
+      "mlflow": {
+        "registered_model_name": "qml-parameter-shift",
+        "run_id": null,
+        "model_version": null,
+        "artifact_uri": null,
+        "dataset_digest": null
+      },
+      "use_case_role": "Estimator",
+      "evaluation": "The familiar two-shift formula is not universal for arbitrary generator spectra.\n\n- Check gradient variance against shot resolution and complete held-out instance splits.\n- Pin software versions and compare cost-matched controls; no blanket advantage claim.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "limitation": "The familiar two-shift formula is not universal for arbitrary generator spectra.\n\n- Check gradient variance against shot resolution and complete held-out instance splits.\n- Pin software versions and compare cost-matched controls; no blanket advantage claim.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "markdown_path": "markdown/parameter-shift.md",
+      "html_path": "html/cards/parameter-shift.html",
+      "source_sha256": "b33e9c8a88611535941a1ccbba5dbb9fd369da1efaef39b3b6775bfd6ea5510e",
+      "body_markdown": "# Parameter-shift gradient estimator\n\n## Method scope\n\nCompute derivatives using a valid shift rule.\n\n## Inputs\n\nApplicable rotation generator and shifted expectation measurements\n\n## Outputs\n\nAnalytic expectation derivatives estimated from shots\n\n## Fitting and inference\n\n{\n  \"fitting\": \"statistical_estimation_or_diagnostic_configuration\",\n  \"inference\": \"measured_estimation_or_analysis\"\n}\n\n## Evaluation and limitations\n\nThe familiar two-shift formula is not universal for arbitrary generator spectra.\n\n- Check gradient variance against shot resolution and complete held-out instance splits.\n- Pin software versions and compare cost-matched controls; no blanket advantage claim.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.\n\n## References and evidence\n\n[\n  {\n    \"title\": \"Evaluating analytic gradients on quantum hardware\",\n    \"url\": \"https://arxiv.org/abs/1811.11184\",\n    \"status\": \"web_reviewed\",\n    \"accessed\": \"2026-12-04\",\n    \"supports\": \"Primary analytic-gradient framework for quantum expectations; applicable generator spectra and measurement budgets must be declared. Card-specific application: Compute derivatives using a valid shift rule.\",\n    \"review_depth\": \"source_identity_and_high_level_scope\"\n  }\n]"
+    },
+    {
+      "schema_version": 1,
+      "id": "projected-kernel",
+      "name": "Projected quantum-feature learning",
+      "card_version": "1.0.1",
+      "family": "kernels",
+      "entry_type": "kernel_method",
+      "summary": "Learn using measured summaries of quantum states.",
+      "review_status": "draft",
+      "updated": "2026-12-04",
+      "coverage_reviewed": "2026-12-04",
+      "introduced": {
+        "value": null,
+        "precision": "unknown",
+        "kind": "unresolved",
+        "source": null,
+        "note": "No earliest-introduction claim established; current documentation/review date is separate."
+      },
+      "modalities": [
+        "classical data/quantum states/learned outputs"
+      ],
+      "tasks": [
+        "kernels"
+      ],
+      "aliases": [],
+      "input_signature": "Feature states, measured local observables and classical similarity rule",
+      "output_signature": "Classical feature vectors and a derived kernel",
+      "fitting_kind": "feature_map_configuration_and_optional_classical_fit",
+      "inference_kind": "kernel_or_measured_feature_evaluation",
+      "application_scope": "Learn using measured summaries of quantum states.",
+      "local_readiness": "literature_only",
+      "local_readiness_basis": "Primary method/official implementation record reviewed; no local execution or fitted artifact established by this catalog.",
+      "local_sources": [],
+      "references": [
+        {
+          "title": "Power of data in quantum machine learning",
+          "url": "https://arxiv.org/abs/2011.01938",
+          "status": "web_reviewed",
+          "accessed": "2026-12-04",
+          "supports": "Primary data-geometry perspective on quantum learning; compare strong classical baselines and disclose data access. Card-specific application: Learn using measured summaries of quantum states.",
+          "review_depth": "source_identity_and_high_level_scope"
+        }
+      ],
+      "artifact": {
+        "status": "not_registered",
+        "uri": null,
+        "sha256": null,
+        "parameter_count": null,
+        "checkpoint_bytes": null,
+        "license": null
+      },
+      "mlflow": {
+        "registered_model_name": "qml-projected-kernel",
+        "run_id": null,
+        "model_version": null,
+        "artifact_uri": null,
+        "dataset_digest": null
+      },
+      "use_case_role": "Kernel method",
+      "evaluation": "Measured projections and full-state fidelity kernels encode different information.\n\n- Freeze preprocessing, Gram centering, PSD handling and all training-only choices.\n- Compare classical kernels under the same split and data-access budget.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "limitation": "Measured projections and full-state fidelity kernels encode different information.\n\n- Freeze preprocessing, Gram centering, PSD handling and all training-only choices.\n- Compare classical kernels under the same split and data-access budget.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "markdown_path": "markdown/projected-kernel.md",
+      "html_path": "html/cards/projected-kernel.html",
+      "source_sha256": "ba1fd7326ccdf6c7ab8e13b64db5a8e4908371c7c95642e746795b742a20cbc0",
+      "body_markdown": "# Projected quantum-feature learning\n\n## Method scope\n\nLearn using measured summaries of quantum states.\n\n## Inputs\n\nFeature states, measured local observables and classical similarity rule\n\n## Outputs\n\nClassical feature vectors and a derived kernel\n\n## Fitting and inference\n\n{\n  \"fitting\": \"feature_map_configuration_and_optional_classical_fit\",\n  \"inference\": \"kernel_or_measured_feature_evaluation\"\n}\n\n## Evaluation and limitations\n\nMeasured projections and full-state fidelity kernels encode different information.\n\n- Freeze preprocessing, Gram centering, PSD handling and all training-only choices.\n- Compare classical kernels under the same split and data-access budget.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.\n\n## References and evidence\n\n[\n  {\n    \"title\": \"Power of data in quantum machine learning\",\n    \"url\": \"https://arxiv.org/abs/2011.01938\",\n    \"status\": \"web_reviewed\",\n    \"accessed\": \"2026-12-04\",\n    \"supports\": \"Primary data-geometry perspective on quantum learning; compare strong classical baselines and disclose data access. Card-specific application: Learn using measured summaries of quantum states.\",\n    \"review_depth\": \"source_identity_and_high_level_scope\"\n  }\n]"
+    },
+    {
+      "schema_version": 1,
+      "id": "qcnn",
+      "name": "Quantum convolutional neural network",
+      "card_version": "1.0.0",
+      "family": "quantum-data",
+      "entry_type": "neural_architecture",
+      "summary": "Use structured unitary and pooling layers on quantum data.",
+      "review_status": "draft",
+      "updated": "2026-12-04",
+      "coverage_reviewed": "2026-12-04",
+      "introduced": {
+        "value": null,
+        "precision": "unknown",
+        "kind": "unresolved",
+        "source": null,
+        "note": "No earliest-introduction claim established; current documentation/review date is separate."
+      },
+      "modalities": [
+        "classical data/quantum states/learned outputs"
+      ],
+      "tasks": [
+        "quantum-data"
+      ],
+      "aliases": [],
+      "input_signature": "Many-body input states and pooling/readout architecture",
+      "output_signature": "Measured class or state-family prediction",
+      "fitting_kind": "supervised_or_distributional_training",
+      "inference_kind": "measured_prediction_or_generation",
+      "application_scope": "Use structured unitary and pooling layers on quantum data.",
+      "local_readiness": "catalogue_only",
+      "local_readiness_basis": "Primary method/official implementation record reviewed; no local execution or fitted artifact established by this catalog.",
+      "local_sources": [],
+      "references": [
+        {
+          "title": "Quantum Convolutional Neural Networks",
+          "url": "https://arxiv.org/abs/1810.03787",
+          "status": "web_reviewed",
+          "accessed": "2026-12-04",
+          "supports": "Primary quantum convolutional neural-network architecture; quantum state access and pooling/readout assumptions differ from classical-image learning. Card-specific application: Use structured unitary and pooling layers on quantum data.",
+          "review_depth": "source_identity_and_high_level_scope"
+        }
+      ],
+      "artifact": {
+        "status": "not_registered",
+        "uri": null,
+        "sha256": null,
+        "parameter_count": null,
+        "checkpoint_bytes": null,
+        "license": null
+      },
+      "mlflow": {
+        "registered_model_name": "qml-qcnn",
+        "run_id": null,
+        "model_version": null,
+        "artifact_uri": null,
+        "dataset_digest": null
+      },
+      "use_case_role": "Neural architecture",
+      "evaluation": "Quantum state preparation/copy access is a substantive resource.\n\n- Hold out state families and check independent fidelity or decision risk.\n- Include preparation/copy access, pooling, measurement and reconstruction cost.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "limitation": "Quantum state preparation/copy access is a substantive resource.\n\n- Hold out state families and check independent fidelity or decision risk.\n- Include preparation/copy access, pooling, measurement and reconstruction cost.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "markdown_path": "markdown/qcnn.md",
+      "html_path": "html/cards/qcnn.html",
+      "source_sha256": "a084830edcfb5a8ebbbc5b66adbc352feaa247666c2e0526ef5f4c2c0a07e7a3",
+      "body_markdown": "# Quantum convolutional neural network\n\n## Method scope\n\nUse structured unitary and pooling layers on quantum data.\n\n## Inputs\n\nMany-body input states and pooling/readout architecture\n\n## Outputs\n\nMeasured class or state-family prediction\n\n## Fitting and inference\n\n{\n  \"fitting\": \"supervised_or_distributional_training\",\n  \"inference\": \"measured_prediction_or_generation\"\n}\n\n## Evaluation and limitations\n\nQuantum state preparation/copy access is a substantive resource.\n\n- Hold out state families and check independent fidelity or decision risk.\n- Include preparation/copy access, pooling, measurement and reconstruction cost.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.\n\n## References and evidence\n\n[\n  {\n    \"title\": \"Quantum Convolutional Neural Networks\",\n    \"url\": \"https://arxiv.org/abs/1810.03787\",\n    \"status\": \"web_reviewed\",\n    \"accessed\": \"2026-12-04\",\n    \"supports\": \"Primary quantum convolutional neural-network architecture; quantum state access and pooling/readout assumptions differ from classical-image learning. Card-specific application: Use structured unitary and pooling layers on quantum data.\",\n    \"review_depth\": \"source_identity_and_high_level_scope\"\n  }\n]"
+    },
+    {
+      "schema_version": 1,
+      "id": "qgan",
+      "name": "Quantum generative adversarial learner",
+      "card_version": "1.0.0",
+      "family": "generative",
+      "entry_type": "generative_model",
+      "summary": "Train adversarial quantum learning components under a declared access model.",
+      "review_status": "draft",
+      "updated": "2026-12-04",
+      "coverage_reviewed": "2026-12-04",
+      "introduced": {
+        "value": null,
+        "precision": "unknown",
+        "kind": "unresolved",
+        "source": null,
+        "note": "No earliest-introduction claim established; current documentation/review date is separate."
+      },
+      "modalities": [
+        "classical data/quantum states/learned outputs"
+      ],
+      "tasks": [
+        "generative"
+      ],
+      "aliases": [],
+      "input_signature": "Data/state access, generator, discriminator and training objective",
+      "output_signature": "Generated states/samples and adversarial diagnostics",
+      "fitting_kind": "adversarial_generator_discriminator_training",
+      "inference_kind": "generate_under_declared_classical_or_quantum_data_access",
+      "application_scope": "Train adversarial quantum learning components under a declared access model.",
+      "local_readiness": "catalogue_only",
+      "local_readiness_basis": "Primary method/official implementation record reviewed; no local execution or fitted artifact established by this catalog.",
+      "local_sources": [],
+      "references": [
+        {
+          "title": "Quantum generative adversarial learning",
+          "url": "https://arxiv.org/abs/1804.09139",
+          "status": "web_reviewed",
+          "accessed": "2026-12-04",
+          "supports": "Primary quantum generative adversarial learning record; quantum-state and classical-data access settings must be distinguished. Card-specific application: Train adversarial quantum learning components under a declared access model.",
+          "review_depth": "source_identity_and_high_level_scope"
+        }
+      ],
+      "artifact": {
+        "status": "not_registered",
+        "uri": null,
+        "sha256": null,
+        "parameter_count": null,
+        "checkpoint_bytes": null,
+        "license": null
+      },
+      "mlflow": {
+        "registered_model_name": "qml-qgan",
+        "run_id": null,
+        "model_version": null,
+        "artifact_uri": null,
+        "dataset_digest": null
+      },
+      "use_case_role": "Generative model",
+      "evaluation": "Classical-data and quantum-state adversarial tasks must not be conflated.\n\n- Check normalization, distributional metrics, mode coverage and held-out targets.\n- Use strong classical generators and include all discriminator/teacher/sampling calls.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "limitation": "Classical-data and quantum-state adversarial tasks must not be conflated.\n\n- Check normalization, distributional metrics, mode coverage and held-out targets.\n- Use strong classical generators and include all discriminator/teacher/sampling calls.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "markdown_path": "markdown/qgan.md",
+      "html_path": "html/cards/qgan.html",
+      "source_sha256": "642cdceffd132b2b647e57efc7273ab992e187c208d811441f8841e70eff7e89",
+      "body_markdown": "# Quantum generative adversarial learner\n\n## Method scope\n\nTrain adversarial quantum learning components under a declared access model.\n\n## Inputs\n\nData/state access, generator, discriminator and training objective\n\n## Outputs\n\nGenerated states/samples and adversarial diagnostics\n\n## Fitting and inference\n\n{\n  \"fitting\": \"adversarial_generator_discriminator_training\",\n  \"inference\": \"generate_under_declared_classical_or_quantum_data_access\"\n}\n\n## Evaluation and limitations\n\nClassical-data and quantum-state adversarial tasks must not be conflated.\n\n- Check normalization, distributional metrics, mode coverage and held-out targets.\n- Use strong classical generators and include all discriminator/teacher/sampling calls.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.\n\n## References and evidence\n\n[\n  {\n    \"title\": \"Quantum generative adversarial learning\",\n    \"url\": \"https://arxiv.org/abs/1804.09139\",\n    \"status\": \"web_reviewed\",\n    \"accessed\": \"2026-12-04\",\n    \"supports\": \"Primary quantum generative adversarial learning record; quantum-state and classical-data access settings must be distinguished. Card-specific application: Train adversarial quantum learning components under a declared access model.\",\n    \"review_depth\": \"source_identity_and_high_level_scope\"\n  }\n]"
+    },
+    {
+      "schema_version": 1,
+      "id": "qng",
+      "name": "Quantum natural gradient",
+      "card_version": "1.0.1",
+      "family": "training",
+      "entry_type": "optimizer",
+      "summary": "Precondition updates with a circuit-state metric.",
+      "review_status": "draft",
+      "updated": "2026-12-04",
+      "coverage_reviewed": "2026-12-04",
+      "introduced": {
+        "value": null,
+        "precision": "unknown",
+        "kind": "unresolved",
+        "source": null,
+        "note": "No earliest-introduction claim established; current documentation/review date is separate."
+      },
+      "modalities": [
+        "classical data/quantum states/learned outputs"
+      ],
+      "tasks": [
+        "training"
+      ],
+      "aliases": [],
+      "input_signature": "Loss gradient, quantum metric estimate and damping",
+      "output_signature": "Geometry-aware parameter update",
+      "fitting_kind": "metric_and_loss_gradient_estimation",
+      "inference_kind": "natural_gradient_parameter_update",
+      "application_scope": "Precondition updates with a circuit-state metric.",
+      "local_readiness": "literature_only",
+      "local_readiness_basis": "Primary method/official implementation record reviewed; no local execution or fitted artifact established by this catalog.",
+      "local_sources": [],
+      "references": [
+        {
+          "title": "Quantum Natural Gradient",
+          "url": "https://arxiv.org/abs/1909.02108",
+          "status": "web_reviewed",
+          "accessed": "2026-12-04",
+          "supports": "Primary quantum natural-gradient method; metric estimation, regularization and measurement overhead are required. Card-specific application: Precondition updates with a circuit-state metric.",
+          "review_depth": "source_identity_and_high_level_scope"
+        }
+      ],
+      "artifact": {
+        "status": "not_registered",
+        "uri": null,
+        "sha256": null,
+        "parameter_count": null,
+        "checkpoint_bytes": null,
+        "license": null
+      },
+      "mlflow": {
+        "registered_model_name": "qml-qng",
+        "run_id": null,
+        "model_version": null,
+        "artifact_uri": null,
+        "dataset_digest": null
+      },
+      "use_case_role": "Optimizer",
+      "evaluation": "Metric estimation, singularity handling and added shots can dominate training.\n\n- Check gradient variance against shot resolution and complete held-out instance splits.\n- Pin software versions and compare cost-matched controls; no blanket advantage claim.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "limitation": "Metric estimation, singularity handling and added shots can dominate training.\n\n- Check gradient variance against shot resolution and complete held-out instance splits.\n- Pin software versions and compare cost-matched controls; no blanket advantage claim.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "markdown_path": "markdown/qng.md",
+      "html_path": "html/cards/qng.html",
+      "source_sha256": "a5964afb015fa1866cec4262b500b6339b8e05440686f2c93c13505dbb1f3475",
+      "body_markdown": "# Quantum natural gradient\n\n## Method scope\n\nPrecondition updates with a circuit-state metric.\n\n## Inputs\n\nLoss gradient, quantum metric estimate and damping\n\n## Outputs\n\nGeometry-aware parameter update\n\n## Fitting and inference\n\n{\n  \"fitting\": \"metric_and_loss_gradient_estimation\",\n  \"inference\": \"natural_gradient_parameter_update\"\n}\n\n## Evaluation and limitations\n\nMetric estimation, singularity handling and added shots can dominate training.\n\n- Check gradient variance against shot resolution and complete held-out instance splits.\n- Pin software versions and compare cost-matched controls; no blanket advantage claim.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.\n\n## References and evidence\n\n[\n  {\n    \"title\": \"Quantum Natural Gradient\",\n    \"url\": \"https://arxiv.org/abs/1909.02108\",\n    \"status\": \"web_reviewed\",\n    \"accessed\": \"2026-12-04\",\n    \"supports\": \"Primary quantum natural-gradient method; metric estimation, regularization and measurement overhead are required. Card-specific application: Precondition updates with a circuit-state metric.\",\n    \"review_depth\": \"source_identity_and_high_level_scope\"\n  }\n]"
+    },
+    {
+      "schema_version": 1,
+      "id": "qsvc",
+      "name": "Quantum-kernel support-vector classifier",
+      "card_version": "1.0.1",
+      "family": "kernels",
+      "entry_type": "statistical_model",
+      "summary": "Fit a classical SVM using quantum-estimated similarities.",
+      "review_status": "draft",
+      "updated": "2026-12-04",
+      "coverage_reviewed": "2026-12-04",
+      "introduced": {
+        "value": null,
+        "precision": "unknown",
+        "kind": "unresolved",
+        "source": null,
+        "note": "No earliest-introduction claim established; current documentation/review date is separate."
+      },
+      "modalities": [
+        "classical data/quantum states/learned outputs"
+      ],
+      "tasks": [
+        "kernels"
+      ],
+      "aliases": [],
+      "input_signature": "Training Gram matrix, labels and regularization",
+      "output_signature": "Support-vector decision function on test kernels",
+      "fitting_kind": "classical_support_vector_fit",
+      "inference_kind": "quantum_kernel_evaluation_then_classical_prediction",
+      "application_scope": "Fit a classical SVM using quantum-estimated similarities.",
+      "local_readiness": "catalogue_only",
+      "local_readiness_basis": "Primary method/official implementation record reviewed; no local execution or fitted artifact established by this catalog.",
+      "local_sources": [],
+      "references": [
+        {
+          "title": "Qiskit Machine Learning 0.9.1",
+          "url": "https://stfc.github.io/qiskit-machine-learning/",
+          "status": "web_reviewed",
+          "accessed": "2026-12-04",
+          "supports": "Official quantum-kernel and neural-network software documentation; interfaces do not establish generalization or quantum advantage. Card-specific application: Fit a classical SVM using quantum-estimated similarities.",
+          "review_depth": "source_identity_and_high_level_scope"
+        }
+      ],
+      "artifact": {
+        "status": "not_registered",
+        "uri": null,
+        "sha256": null,
+        "parameter_count": null,
+        "checkpoint_bytes": null,
+        "license": null
+      },
+      "mlflow": {
+        "registered_model_name": "qml-qsvc",
+        "run_id": null,
+        "model_version": null,
+        "artifact_uri": null,
+        "dataset_digest": null
+      },
+      "use_case_role": "Statistical model",
+      "evaluation": "The optimization is classical and kernel construction costs grow with sample pairs.\n\n- Freeze preprocessing, Gram centering, PSD handling and all training-only choices.\n- Compare classical kernels under the same split and data-access budget.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "limitation": "The optimization is classical and kernel construction costs grow with sample pairs.\n\n- Freeze preprocessing, Gram centering, PSD handling and all training-only choices.\n- Compare classical kernels under the same split and data-access budget.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "markdown_path": "markdown/qsvc.md",
+      "html_path": "html/cards/qsvc.html",
+      "source_sha256": "73f3b17906da6495900e8473d5294011b04edee4b076b6e1b44f4dcdcff37297",
+      "body_markdown": "# Quantum-kernel support-vector classifier\n\n## Method scope\n\nFit a classical SVM using quantum-estimated similarities.\n\n## Inputs\n\nTraining Gram matrix, labels and regularization\n\n## Outputs\n\nSupport-vector decision function on test kernels\n\n## Fitting and inference\n\n{\n  \"fitting\": \"classical_support_vector_fit\",\n  \"inference\": \"quantum_kernel_evaluation_then_classical_prediction\"\n}\n\n## Evaluation and limitations\n\nThe optimization is classical and kernel construction costs grow with sample pairs.\n\n- Freeze preprocessing, Gram centering, PSD handling and all training-only choices.\n- Compare classical kernels under the same split and data-access budget.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.\n\n## References and evidence\n\n[\n  {\n    \"title\": \"Qiskit Machine Learning 0.9.1\",\n    \"url\": \"https://stfc.github.io/qiskit-machine-learning/\",\n    \"status\": \"web_reviewed\",\n    \"accessed\": \"2026-12-04\",\n    \"supports\": \"Official quantum-kernel and neural-network software documentation; interfaces do not establish generalization or quantum advantage. Card-specific application: Fit a classical SVM using quantum-estimated similarities.\",\n    \"review_depth\": \"source_identity_and_high_level_scope\"\n  }\n]"
+    },
+    {
+      "schema_version": 1,
+      "id": "qsvr",
+      "name": "Quantum-kernel support-vector regressor",
+      "card_version": "1.0.1",
+      "family": "kernels",
+      "entry_type": "statistical_model",
+      "summary": "Combine a quantum kernel with classical support-vector regression.",
+      "review_status": "draft",
+      "updated": "2026-12-04",
+      "coverage_reviewed": "2026-12-04",
+      "introduced": {
+        "value": null,
+        "precision": "unknown",
+        "kind": "unresolved",
+        "source": null,
+        "note": "No earliest-introduction claim established; current documentation/review date is separate."
+      },
+      "modalities": [
+        "classical data/quantum states/learned outputs"
+      ],
+      "tasks": [
+        "kernels"
+      ],
+      "aliases": [],
+      "input_signature": "Training kernel, continuous targets and SVR settings",
+      "output_signature": "Continuous target predictions",
+      "fitting_kind": "classical_support_vector_fit",
+      "inference_kind": "quantum_kernel_evaluation_then_classical_prediction",
+      "application_scope": "Combine a quantum kernel with classical support-vector regression.",
+      "local_readiness": "catalogue_only",
+      "local_readiness_basis": "Primary method/official implementation record reviewed; no local execution or fitted artifact established by this catalog.",
+      "local_sources": [],
+      "references": [
+        {
+          "title": "Qiskit Machine Learning 0.9.1",
+          "url": "https://stfc.github.io/qiskit-machine-learning/",
+          "status": "web_reviewed",
+          "accessed": "2026-12-04",
+          "supports": "Official quantum-kernel and neural-network software documentation; interfaces do not establish generalization or quantum advantage. Card-specific application: Combine a quantum kernel with classical support-vector regression.",
+          "review_depth": "source_identity_and_high_level_scope"
+        }
+      ],
+      "artifact": {
+        "status": "not_registered",
+        "uri": null,
+        "sha256": null,
+        "parameter_count": null,
+        "checkpoint_bytes": null,
+        "license": null
+      },
+      "mlflow": {
+        "registered_model_name": "qml-qsvr",
+        "run_id": null,
+        "model_version": null,
+        "artifact_uri": null,
+        "dataset_digest": null
+      },
+      "use_case_role": "Statistical model",
+      "evaluation": "Target scaling, pairwise cost and extrapolation limits must be reported.\n\n- Freeze preprocessing, Gram centering, PSD handling and all training-only choices.\n- Compare classical kernels under the same split and data-access budget.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "limitation": "Target scaling, pairwise cost and extrapolation limits must be reported.\n\n- Freeze preprocessing, Gram centering, PSD handling and all training-only choices.\n- Compare classical kernels under the same split and data-access budget.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "markdown_path": "markdown/qsvr.md",
+      "html_path": "html/cards/qsvr.html",
+      "source_sha256": "af764ab7cd51c04db52597985c9c77732551a35ffaba5c1c93e521b3ce105928",
+      "body_markdown": "# Quantum-kernel support-vector regressor\n\n## Method scope\n\nCombine a quantum kernel with classical support-vector regression.\n\n## Inputs\n\nTraining kernel, continuous targets and SVR settings\n\n## Outputs\n\nContinuous target predictions\n\n## Fitting and inference\n\n{\n  \"fitting\": \"classical_support_vector_fit\",\n  \"inference\": \"quantum_kernel_evaluation_then_classical_prediction\"\n}\n\n## Evaluation and limitations\n\nTarget scaling, pairwise cost and extrapolation limits must be reported.\n\n- Freeze preprocessing, Gram centering, PSD handling and all training-only choices.\n- Compare classical kernels under the same split and data-access budget.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.\n\n## References and evidence\n\n[\n  {\n    \"title\": \"Qiskit Machine Learning 0.9.1\",\n    \"url\": \"https://stfc.github.io/qiskit-machine-learning/\",\n    \"status\": \"web_reviewed\",\n    \"accessed\": \"2026-12-04\",\n    \"supports\": \"Official quantum-kernel and neural-network software documentation; interfaces do not establish generalization or quantum advantage. Card-specific application: Combine a quantum kernel with classical support-vector regression.\",\n    \"review_depth\": \"source_identity_and_high_level_scope\"\n  }\n]"
+    },
+    {
+      "schema_version": 1,
+      "id": "sampler-qnn",
+      "name": "Sampling QNN",
+      "card_version": "1.0.0",
+      "family": "variational",
+      "entry_type": "neural_architecture",
+      "summary": "Aggregate Born samples into declared output categories.",
+      "review_status": "draft",
+      "updated": "2026-12-04",
+      "coverage_reviewed": "2026-12-04",
+      "introduced": {
+        "value": null,
+        "precision": "unknown",
+        "kind": "unresolved",
+        "source": null,
+        "note": "No earliest-introduction claim established; current documentation/review date is separate."
+      },
+      "modalities": [
+        "classical data/quantum states/learned outputs"
+      ],
+      "tasks": [
+        "variational"
+      ],
+      "aliases": [],
+      "input_signature": "Parameterized circuit and outcome interpretation rule",
+      "output_signature": "Class probabilities from bitstring frequencies",
+      "fitting_kind": "parameterized_architecture_not_fitted_here",
+      "inference_kind": "measured_outcome_probabilities",
+      "application_scope": "Aggregate Born samples into declared output categories.",
+      "local_readiness": "catalogue_only",
+      "local_readiness_basis": "Primary method/official implementation record reviewed; no local execution or fitted artifact established by this catalog.",
+      "local_sources": [],
+      "references": [
+        {
+          "title": "Qiskit Machine Learning 0.9.1",
+          "url": "https://stfc.github.io/qiskit-machine-learning/",
+          "status": "web_reviewed",
+          "accessed": "2026-12-04",
+          "supports": "Official quantum-kernel and neural-network software documentation; interfaces do not establish generalization or quantum advantage. Card-specific application: Aggregate Born samples into declared output categories.",
+          "review_depth": "source_identity_and_high_level_scope"
+        }
+      ],
+      "artifact": {
+        "status": "not_registered",
+        "uri": null,
+        "sha256": null,
+        "parameter_count": null,
+        "checkpoint_bytes": null,
+        "license": null
+      },
+      "mlflow": {
+        "registered_model_name": "qml-sampler-qnn",
+        "run_id": null,
+        "model_version": null,
+        "artifact_uri": null,
+        "dataset_digest": null
+      },
+      "use_case_role": "Neural architecture",
+      "evaluation": "Interpretation must preserve normalization and avoid hidden postselection bias.\n\n- Check gradient chain rules, observable ranges, outcome aggregation and label controls.\n- Report quantum/classical parameters, circuit calls and held-out uncertainty.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "limitation": "Interpretation must preserve normalization and avoid hidden postselection bias.\n\n- Check gradient chain rules, observable ranges, outcome aggregation and label controls.\n- Report quantum/classical parameters, circuit calls and held-out uncertainty.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "markdown_path": "markdown/sampler-qnn.md",
+      "html_path": "html/cards/sampler-qnn.html",
+      "source_sha256": "3b82d0b11261c67c1fc9d2bbf24bf90234016489472aa4770a9e0c6b6900a023",
+      "body_markdown": "# Sampling QNN\n\n## Method scope\n\nAggregate Born samples into declared output categories.\n\n## Inputs\n\nParameterized circuit and outcome interpretation rule\n\n## Outputs\n\nClass probabilities from bitstring frequencies\n\n## Fitting and inference\n\n{\n  \"fitting\": \"parameterized_architecture_not_fitted_here\",\n  \"inference\": \"measured_outcome_probabilities\"\n}\n\n## Evaluation and limitations\n\nInterpretation must preserve normalization and avoid hidden postselection bias.\n\n- Check gradient chain rules, observable ranges, outcome aggregation and label controls.\n- Report quantum/classical parameters, circuit calls and held-out uncertainty.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.\n\n## References and evidence\n\n[\n  {\n    \"title\": \"Qiskit Machine Learning 0.9.1\",\n    \"url\": \"https://stfc.github.io/qiskit-machine-learning/\",\n    \"status\": \"web_reviewed\",\n    \"accessed\": \"2026-12-04\",\n    \"supports\": \"Official quantum-kernel and neural-network software documentation; interfaces do not establish generalization or quantum advantage. Card-specific application: Aggregate Born samples into declared output categories.\",\n    \"review_depth\": \"source_identity_and_high_level_scope\"\n  }\n]"
+    },
+    {
+      "schema_version": 1,
+      "id": "spsa",
+      "name": "Simultaneous perturbation stochastic approximation",
+      "card_version": "1.0.0",
+      "family": "training",
+      "entry_type": "optimizer",
+      "summary": "Estimate an update direction from two perturbed objective acquisitions.",
+      "review_status": "draft",
+      "updated": "2026-12-04",
+      "coverage_reviewed": "2026-12-04",
+      "introduced": {
+        "value": null,
+        "precision": "unknown",
+        "kind": "unresolved",
+        "source": null,
+        "note": "No earliest-introduction claim established; current documentation/review date is separate."
+      },
+      "modalities": [
+        "classical data/quantum states/learned outputs"
+      ],
+      "tasks": [
+        "training"
+      ],
+      "aliases": [],
+      "input_signature": "Noisy objective, parameter vector, random sign directions and gain schedules",
+      "output_signature": "Perturbation-based gradient estimate and parameter update",
+      "fitting_kind": "iterative_parameter_optimization",
+      "inference_kind": "parameter_update",
+      "application_scope": "Estimate an update direction from two perturbed objective acquisitions.",
+      "local_readiness": "literature_only",
+      "local_readiness_basis": "Primary method/official implementation record reviewed; no local execution or fitted artifact established by this catalog.",
+      "local_sources": [],
+      "references": [
+        {
+          "title": "SPSA - Qiskit Algorithms 0.4.0",
+          "url": "https://qiskit-community.github.io/qiskit-algorithms/stubs/qiskit_algorithms.optimizers.SPSA.html",
+          "status": "web_reviewed",
+          "accessed": "2026-12-04",
+          "supports": "Official SPSA implementation reference; two perturbed objective evaluations estimate an update direction, not a quantum Fisher metric. Card-specific application: Estimate an update direction from two perturbed objective acquisitions.",
+          "review_depth": "source_identity_and_high_level_scope"
+        }
+      ],
+      "artifact": {
+        "status": "not_registered",
+        "uri": null,
+        "sha256": null,
+        "parameter_count": null,
+        "checkpoint_bytes": null,
+        "license": null
+      },
+      "mlflow": {
+        "registered_model_name": "qml-spsa",
+        "run_id": null,
+        "model_version": null,
+        "artifact_uri": null,
+        "dataset_digest": null
+      },
+      "use_case_role": "Perturbation-based classical optimizer",
+      "evaluation": "Each objective may use many circuits/shots; calibration and validation cost count. SPSA is not a quantum natural-gradient metric update.\n\n- Check gradient variance against shot resolution and complete held-out instance splits.\n- Pin software versions and compare cost-matched controls; no blanket advantage claim.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "limitation": "Each objective may use many circuits/shots; calibration and validation cost count. SPSA is not a quantum natural-gradient metric update.\n\n- Check gradient variance against shot resolution and complete held-out instance splits.\n- Pin software versions and compare cost-matched controls; no blanket advantage claim.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "markdown_path": "markdown/spsa.md",
+      "html_path": "html/cards/spsa.html",
+      "source_sha256": "2ebdbcafa3da8cb7ecc54a5e5621dd5d773b65471499aca587f2fa99566b5e88",
+      "body_markdown": "# Simultaneous perturbation stochastic approximation\n\n## Method scope\n\nEstimate an update direction from two perturbed objective acquisitions.\n\n## Inputs\n\nNoisy objective, parameter vector, random sign directions and gain schedules\n\n## Outputs\n\nPerturbation-based gradient estimate and parameter update\n\n## Fitting and inference\n\n{\n  \"fitting\": \"iterative_parameter_optimization\",\n  \"inference\": \"parameter_update\"\n}\n\n## Evaluation and limitations\n\nEach objective may use many circuits/shots; calibration and validation cost count. SPSA is not a quantum natural-gradient metric update.\n\n- Check gradient variance against shot resolution and complete held-out instance splits.\n- Pin software versions and compare cost-matched controls; no blanket advantage claim.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.\n\n## References and evidence\n\n[\n  {\n    \"title\": \"SPSA - Qiskit Algorithms 0.4.0\",\n    \"url\": \"https://qiskit-community.github.io/qiskit-algorithms/stubs/qiskit_algorithms.optimizers.SPSA.html\",\n    \"status\": \"web_reviewed\",\n    \"accessed\": \"2026-12-04\",\n    \"supports\": \"Official SPSA implementation reference; two perturbed objective evaluations estimate an update direction, not a quantum Fisher metric. Card-specific application: Estimate an update direction from two perturbed objective acquisitions.\",\n    \"review_depth\": \"source_identity_and_high_level_scope\"\n  }\n]"
+    },
+    {
+      "schema_version": 1,
+      "id": "trainable-kernel",
+      "name": "Trainable fidelity kernel",
+      "card_version": "1.0.1",
+      "family": "kernels",
+      "entry_type": "statistical_model",
+      "summary": "Tune a quantum feature representation within the allowed training split.",
+      "review_status": "draft",
+      "updated": "2026-12-04",
+      "coverage_reviewed": "2026-12-04",
+      "introduced": {
+        "value": null,
+        "precision": "unknown",
+        "kind": "unresolved",
+        "source": null,
+        "note": "No earliest-introduction claim established; current documentation/review date is separate."
+      },
+      "modalities": [
+        "classical data/quantum states/learned outputs"
+      ],
+      "tasks": [
+        "kernels"
+      ],
+      "aliases": [],
+      "input_signature": "Parameterized feature map, training labels and alignment/loss objective",
+      "output_signature": "Fitted kernel parameters and test Gram estimates",
+      "fitting_kind": "quantum_feature_map_and_classical_kernel_loss_optimization",
+      "inference_kind": "fitted_kernel_estimation",
+      "application_scope": "Tune a quantum feature representation within the allowed training split.",
+      "local_readiness": "catalogue_only",
+      "local_readiness_basis": "Primary method/official implementation record reviewed; no local execution or fitted artifact established by this catalog.",
+      "local_sources": [],
+      "references": [
+        {
+          "title": "Qiskit Machine Learning 0.9.1",
+          "url": "https://stfc.github.io/qiskit-machine-learning/",
+          "status": "web_reviewed",
+          "accessed": "2026-12-04",
+          "supports": "Official quantum-kernel and neural-network software documentation; interfaces do not establish generalization or quantum advantage. Card-specific application: Tune a quantum feature representation within the allowed training split.",
+          "review_depth": "source_identity_and_high_level_scope"
+        }
+      ],
+      "artifact": {
+        "status": "not_registered",
+        "uri": null,
+        "sha256": null,
+        "parameter_count": null,
+        "checkpoint_bytes": null,
+        "license": null
+      },
+      "mlflow": {
+        "registered_model_name": "qml-trainable-kernel",
+        "run_id": null,
+        "model_version": null,
+        "artifact_uri": null,
+        "dataset_digest": null
+      },
+      "use_case_role": "Statistical model",
+      "evaluation": "Kernel tuning on test labels leaks information; optimization adds circuit cost.\n\n- Freeze preprocessing, Gram centering, PSD handling and all training-only choices.\n- Compare classical kernels under the same split and data-access budget.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "limitation": "Kernel tuning on test labels leaks information; optimization adds circuit cost.\n\n- Freeze preprocessing, Gram centering, PSD handling and all training-only choices.\n- Compare classical kernels under the same split and data-access budget.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "markdown_path": "markdown/trainable-kernel.md",
+      "html_path": "html/cards/trainable-kernel.html",
+      "source_sha256": "b7990e1ada09cf5629eb5ffe4713915cbb1d135d83012ce7d10ecc52a11181a2",
+      "body_markdown": "# Trainable fidelity kernel\n\n## Method scope\n\nTune a quantum feature representation within the allowed training split.\n\n## Inputs\n\nParameterized feature map, training labels and alignment/loss objective\n\n## Outputs\n\nFitted kernel parameters and test Gram estimates\n\n## Fitting and inference\n\n{\n  \"fitting\": \"quantum_feature_map_and_classical_kernel_loss_optimization\",\n  \"inference\": \"fitted_kernel_estimation\"\n}\n\n## Evaluation and limitations\n\nKernel tuning on test labels leaks information; optimization adds circuit cost.\n\n- Freeze preprocessing, Gram centering, PSD handling and all training-only choices.\n- Compare classical kernels under the same split and data-access budget.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.\n\n## References and evidence\n\n[\n  {\n    \"title\": \"Qiskit Machine Learning 0.9.1\",\n    \"url\": \"https://stfc.github.io/qiskit-machine-learning/\",\n    \"status\": \"web_reviewed\",\n    \"accessed\": \"2026-12-04\",\n    \"supports\": \"Official quantum-kernel and neural-network software documentation; interfaces do not establish generalization or quantum advantage. Card-specific application: Tune a quantum feature representation within the allowed training split.\",\n    \"review_depth\": \"source_identity_and_high_level_scope\"\n  }\n]"
+    },
+    {
+      "schema_version": 1,
+      "id": "vqc",
+      "name": "Variational quantum classifier",
+      "card_version": "1.0.1",
+      "family": "variational",
+      "entry_type": "statistical_model",
+      "summary": "Fit a parameterized circuit for supervised classification.",
+      "review_status": "draft",
+      "updated": "2026-12-04",
+      "coverage_reviewed": "2026-12-04",
+      "introduced": {
+        "value": null,
+        "precision": "unknown",
+        "kind": "unresolved",
+        "source": null,
+        "note": "No earliest-introduction claim established; current documentation/review date is separate."
+      },
+      "modalities": [
+        "classical data/quantum states/learned outputs"
+      ],
+      "tasks": [
+        "variational"
+      ],
+      "aliases": [],
+      "input_signature": "Labels, feature encoding, ansatz and loss",
+      "output_signature": "Trained classifier with measured outputs",
+      "fitting_kind": "supervised_variational_training",
+      "inference_kind": "measured_classification",
+      "application_scope": "Fit a parameterized circuit for supervised classification.",
+      "local_readiness": "catalogue_only",
+      "local_readiness_basis": "Primary method/official implementation record reviewed; no local execution or fitted artifact established by this catalog.",
+      "local_sources": [],
+      "references": [
+        {
+          "title": "Qiskit Machine Learning 0.9.1",
+          "url": "https://stfc.github.io/qiskit-machine-learning/",
+          "status": "web_reviewed",
+          "accessed": "2026-12-04",
+          "supports": "Official quantum-kernel and neural-network software documentation; interfaces do not establish generalization or quantum advantage. Card-specific application: Fit a parameterized circuit for supervised classification.",
+          "review_depth": "source_identity_and_high_level_scope"
+        }
+      ],
+      "artifact": {
+        "status": "not_registered",
+        "uri": null,
+        "sha256": null,
+        "parameter_count": null,
+        "checkpoint_bytes": null,
+        "license": null
+      },
+      "mlflow": {
+        "registered_model_name": "qml-vqc",
+        "run_id": null,
+        "model_version": null,
+        "artifact_uri": null,
+        "dataset_digest": null
+      },
+      "use_case_role": "Statistical model",
+      "evaluation": "Training accuracy does not establish generalization or advantage over strong classical controls.\n\n- Check gradient chain rules, observable ranges, outcome aggregation and label controls.\n- Report quantum/classical parameters, circuit calls and held-out uncertainty.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "limitation": "Training accuracy does not establish generalization or advantage over strong classical controls.\n\n- Check gradient chain rules, observable ranges, outcome aggregation and label controls.\n- Report quantum/classical parameters, circuit calls and held-out uncertainty.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "markdown_path": "markdown/vqc.md",
+      "html_path": "html/cards/vqc.html",
+      "source_sha256": "50a5a237133b9ef8a6bc90418aa76b92b0cabc95686563ca4d053ca19965771c",
+      "body_markdown": "# Variational quantum classifier\n\n## Method scope\n\nFit a parameterized circuit for supervised classification.\n\n## Inputs\n\nLabels, feature encoding, ansatz and loss\n\n## Outputs\n\nTrained classifier with measured outputs\n\n## Fitting and inference\n\n{\n  \"fitting\": \"supervised_variational_training\",\n  \"inference\": \"measured_classification\"\n}\n\n## Evaluation and limitations\n\nTraining accuracy does not establish generalization or advantage over strong classical controls.\n\n- Check gradient chain rules, observable ranges, outcome aggregation and label controls.\n- Report quantum/classical parameters, circuit calls and held-out uncertainty.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.\n\n## References and evidence\n\n[\n  {\n    \"title\": \"Qiskit Machine Learning 0.9.1\",\n    \"url\": \"https://stfc.github.io/qiskit-machine-learning/\",\n    \"status\": \"web_reviewed\",\n    \"accessed\": \"2026-12-04\",\n    \"supports\": \"Official quantum-kernel and neural-network software documentation; interfaces do not establish generalization or quantum advantage. Card-specific application: Fit a parameterized circuit for supervised classification.\",\n    \"review_depth\": \"source_identity_and_high_level_scope\"\n  }\n]"
+    },
+    {
+      "schema_version": 1,
+      "id": "vqr",
+      "name": "Variational quantum regressor",
+      "card_version": "1.0.0",
+      "family": "variational",
+      "entry_type": "statistical_model",
+      "summary": "Train circuit expectations against continuous targets.",
+      "review_status": "draft",
+      "updated": "2026-12-04",
+      "coverage_reviewed": "2026-12-04",
+      "introduced": {
+        "value": null,
+        "precision": "unknown",
+        "kind": "unresolved",
+        "source": null,
+        "note": "No earliest-introduction claim established; current documentation/review date is separate."
+      },
+      "modalities": [
+        "classical data/quantum states/learned outputs"
+      ],
+      "tasks": [
+        "variational"
+      ],
+      "aliases": [],
+      "input_signature": "Continuous labels, observable output and scaling rule",
+      "output_signature": "Fitted bounded regression predictions",
+      "fitting_kind": "supervised_variational_training",
+      "inference_kind": "measured_regression",
+      "application_scope": "Train circuit expectations against continuous targets.",
+      "local_readiness": "catalogue_only",
+      "local_readiness_basis": "Primary method/official implementation record reviewed; no local execution or fitted artifact established by this catalog.",
+      "local_sources": [],
+      "references": [
+        {
+          "title": "Qiskit Machine Learning 0.9.1",
+          "url": "https://stfc.github.io/qiskit-machine-learning/",
+          "status": "web_reviewed",
+          "accessed": "2026-12-04",
+          "supports": "Official quantum-kernel and neural-network software documentation; interfaces do not establish generalization or quantum advantage. Card-specific application: Train circuit expectations against continuous targets.",
+          "review_depth": "source_identity_and_high_level_scope"
+        }
+      ],
+      "artifact": {
+        "status": "not_registered",
+        "uri": null,
+        "sha256": null,
+        "parameter_count": null,
+        "checkpoint_bytes": null,
+        "license": null
+      },
+      "mlflow": {
+        "registered_model_name": "qml-vqr",
+        "run_id": null,
+        "model_version": null,
+        "artifact_uri": null,
+        "dataset_digest": null
+      },
+      "use_case_role": "Statistical model",
+      "evaluation": "An observable's bounded range must match target scaling and extrapolation claims.\n\n- Check gradient chain rules, observable ranges, outcome aggregation and label controls.\n- Report quantum/classical parameters, circuit calls and held-out uncertainty.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "limitation": "An observable's bounded range must match target scaling and extrapolation claims.\n\n- Check gradient chain rules, observable ranges, outcome aggregation and label controls.\n- Report quantum/classical parameters, circuit calls and held-out uncertainty.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.",
+      "markdown_path": "markdown/vqr.md",
+      "html_path": "html/cards/vqr.html",
+      "source_sha256": "d6350791eb600599895141b42fd68670d3405622931df90e9c5de3bb6de80f32",
+      "body_markdown": "# Variational quantum regressor\n\n## Method scope\n\nTrain circuit expectations against continuous targets.\n\n## Inputs\n\nContinuous labels, observable output and scaling rule\n\n## Outputs\n\nFitted bounded regression predictions\n\n## Fitting and inference\n\n{\n  \"fitting\": \"supervised_variational_training\",\n  \"inference\": \"measured_regression\"\n}\n\n## Evaluation and limitations\n\nAn observable's bounded range must match target scaling and extrapolation claims.\n\n- Check gradient chain rules, observable ranges, outcome aggregation and label controls.\n- Report quantum/classical parameters, circuit calls and held-out uncertainty.\n- Source-reported performance and local saved results remain separate from new independent evaluation. Registry-created metrics: **not measured**.\n- Hold out complete physical instances, shots, trajectories, molecules, graphs or symmetry/equivalence groups as appropriate. Fit transforms/teachers only within the allowed training information contract.\n\n## References and evidence\n\n[\n  {\n    \"title\": \"Qiskit Machine Learning 0.9.1\",\n    \"url\": \"https://stfc.github.io/qiskit-machine-learning/\",\n    \"status\": \"web_reviewed\",\n    \"accessed\": \"2026-12-04\",\n    \"supports\": \"Official quantum-kernel and neural-network software documentation; interfaces do not establish generalization or quantum advantage. Card-specific application: Train circuit expectations against continuous targets.\",\n    \"review_depth\": \"source_identity_and_high_level_scope\"\n  }\n]"
+    },
+    {
+      "id": "ising-calibration",
+      "name": "NVIDIA Ising Calibration",
+      "short": "Ising Calibration",
+      "family": "hybrid",
+      "entry_type": "calibration_model",
+      "summary": "Classical vision-language assistance for quantum-device calibration workflows.",
+      "input_signature": "Calibration plots/measurements and supported textual task or tool context.",
+      "output_signature": "Calibration interpretations or proposed workflow/tool actions.",
+      "fit_procedure": "Use or adapt the named calibration model and task-specific data.",
+      "inference_procedure": "Run within a controlled calibration workflow; validate proposed settings against device measurements.",
+      "evaluation": "Evaluate calibration-plot interpretation with QCalEval-style tasks; separately test proposed calibration actions and resulting device metrics on the target hardware.",
+      "limitation": "A classical vision-language model, not a quantum neural network. Plot understanding and suggested tool actions do not establish correct or autonomous QPU control.",
+      "architecture": "Classical vision-language model integrated with calibration tools.",
+      "objective": "Use or adapt the named calibration model and task-specific data.",
+      "tasks": [
+        "QPU calibration assistance"
+      ],
+      "modalities": [
+        "calibration plot images",
+        "experiment context"
+      ],
+      "application_scope": "Classical vision-language assistance for quantum-device calibration workflows.",
+      "execution_role": "classical_ai_for_qpu",
+      "references": [
+        {
+          "title": "QCalEval: Benchmarking Vision-Language Models for Quantum Calibration Plot Understanding",
+          "url": "https://research.nvidia.com/publication/2026-04_qcaleval-benchmarking-vision-language-models-quantum-calibration-plot",
+          "publication_type": "technical_report",
+          "year": 2026,
+          "venue": "NVIDIA Research",
+          "authors": "Cao et al.",
+          "supports": "Calibration-plot interpretation benchmark; does not establish autonomous hardware-control success.",
+          "review_basis": "Official research publication abstract, author list and April 2026 publication date inspected; calibration-plot benchmark is separate from device actuation.",
+          "status": "web_reviewed",
+          "accessed": "2026-12-06",
+          "review_origin": "Studio primary-literature review"
+        },
+        {
+          "title": "NVIDIA Ising: model-family documentation",
+          "url": "https://developer.nvidia.com/ising",
+          "publication_type": "official_documentation",
+          "year": 2026,
+          "venue": "NVIDIA Developer",
+          "authors": "NVIDIA",
+          "supports": "Calibration and decoding model families and version-specific resources.",
+          "review_basis": "Primary publisher/author abstract or official model documentation inspected; no local replication.",
+          "accessed": "2026-12-06",
+          "review_origin": "Studio primary-literature review",
+          "status": "web_reviewed"
+        },
+        {
+          "title": "NVIDIA Ising introduces AI-powered workflows to build fault-tolerant quantum systems",
+          "url": "https://developer.nvidia.com/blog/nvidia-ising-introduces-ai-powered-workflows-to-build-fault-tolerant-quantum-systems",
+          "publication_type": "official_release",
+          "year": 2026,
+          "venue": "NVIDIA Technical Blog",
+          "authors": "Lubowe et al.",
+          "supports": "Separate calibration vision-language models and neural pre-decoding workflows; release claims are provider-reported.",
+          "review_basis": "Primary publisher/author abstract or official model documentation inspected; no local replication.",
+          "accessed": "2026-12-06",
+          "review_origin": "Studio primary-literature review",
+          "status": "web_reviewed"
+        }
+      ],
+      "local_readiness": "literature_only",
+      "local_readiness_basis": "Cited primary-source metadata/abstracts and author documentation reviewed; no local training, inference, replication or validation performed.",
+      "card_version": "1.0",
+      "updated": "2026-12-06",
+      "artifact": {
+        "status": "not_registered",
+        "uri": null,
+        "sha256": null,
+        "parameter_count": null,
+        "checkpoint_bytes": null,
+        "license": null
+      },
+      "pretrained_weights": null,
+      "qualified_for_live_trading": null,
+      "literature_review": {
+        "scope": "Classical vision-language assistance for quantum-device calibration workflows.",
+        "architecture": "Classical vision-language model integrated with calibration tools.",
+        "external_availability": "Official NVIDIA model-family documentation; verify the chosen calibration version.",
+        "evaluation_protocol": "Evaluate calibration-plot interpretation with QCalEval-style tasks; separately test proposed calibration actions and resulting device metrics on the target hardware.",
+        "limitations": "A classical vision-language model, not a quantum neural network. Plot understanding and suggested tool actions do not establish correct or autonomous QPU control.",
+        "local_validation": "Not performed. In progress describes the Studio concept card, not the maturity of the external publication or model.",
+        "classification_basis": "Classical AI supporting QPU operation, retained beside hybrid models with an explicit classical execution role; no quantum-ML advantage is claimed.",
+        "evaluation_basis": "Studio-recommended independent checks; the cited publication describes its own experiments. No local replication or validation was performed.",
+        "reviewed": "2026-12-06",
+        "provenance": "Studio-authored literature card; not imported from the standalone subject registry."
+      }
+    }
+  ],
+  "literature_reviewed": "2026-12-06",
+  "studio_selection": {
+    "policy": "Research-method selection; notebooks, local projects, examples and duplicate implementation configurations are excluded.",
+    "source_registry_sha256": "1426b4859adbe60ff1c5f9e6f5693959566f70c8ba5fc9f3633b9b669fe59584",
+    "selected_models": 26,
+    "reviewed": "2026-12-06"
+  }
+}

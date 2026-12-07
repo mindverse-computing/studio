@@ -1,2 +1,0 @@
-# studio
-Mindverse Studio

@@ -1,0 +1,536 @@
+{
+  "reference_reviews": {
+    "reviewed": "2026-12-04",
+    "scope": "Every current external citation has retrieved primary-source identity and high-level scope review. Not a full-text implementation audit or scientific reproduction.",
+    "sources": {
+      "https://arxiv.org/abs/0811.3171": {
+        "title": "Quantum algorithm for solving linear systems of equations",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/0811.3171",
+        "fragment_present": null,
+        "note": "Primary quantum linear-systems algorithm; output-state access, conditioning and matrix input assumptions are essential. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper",
+        "retrieval_sha256": "ce97a17cda1d39e58f750df45bbf64534d3d2c248438fbc02af4da0018bccbf1"
+      },
+      "https://arxiv.org/abs/1304.3061": {
+        "title": "A variational eigenvalue solver on a quantum processor",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1304.3061",
+        "fragment_present": null,
+        "note": "Primary variational eigensolver record; variational estimates require an ansatz, measured objective and classical optimization. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper",
+        "retrieval_sha256": "1975167e74ff52f23f5cc27a3885001d57a0279354c714aa791f1c5073009f33"
+      },
+      "https://arxiv.org/abs/1411.4028": {
+        "title": "A Quantum Approximate Optimization Algorithm",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1411.4028",
+        "fragment_present": null,
+        "note": "Primary approximate-optimization algorithm; finite-depth performance is instance- and parameter-dependent. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper",
+        "retrieval_sha256": "8b6e84033f07ed5582b002bb5d2d3cdb7e2a6a2f43e131fcc389871bad930bad"
+      },
+      "https://arxiv.org/abs/1606.02685": {
+        "title": "Optimal Hamiltonian Simulation by Quantum Signal Processing",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1606.02685",
+        "fragment_present": null,
+        "note": "Primary quantum signal processing Hamiltonian-simulation record; phase synthesis and polynomial error budgets matter. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper",
+        "retrieval_sha256": "cfddc482aba9306901e0fe9fc6d964345b991fe34c72eacfb723b795f3aed00c"
+      },
+      "https://arxiv.org/abs/1610.06546": {
+        "title": "Hamiltonian Simulation by Qubitization",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1610.06546",
+        "fragment_present": null,
+        "note": "Primary Hamiltonian qubitization framework; controlled access, normalization and synthesis overhead are part of the contract. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper",
+        "retrieval_sha256": "720b11be01387099063046bd6c0a3039f82840e8221e2e2d590815e8be160c44"
+      },
+      "https://arxiv.org/abs/1803.07128": {
+        "title": "Quantum machine learning in feature Hilbert spaces",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1803.07128",
+        "fragment_present": null,
+        "note": "Primary feature-Hilbert-space perspective on quantum learning; representation and information-access assumptions determine the learning problem. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper",
+        "retrieval_sha256": "f87c3067be59f5fccd84dc262ccf63b90b907d8652b11874029e1541b48fe842"
+      },
+      "https://arxiv.org/abs/1805.08138": {
+        "title": "Variational Quantum Computation of Excited States",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1805.08138",
+        "fragment_present": null,
+        "note": "Primary variational deflation record for excited states; overlap penalties and state quality need independent checks. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper",
+        "retrieval_sha256": "ca490d3806fc0880130b3423c196390359c7bb816bd759a1e146d8c7372f3934"
+      },
+      "https://arxiv.org/abs/1806.01838": {
+        "title": "Quantum singular value transformation and beyond: exponential improvements for quantum matrix arithmetics",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1806.01838",
+        "fragment_present": null,
+        "note": "Primary singular-value-transformation framework, block encodings and polynomial matrix transformations; not an installed fault-tolerant implementation. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper",
+        "retrieval_sha256": "7da62a7975a44f9dc023d783ce61eb2a22f43afeec7c0b60833a9ee06bc5fea5"
+      },
+      "https://arxiv.org/abs/1909.05820": {
+        "title": "Variational Quantum Linear Solver",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1909.05820",
+        "fragment_present": null,
+        "note": "Primary variational quantum linear-solver record; objective minimization and verified solution-state quality are distinct. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper",
+        "retrieval_sha256": "ddfd698921178c00936e251b5a7f26a4642784f57b5df0a2f7c2c75058ff1f4f"
+      },
+      "https://arxiv.org/abs/1912.05559": {
+        "title": "Iterative Quantum Amplitude Estimation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/1912.05559",
+        "fragment_present": null,
+        "note": "Primary iterative amplitude-estimation record; avoids a QPE evaluation register using adaptive amplification powers and statistical intervals. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper",
+        "retrieval_sha256": "0ff095227f8f53925ffed26d0f3622799a727ce52a18d1a702d6364b31cc4961"
+      },
+      "https://arxiv.org/abs/quant-ph/0005055": {
+        "title": "Quantum Amplitude Amplification and Estimation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/quant-ph/0005055",
+        "fragment_present": null,
+        "note": "Primary amplitude amplification/estimation framework; preparation and oracle costs remain explicit. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper",
+        "retrieval_sha256": "97107d5e13358def4ea60c7af08cbc3cfcc3406780ca5c8129d9d8ad75f0a6fe"
+      },
+      "https://arxiv.org/abs/quant-ph/0210064": {
+        "title": "A Quantum Random Walk Search Algorithm",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/quant-ph/0210064",
+        "fragment_present": null,
+        "note": "Primary quantum-walk search record for its specified graph construction; arbitrary graphs require separate analysis. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper",
+        "retrieval_sha256": "79660642d950b8136493ae21f01032a398a68e0a96731e308c1fb476d3bd7e90"
+      },
+      "https://arxiv.org/abs/quant-ph/9605043": {
+        "title": "A fast quantum mechanical algorithm for database search",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/quant-ph/9605043",
+        "fragment_present": null,
+        "note": "Primary search-algorithm record; query complexity assumes a specified coherent marking oracle. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper",
+        "retrieval_sha256": "731c6fe969fa6fb97d6f01ed34405170b2b71021bba19e6a1df2b123e2e173e1"
+      },
+      "https://arxiv.org/abs/quant-ph/9607014": {
+        "title": "A Quantum Algorithm for Finding the Minimum",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://arxiv.org/abs/quant-ph/9607014",
+        "fragment_present": null,
+        "note": "Primary minimum-finding framework; comparison-oracle access and bounded success probability remain explicit. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "primary_paper",
+        "retrieval_sha256": "22fda77f10411fef8f9a062ff3d1b9aa52b7ba2471cb99e8b8eaeb0432c47e2f"
+      },
+      "https://qiskit.github.io/qiskit-aer/stubs/qiskit_aer.AerSimulator.html": {
+        "title": "AerSimulator - Qiskit Aer 0.18.4",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://qiskit.github.io/qiskit-aer/stubs/qiskit_aer.AerSimulator.html",
+        "fragment_present": null,
+        "note": "Official classical simulator interfaces and simulation methods; classical execution is not quantum hardware or quantum advantage. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "f1e332fbbb5b8dd09ff45bf18310f21b8d49ca83ed1c8b5259c25360ad8b4bd0"
+      },
+      "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/multiple-systems/quantum-information": {
+        "title": "Quantum information | IBM Quantum Learning",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/multiple-systems/quantum-information",
+        "fragment_present": null,
+        "note": "Official multiple-system quantum information lesson; supports Bell-state preparation and joint information, not a SWAP-test interpretation. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "9b9477acdb7c2a0531a1b746810d5300a307a125bcc78e613c797e3dd087bb38"
+      },
+      "https://quantum.cloud.ibm.com/learning/en/courses/fundamentals-of-quantum-algorithms": {
+        "title": "Fundamentals of quantum algorithms — IBM Quantum Learning",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://quantum.cloud.ibm.com/learning/en/courses/fundamentals-of-quantum-algorithms",
+        "fragment_present": null,
+        "note": "Official course on query algorithms, Fourier/phase methods, factoring and search; educational context, not an earliest-priority claim. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "8a4620fd6144ec33a2d09ecfb7b297414b363f797bd65dcd81c49176848f084c"
+      },
+      "https://quantum.cloud.ibm.com/learning/en/courses/fundamentals-of-quantum-algorithms/phase-estimation-and-factoring/phase-estimation-procedure": {
+        "title": "The phase-estimation procedure | IBM Quantum Learning",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://quantum.cloud.ibm.com/learning/en/courses/fundamentals-of-quantum-algorithms/phase-estimation-and-factoring/phase-estimation-procedure",
+        "fragment_present": null,
+        "note": "Official explanation of controlled-eigenphase kickback; supports the interference mechanism, not a new phase-estimation run. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "c3fa4a7c18af1bc90dc97929a4c6e60a257b15d361b7e1dda200a23e21c6fb57"
+      },
+      "https://quantum.cloud.ibm.com/learning/en/courses/fundamentals-of-quantum-algorithms/quantum-query-algorithms/introduction": {
+        "title": "Introduction | IBM Quantum Learning",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "retrieved_via": "direct_verified_https",
+        "final_url": "https://quantum.cloud.ibm.com/learning/en/courses/fundamentals-of-quantum-algorithms/quantum-query-algorithms/introduction",
+        "fragment_present": null,
+        "note": "Official coherent Boolean query model; oracle construction and workspace cleanup are separate implementation responsibilities. Review depth: source identity and high-level relevance; version-specific reproduction and licensing remain open.",
+        "source_kind": "official_documentation",
+        "retrieval_sha256": "dc16fcb376618c491e536b2687b3886b2fb12e206de821398ac136dd00281835"
+      }
+    }
+  },
+  "sources": [
+    {
+      "title": "Quantum algorithm families — IBM Quantum",
+      "url": "https://quantum.cloud.ibm.com/learning/en/courses/fundamentals-of-quantum-algorithms",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Classification and method identity; no local replication or readiness promotion."
+    },
+    {
+      "title": "Quantum singular value transformation — Gilyén et al.",
+      "url": "https://arxiv.org/abs/1806.01838",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Classification and method identity; no local replication or readiness promotion."
+    }
+  ],
+  "research": [],
+  "resources": [
+    {
+      "title": "Quantum algorithm families — IBM Quantum",
+      "href": "https://quantum.cloud.ibm.com/learning/en/courses/fundamentals-of-quantum-algorithms",
+      "description": "Classification and method identity; no local replication or readiness promotion.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Quantum singular value transformation — Gilyén et al.",
+      "href": "https://arxiv.org/abs/1806.01838",
+      "description": "Classification and method identity; no local replication or readiness promotion.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Generalized Quantum Signal Processing",
+      "href": "https://doi.org/10.1103/PRXQuantum.5.020368",
+      "description": "General SU(2) signal processing and polynomial transformations; distinct from a trained neural model.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "A Quantum Approximate Optimization Algorithm",
+      "href": "https://arxiv.org/abs/1411.4028",
+      "description": "Alternating cost/mixer ansatz and original bounded-depth optimization framework.",
+      "kind": "Research paper or official method documentation"
+    }
+  ],
+  "config": {},
+  "use_cases": [
+    {
+      "name": "Circuit foundations and oracle tasks",
+      "question": "What problem is actually promised?",
+      "scope": "Interference, Bell decoding, reversible oracle construction and promised query algorithms have distinct outputs.",
+      "checks": [
+        "Test all tiny truth tables and promised/out-of-promise behavior.",
+        "Count coherent calls, reversible workspace and classical postprocessing."
+      ],
+      "entries": [
+        {
+          "id": "bernstein-vazirani",
+          "role": "Algorithm",
+          "fit": "Recover a linear parity string through phase kickback.",
+          "limit": "Oracle construction, bit ordering and readout error remain costs."
+        },
+        {
+          "id": "deutsch-jozsa",
+          "role": "Algorithm",
+          "fit": "Interfere uniform oracle queries and test the zero outcome.",
+          "limit": "Behavior outside the promise is not a valid classification guarantee."
+        },
+        {
+          "id": "deutsch",
+          "role": "Algorithm",
+          "fit": "Use interference to distinguish promised oracle classes.",
+          "limit": "The promise and coherent oracle are resources; no general black-box learning claim."
+        },
+        {
+          "id": "simon",
+          "role": "Algorithm",
+          "fit": "Collect orthogonal samples and solve over GF(2).",
+          "limit": "Requires the exact oracle promise and enough independent equations."
+        }
+      ]
+    },
+    {
+      "name": "Fourier, phase and arithmetic",
+      "question": "What spectral information can be extracted?",
+      "scope": "Coherent basis transforms and phase samples have different output contracts.",
+      "checks": [
+        "Verify bit order, controlled powers, modular arithmetic and eigenstate overlap.",
+        "Report precision, failure probability and total coherent depth."
+      ],
+      "entries": [
+        {
+          "id": "approx-qft",
+          "role": "Primitive",
+          "fit": "Omit small controlled rotations under an error budget.",
+          "limit": "Gate reduction must be checked against downstream algorithm error."
+        },
+        {
+          "id": "fourier-arithmetic",
+          "role": "Primitive",
+          "fit": "Apply controlled phases in a Fourier representation of a register.",
+          "limit": "Include carry/modulus conventions, approximation error and uncomputation."
+        },
+        {
+          "id": "iterative-qpe",
+          "role": "Algorithm",
+          "fit": "Trade control-register width for sequential measurements.",
+          "limit": "Feedback, repeated preparation and phase ambiguities must be budgeted."
+        },
+        {
+          "id": "qft",
+          "role": "Primitive",
+          "fit": "Implement a coherent discrete Fourier basis change.",
+          "limit": "It does not print the full classical Fourier transform efficiently."
+        },
+        {
+          "id": "qpe",
+          "role": "Algorithm",
+          "fit": "Resolve a unitary eigenphase with an inverse Fourier transform.",
+          "limit": "State preparation and controlled powers can dominate total cost."
+        },
+        {
+          "id": "shor",
+          "role": "Algorithm",
+          "fit": "Use periodicity to support classical factor extraction.",
+          "limit": "Toy compiled circuits are not scalable reversible arithmetic or cryptographic-scale runs."
+        }
+      ]
+    },
+    {
+      "name": "Search and estimation",
+      "question": "Do you need a candidate, a probability or a count?",
+      "scope": "Sampling, estimating and verifying an answer incur different costs.",
+      "checks": [
+        "Verify marked fraction, good-state definitions and sampling uncertainty.",
+        "Include preparation, inverse preparation, marking and final verification."
+      ],
+      "entries": [
+        {
+          "id": "amplitude-amplification",
+          "role": "Algorithm",
+          "fit": "Rotate in the good/bad subspace defined by A.",
+          "limit": "Requires coherent inverse preparation and reflections, not only classical samples."
+        },
+        {
+          "id": "amplitude-estimation",
+          "role": "Algorithm",
+          "fit": "Use phase information to estimate an amplitude.",
+          "limit": "Quantum-query scaling excludes oracle synthesis and classical output costs."
+        },
+        {
+          "id": "grover",
+          "role": "Algorithm",
+          "fit": "Alternate phase marking and inversion about the prepared state.",
+          "limit": "Success oscillates; unknown marked fraction and oracle cost matter."
+        },
+        {
+          "id": "hadamard-test",
+          "role": "Estimator",
+          "fit": "Interfere an ancilla to estimate a unitary expectation.",
+          "limit": "Controlled-U synthesis, shots and imaginary-component conventions matter."
+        },
+        {
+          "id": "iterative-amplitude-estimation",
+          "role": "Adaptive amplitude estimator without QPE",
+          "fit": "Adapt amplification powers and infer the success amplitude without a QPE register.",
+          "limit": "Sequential inference and deeper powers trade off resources; direct-sampling and algorithm intervals have different contracts."
+        },
+        {
+          "id": "minimum-finding",
+          "role": "Algorithm",
+          "fit": "Use repeated threshold search to improve a candidate.",
+          "limit": "A Grover primitive alone does not specify the complete adaptive minimum-finding algorithm."
+        },
+        {
+          "id": "quantum-counting",
+          "role": "Algorithm",
+          "fit": "Translate an amplitude estimate into a count.",
+          "limit": "Approximation, aliasing and failure probability need explicit guarantees."
+        },
+        {
+          "id": "quantum-walk",
+          "role": "Algorithm",
+          "fit": "Search through graph-specific coherent walk interference.",
+          "limit": "Graph structure, initial overlap and step/oracle costs prevent a universal search guarantee."
+        },
+        {
+          "id": "swap-test",
+          "role": "Estimator",
+          "fit": "Estimate fidelity through an ancilla interference circuit.",
+          "limit": "Two state preparations and controlled swaps may be expensive; global phase is unobservable."
+        }
+      ]
+    },
+    {
+      "name": "Matrix and Hamiltonian primitives",
+      "question": "Which matrix-access model makes the task meaningful?",
+      "scope": "Block encoding, conditioning and quantum output-state access are not free classical input/output.",
+      "checks": [
+        "Check normalization, polynomial domains, conditioning and residual/error bounds.",
+        "Count oracle synthesis, ancillas, repetitions and observable extraction."
+      ],
+      "entries": [
+        {
+          "id": "block-encoding",
+          "role": "Representation",
+          "fit": "Represent a nonunitary matrix inside a larger unitary.",
+          "limit": "Access to a dense classical matrix is not a free block-encoding oracle."
+        },
+        {
+          "id": "hhl",
+          "role": "Algorithm",
+          "fit": "Use eigenvalue estimation and reciprocal rotation for linear solving.",
+          "limit": "The result is a quantum state, not all solution-vector entries; conditioning/readout costs remain."
+        },
+        {
+          "id": "lcu",
+          "role": "Primitive",
+          "fit": "Coherently select and combine unitary terms.",
+          "limit": "Normalization, success amplification and synthesis costs are essential."
+        },
+        {
+          "id": "qsp",
+          "role": "Algorithm",
+          "fit": "Interleave signal applications with phase rotations.",
+          "limit": "Polynomial parity/boundedness and phase-synthesis accuracy must be checked."
+        },
+        {
+          "id": "qsvt",
+          "role": "Algorithm",
+          "fit": "Apply polynomial transformations to block-encoded operators.",
+          "limit": "Conditioning, normalization, approximation degree and output-state access limit claims."
+        },
+        {
+          "id": "qubitization",
+          "role": "Algorithm",
+          "fit": "Use a structured quantum walk to enable spectral transformations.",
+          "limit": "Oracle design and state preparation are included in a real resource estimate."
+        }
+      ]
+    },
+    {
+      "name": "Variational and classical controls",
+      "question": "Can a small reference certify the candidate?",
+      "scope": "Variational optimization and exact finite controls establish different evidence.",
+      "checks": [
+        "Check ansatz support, optimizer convergence, residuals and matched finite references.",
+        "Separate shot uncertainty, approximation bias and total optimization cost."
+      ],
+      "entries": [
+        {
+          "id": "qaoa",
+          "role": "Algorithm",
+          "fit": "Alternate problem and mixer evolutions to bias a cost distribution.",
+          "limit": "Finite-depth results are not optimality certificates or generic quantum advantage."
+        },
+        {
+          "id": "vqd",
+          "role": "Algorithm",
+          "fit": "Penalize overlap with previously approximated states.",
+          "limit": "Penalty choice and imperfect lower states can corrupt excited-state identification."
+        },
+        {
+          "id": "vqe",
+          "role": "Algorithm",
+          "fit": "Minimize measured energy with a classical optimizer.",
+          "limit": "Ansatz bias, optimizer failures and shot noise are separate errors."
+        },
+        {
+          "id": "vqls",
+          "role": "Algorithm",
+          "fit": "Optimize a parameterized state toward the linear-system target.",
+          "limit": "Small training loss must be connected to a solution error and normalization bound."
+        }
+      ]
+    },
+    {
+      "id": "generalized-signal-processing",
+      "name": "Generalized unitary polynomial transformation",
+      "question": "Does the synthesized GQSP sequence implement the requested bounded polynomial?",
+      "scope": "General SU(2) signal-processing constructions with an explicit unitary oracle.",
+      "checks": [
+        "Verify polynomial boundedness and completion assumptions.",
+        "Check the circuit against small classical matrix references.",
+        "Include phase synthesis, oracle construction and total query/gate costs."
+      ],
+      "limitation": "A formal query construction does not establish end-to-end speedup or remove state preparation and oracle costs.",
+      "entries": [
+        {
+          "id": "gqsp",
+          "role": "Quantum unitary polynomial-transformation method",
+          "fit": "Signal unitary/block encoding, target polynomial and precision specification.",
+          "limit": "Polynomial and access-model assumptions remain essential; query complexity is not end-to-end application speed-up."
+        }
+      ]
+    }
+  ],
+  "context": {
+    "lpm": "Oracles, interference, estimation, matrix access and resource-aware quantum algorithms."
+  },
+  "studio_path": "B-Quantum-AI/Algorithms/studio/index.html",
+  "studio_sha256": "2e28c5ad50311d9d8eb68bbad84722964362a36f9b0ca763feb6404eedc37822"
+}

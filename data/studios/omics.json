@@ -1,0 +1,1336 @@
+{
+  "reference_reviews": {
+    "reviewed": "2026-12-04",
+    "scope": "Complete external-reference audit of the current catalog and homepage editorial URLs; source-record and method-scope review only.",
+    "sources": {
+      "https://bioconductor.org/packages/release/bioc/html/ALDEx2.html": {
+        "title": "Bioconductor - ALDEx2",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://bioconductor.org/packages/release/bioc/html/ALDEx2.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://github.com/google-deepmind/alphafold": {
+        "title": "google-deepmind/alphafold: Open source code for AlphaFold 2.",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://github.com/google-deepmind/alphafold",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://doi.org/10.1038/s41586-021-03819-2": {
+        "title": "Highly accurate protein structure prediction with AlphaFold | Nature",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://www.nature.com/articles/s41586-021-03819-2?error=cookies_not_supported&code=07f0d9db-532a-46c0-8f42-5dfaf4f521fb",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://github.com/google-deepmind/alphafold3": {
+        "title": "google-deepmind/alphafold3: AlphaFold 3 inference pipeline.",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://github.com/google-deepmind/alphafold3",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://doi.org/10.1038/s41586-024-07487-w": {
+        "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3 | Nature",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://www.nature.com/articles/s41586-024-07487-w?error=cookies_not_supported&code=04127b4d-2865-43a8-92f8-d50275e83d76",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://www.nature.com/articles/s41586-025-10014-0": {
+        "title": "Advancing regulatory variant effect prediction with AlphaGenome | Nature",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://www.nature.com/articles/s41586-025-10014-0?error=cookies_not_supported&code=17bf0a7f-1bea-42a4-856e-e5767091de50",
+        "fragment_present": null,
+        "note": "Live family landing page emphasizes AlphaGenome 2. Replaced with the original AlphaGenome primary paper to preserve model identity."
+      },
+      "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/": {
+        "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease — Google DeepMind",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://www.bioconductor.org/packages/release/bioc/html/ANCOMBC.html": {
+        "title": "Bioconductor - ANCOMBC",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://www.bioconductor.org/packages/release/bioc/html/ANCOMBC.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://scikit-learn.org/stable/modules/clustering.html#k-means": {
+        "title": "scikit-learn: k-means clustering",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://scikit-learn.org/stable/modules/clustering.html#k-means",
+        "fragment_present": true,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://scikit-learn.org/stable/modules/decomposition.html#pca": {
+        "title": "scikit-learn: principal component analysis",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://scikit-learn.org/stable/modules/decomposition.html#pca",
+        "fragment_present": true,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://www.nature.com/articles/s41588-024-02053-6": {
+        "title": "Predicting RNA-seq coverage from DNA sequence as a unifying model of gene regulation | Nature Genetics",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://www.nature.com/articles/s41588-024-02053-6?error=cookies_not_supported&code=4066702e-d92d-40bd-b8f9-4da04050c3fb",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://arxiv.org/abs/2403.03234": {
+        "title": "[2403.03234] Caduceus: Bi-Directional Equivariant Long-Range DNA Sequence Modeling",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://arxiv.org/abs/2403.03234",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://cell2location.readthedocs.io/en/latest/": {
+        "title": "Welcome to cell2location’s documentation! — cell2location documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://cell2location.readthedocs.io/en/latest/",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://doi.org/10.1038/s41587-021-01139-4": {
+        "title": "Cell2location maps fine-grained cell types in spatial transcriptomics | Nature Biotechnology",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://www.nature.com/articles/s41587-021-01139-4?error=cookies_not_supported&code=91405ff3-5fec-4dc3-8911-0a9b8a5986fd",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://cellflow.readthedocs.io/en/stable/user/genapi/cellflow.model.CellFlow.html": {
+        "title": "cellflow.model.CellFlow - cellflow documentation Contents Menu Expand Light mode Dark mode Auto light/dark, in light mode Auto light/dark, in dark mode",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://cellflow.readthedocs.io/en/stable/user/genapi/cellflow.model.CellFlow.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://github.com/OmicsML/CellPLM": {
+        "title": "OmicsML/CellPLM: Official repo for CellPLM: Pre-training of Cell Language Model Beyond Single Cells.",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://github.com/OmicsML/CellPLM",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://cellrank.readthedocs.io/en/stable/": {
+        "title": "CellRank 2: Unified fate mapping in multiview single-cell data — cellrank",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://cellrank.readthedocs.io/en/stable/",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://doi.org/10.1038/s41592-024-02303-9": {
+        "title": "CellRank 2: unified fate mapping in multiview single-cell data | Nature Methods",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://www.nature.com/articles/s41592-024-02303-9?error=cookies_not_supported&code=aa5a959f-302d-4d5a-bd6a-acb0414df039",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://cpa-tools.readthedocs.io/en/latest/": {
+        "title": "CPA - Compositional Perturbation Autoencoder — cpa-tools",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://cpa-tools.readthedocs.io/en/latest/",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://stat.ethz.ch/R-manual/R-devel/library/survival/html/coxph.html": {
+        "title": "R: Fit Proportional Hazards Regression Model",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://stat.ethz.ch/R-manual/R-devel/library/survival/html/coxph.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://bioconductor.org/packages/release/bioc/html/DESeq2.html": {
+        "title": "Bioconductor - DESeq2",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://bioconductor.org/packages/release/bioc/html/DESeq2.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://docs.scvi-tools.org/en/stable/user_guide/models/destvi.html": {
+        "title": "DestVI — scvi-tools",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://docs.scvi-tools.org/en/stable/user_guide/models/destvi.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6735831/": {
+        "title": "DIABLO: an integrative approach for identifying key molecular drivers from multi-omics assays - PMC",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6735831/",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://arxiv.org/abs/2306.15006": {
+        "title": "[2306.15006] DNABERT-2: Efficient Foundation Model and Benchmark For Multi-Species Genome",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://arxiv.org/abs/2306.15006",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression": {
+        "title": "scikit-learn: logistic regression",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression",
+        "fragment_present": true,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.RidgeClassifier.html": {
+        "title": "RidgeClassifier — scikit-learn 1.9.1 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.RidgeClassifier.html",
+        "fragment_present": null,
+        "note": "Scoped the classifier card to the ridge-classification API. Separate RNA-to-protein regression cards retain ridge-regression documentation; no implementation identity is claimed."
+      },
+      "https://bioconductor.org/packages/release/bioc/html/edgeR.html": {
+        "title": "Bioconductor - edgeR",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://bioconductor.org/packages/release/bioc/html/edgeR.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://scikit-learn.org/stable/modules/linear_model.html#elastic-net": {
+        "title": "scikit-learn: elastic net",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://scikit-learn.org/stable/modules/linear_model.html#elastic-net",
+        "fragment_present": true,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://www.nature.com/articles/s41592-021-01252-x": {
+        "title": "Effective gene expression prediction from sequence by integrating long-range interactions | Nature Methods",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://www.nature.com/articles/s41592-021-01252-x?error=cookies_not_supported&code=cf102d4d-a915-4f51-b051-d442feb14c68",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://github.com/Biohub/esm-archive": {
+        "title": "ESM-2 and ESMFold: archived author implementation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://github.com/Biohub/esm-archive",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://github.com/Biohub/esm/blob/main/_assets/ESM3_README.md": {
+        "title": "Biohub ESM3: author model-specific README",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://github.com/Biohub/esm/blob/main/_assets/ESM3_README.md",
+        "fragment_present": null,
+        "note": "Repository root now emphasizes ESMC/ESMFold2. Replaced with the author-maintained ESM3-specific README."
+      },
+      "https://github.com/arcinstitute/evo2": {
+        "title": "ArcInstitute/evo2: Genome modeling and design across all domains of life",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://github.com/arcinstitute/evo2",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://github.com/opencobra/cobrapy": {
+        "title": "opencobra/cobrapy: COBRApy is a package for constraint-based modeling of metabolic networks.",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://github.com/opencobra/cobrapy",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://github.com/snap-stanford/GEARS": {
+        "title": "snap-stanford/GEARS: GEARS is a geometric deep learning model that predicts outcomes of novel multi-gene perturbations",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://github.com/snap-stanford/GEARS",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://doi.org/10.1038/s41587-023-01905-6": {
+        "title": "Predicting transcriptional outcomes of novel multigene perturbations with GEARS | Nature Biotechnology",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://www.nature.com/articles/s41587-023-01905-6?error=cookies_not_supported&code=0232b9fe-b46f-464e-9216-4a186cd11e9e",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://geneformer.readthedocs.io/en/latest/": {
+        "title": "Geneformer: author documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://geneformer.readthedocs.io/en/latest/",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://gillespy2.readthedocs.io/en/latest/": {
+        "title": "Documentation for GillesPy2 1.8.3 — GillesPy2 1.8.3 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://gillespy2.readthedocs.io/en/latest/",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://scglue.readthedocs.io/en/latest/": {
+        "title": "Welcome to scglue’s documentation! — scglue 0.5.2 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://scglue.readthedocs.io/en/latest/",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://pytorch-geometric.readthedocs.io/en/latest/": {
+        "title": "PyG Documentation — pytorch_geometric documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://pytorch-geometric.readthedocs.io/en/latest/",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://portals.broadinstitute.org/harmony/": {
+        "title": "Fast, Sensitive, and Accurate Integration of Single Cell Data • harmony",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://portals.broadinstitute.org/harmony/",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://doi.org/10.1038/s41592-019-0619-0": {
+        "title": "Fast, sensitive and accurate integration of single-cell data with Harmony | Nature Methods",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://www.nature.com/articles/s41592-019-0619-0?error=cookies_not_supported&code=14be3c21-9303-419d-ae63-7a554bc35ed1",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://arxiv.org/abs/2306.15794": {
+        "title": "[2306.15794] HyenaDNA: Long-Range Genomic Sequence Modeling at Single Nucleotide Resolution",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://arxiv.org/abs/2306.15794",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://bioconductor.org/packages/release/bioc/html/iClusterPlus.html": {
+        "title": "Bioconductor - iClusterPlus",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://bioconductor.org/packages/release/bioc/html/iClusterPlus.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3671601/": {
+        "title": "JOINT AND INDIVIDUAL VARIATION EXPLAINED (JIVE) FOR INTEGRATED ANALYSIS OF MULTIPLE DATA TYPES - PMC",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3671601/",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://scikit-learn.org/stable/modules/kernel_ridge.html": {
+        "title": "1.3. Kernel ridge regression — scikit-learn 1.9.1 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://scikit-learn.org/stable/modules/kernel_ridge.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://scikit-learn.org/stable/modules/ensemble.html#voting-classifier": {
+        "title": "scikit-learn: voting classifier and soft-voting ensembles",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://scikit-learn.org/stable/modules/ensemble.html#voting-classifier",
+        "fragment_present": true,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://welch-lab.github.io/liger/": {
+        "title": "Linked Inference of Genomic Experimental Relationships • rliger",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://welch-lab.github.io/liger/",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://bioconductor.org/packages/release/bioc/html/limma.html": {
+        "title": "Bioconductor - limma",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://bioconductor.org/packages/release/bioc/html/limma.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3413483/": {
+        "title": "A Whole-Cell Computational Model Predicts Phenotype from Genotype - PMC",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3413483/",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://docs.sciml.ai/Catalyst/v14.2/faqs/": {
+        "title": "Catalyst v14.2 FAQ: mass-action reaction rate laws",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://docs.sciml.ai/Catalyst/v14.2/faqs/",
+        "fragment_present": null,
+        "note": "Replaced the broad landing page with versioned official mass-action rate-law examples and their convention notes."
+      },
+      "https://biofam.github.io/MOFA2/": {
+        "title": "MOFA | Multi-Omics Factor Analysis",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://biofam.github.io/MOFA2/",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://doi.org/10.1186/s13059-020-02015-1": {
+        "title": "MOFA+: a statistical framework for comprehensive integration of multi-modal single-cell data | Genome Biology | Springer Nature Link",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://link.springer.com/article/10.1186/s13059-020-02015-1?error=cookies_not_supported&code=49493d72-2469-4346-9798-e46b39717b93",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://cole-trapnell-lab.github.io/monocle3/": {
+        "title": "Monocle 3",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://cole-trapnell-lab.github.io/monocle3/",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://moscot.readthedocs.io/en/latest/": {
+        "title": "moscot documentation Contents Menu Expand Light mode Dark mode Auto light/dark, in light mode Auto light/dark, in dark mode",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://moscot.readthedocs.io/en/latest/",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://scikit-learn.org/stable/modules/neural_networks_supervised.html": {
+        "title": "1.17. Neural network models (supervised) — scikit-learn 1.9.1 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://scikit-learn.org/stable/modules/neural_networks_supervised.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://docs.scvi-tools.org/en/stable/user_guide/models/multivi.html": {
+        "title": "MultiVI — scvi-tools",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://docs.scvi-tools.org/en/stable/user_guide/models/multivi.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://doi.org/10.1038/s41592-023-01909-9": {
+        "title": "MultiVI: deep generative model for the integration of multimodal data | Nature Methods",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://www.nature.com/articles/s41592-023-01909-9?error=cookies_not_supported&code=f7382e13-910c-421a-ba85-09f0d3beee63",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://arxiv.org/abs/1806.07366": {
+        "title": "[1806.07366] Neural Ordinary Differential Equations",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://arxiv.org/abs/1806.07366",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://github.com/theislab/nicheformer": {
+        "title": "theislab/nicheformer: Repository for Nicheformer: a foundation model for single-cell and spatial omics",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://github.com/theislab/nicheformer",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://scikit-learn.org/stable/modules/decomposition.html#nmf": {
+        "title": "scikit-learn: nonnegative matrix factorization",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://scikit-learn.org/stable/modules/decomposition.html#nmf",
+        "fragment_present": true,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://www.nature.com/articles/s41592-024-02523-z": {
+        "title": "Nucleotide Transformer: building and evaluating robust foundation models for human genomics | Nature Methods",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://www.nature.com/articles/s41592-024-02523-z?error=cookies_not_supported&code=568348dd-14de-4391-8df3-167a0044b701",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://docs.scvi-tools.org/en/stable/user_guide/models/peakvi.html": {
+        "title": "PeakVI — scvi-tools",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://docs.scvi-tools.org/en/stable/user_guide/models/peakvi.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://arxiv.org/abs/1711.10561": {
+        "title": "[1711.10561] Physics Informed Deep Learning (Part I): Data-driven Solutions of Nonlinear Partial Differential Equations",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://arxiv.org/abs/1711.10561",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://mixomics.org/methods/spls-da/": {
+        "title": "(s)PLS-DA | mixOmics",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://mixomics.org/methods/spls-da/",
+        "fragment_present": null,
+        "note": "Old method page returned 404; replaced with the current official (s)PLS-DA page."
+      },
+      "https://github.com/dauparas/ProteinMPNN": {
+        "title": "dauparas/ProteinMPNN: Code for the ProteinMPNN paper",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://github.com/dauparas/ProteinMPNN",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://github.com/agemagician/ProtTrans": {
+        "title": "agemagician/ProtTrans: ProtTrans is providing state of the art pretrained language models for proteins. ProtTrans was trained on thousands of GPUs from Summit and hundreds of Google TPUs using Transformers Models.",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://github.com/agemagician/ProtTrans",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://scikit-learn.org/stable/modules/ensemble.html#forest": {
+        "title": "scikit-learn: random forests",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://scikit-learn.org/stable/modules/ensemble.html#forest",
+        "fragment_present": true,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://three-mode.leidenuniv.nl/pdf/k/kettenring1971bm.pdf": {
+        "title": "Kettenring (1971), Canonical Analysis of Several Sets of Variables",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://three-mode.leidenuniv.nl/pdf/k/kettenring1971bm.pdf",
+        "fragment_present": null,
+        "note": "Wrong DOI resolved to a 1974 meeting program. Replaced with Kettenring’s 1971 primary paper; accessible university copy used because canonical DOI 10.1093/biomet/58.3.433 returned 403."
+      },
+      "https://github.com/RosettaCommons/RFdiffusion": {
+        "title": "RosettaCommons/RFdiffusion: Code for running RFdiffusion",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://github.com/RosettaCommons/RFdiffusion",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://doi.org/10.1038/s41586-023-06415-8": {
+        "title": "De novo design of protein structure and function with RFdiffusion | Nature",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://www.nature.com/articles/s41586-023-06415-8?error=cookies_not_supported&code=1668352f-61e8-4108-8e3e-d495da496c05",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://scikit-learn.org/stable/modules/linear_model.html#ridge-regression": {
+        "title": "scikit-learn: ridge regression",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://scikit-learn.org/stable/modules/linear_model.html#ridge-regression",
+        "fragment_present": true,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://scikit-learn.org/stable/modules/generated/sklearn.cross_decomposition.PLSRegression.html": {
+        "title": "PLSRegression — scikit-learn 1.9.1 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://scikit-learn.org/stable/modules/generated/sklearn.cross_decomposition.PLSRegression.html",
+        "fragment_present": null,
+        "note": "The #pls anchor is absent; replaced with the precise PLSRegression API documenting PLS1/PLS2."
+      },
+      "https://docs.scvi-tools.org/en/stable/user_guide/models/scanvi.html": {
+        "title": "scANVI — scvi-tools",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://docs.scvi-tools.org/en/stable/user_guide/models/scanvi.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://scenic.aertslab.org/": {
+        "title": "SCENIC",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://scenic.aertslab.org/",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://doi.org/10.1038/nmeth.4463": {
+        "title": "SCENIC: single-cell regulatory network inference and clustering | Nature Methods",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://www.nature.com/articles/nmeth.4463?error=cookies_not_supported&code=060eab35-eca9-46bb-8c3a-cd1455c8945b",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://scenicplus.readthedocs.io/en/latest/": {
+        "title": "Welcome to SCENIC+’s documentation! — SCENIC+ 1.0a1 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://scenicplus.readthedocs.io/en/latest/",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://github.com/biomap-research/scFoundation": {
+        "title": "biomap-research/scFoundation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://github.com/biomap-research/scFoundation",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://pertpy.readthedocs.io/en/stable/tutorials/notebooks/scgen_perturbation_prediction.html": {
+        "title": "scGen - Perturbation response prediction — pertpy",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://pertpy.scverse.org/en/stable/tutorials/notebooks/scgen_perturbation_prediction.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://doi.org/10.1038/s41592-019-0494-8": {
+        "title": "scGen predicts single-cell perturbation responses | Nature Methods",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://www.nature.com/articles/s41592-019-0494-8?error=cookies_not_supported&code=132051f8-348a-490a-ac73-111aa24c0168",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://scgpt.readthedocs.io/en/latest/": {
+        "title": "scGPT: author documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://scgpt.readthedocs.io/en/latest/",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://www.nature.com/articles/s41467-025-58699-1": {
+        "title": "scPRINT: pre-training on 50 million cells allows robust gene network predictions | Nature Communications",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://www.nature.com/articles/s41467-025-58699-1?error=cookies_not_supported&code=e84f9c51-9d4d-4ac3-bf95-f7d9bddc979b",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://scvelo.readthedocs.io/en/stable/": {
+        "title": "scVelo - RNA velocity generalized through dynamical modeling — scVelo documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://scvelo.readthedocs.io/en/stable/",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://docs.scvi-tools.org/en/stable/user_guide/models/scvi.html": {
+        "title": "scVI — scvi-tools",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://docs.scvi-tools.org/en/stable/user_guide/models/scvi.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://satijalab.org/seurat/articles/weighted_nearest_neighbor_analysis.html": {
+        "title": "Weighted Nearest Neighbor Analysis • Seurat",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://satijalab.org/seurat/articles/weighted_nearest_neighbor_analysis.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://cran.r-project.org/web/packages/SNFtool/index.html": {
+        "title": "CRAN: Package SNFtool",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://cran.r-project.org/web/packages/SNFtool/index.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://doi.org/10.1038/nmeth.2810": {
+        "title": "Similarity network fusion for aggregating data types on a genomic scale | Nature Methods",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://www.nature.com/articles/nmeth.2810?error=cookies_not_supported&code=a5d90a81-b984-4384-b215-8c3783fecf3f",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://bioconductor.org/packages/release/bioc/html/slingshot.html": {
+        "title": "Bioconductor - slingshot",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://bioconductor.org/packages/release/bioc/html/slingshot.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://mixomics.org/methods/n-integration-methods/": {
+        "title": "N-Integration Methods | mixOmics",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://mixomics.org/methods/n-integration-methods/",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://arxiv.org/abs/1509.03580": {
+        "title": "[1509.03580] Discovering governing equations from data: Sparse identification of nonlinear dynamical systems",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://arxiv.org/abs/1509.03580",
+        "fragment_present": null,
+        "note": "PMC returned a browser-verification page; replaced with the accessible author preprint of the same SINDy work."
+      },
+      "https://github.com/Teichlab/SpatialDE": {
+        "title": "Teichlab/SpatialDE: Test genes for Spatial Variation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://github.com/Teichlab/SpatialDE",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://scikit-learn.org/stable/modules/svm.html": {
+        "title": "1.4. Support Vector Machines — scikit-learn 1.9.1 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://scikit-learn.org/stable/modules/svm.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://github.com/broadinstitute/Tangram": {
+        "title": "broadinstitute/Tangram: Spatial alignment of single cell transcriptomic data.",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://github.com/broadinstitute/Tangram",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://docs.scvi-tools.org/en/stable/user_guide/models/totalvi.html": {
+        "title": "totalVI — scvi-tools",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://docs.scvi-tools.org/en/stable/user_guide/models/totalvi.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://doi.org/10.1038/s41592-020-01050-x": {
+        "title": "Joint probabilistic modeling of single-cell multi-omic data with totalVI | Nature Methods",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://www.nature.com/articles/s41592-020-01050-x?error=cookies_not_supported&code=b37ec426-3129-4c24-bef9-26f733746b42",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://github.com/snap-stanford/UCE": {
+        "title": "snap-stanford/UCE: UCE is a zero-shot foundation model for single-cell gene expression data",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://github.com/snap-stanford/UCE",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://docs.scvi-tools.org/en/stable/user_guide/models/velovi.html": {
+        "title": "VeloVI — scvi-tools",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://docs.scvi-tools.org/en/stable/user_guide/models/velovi.html",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC2631488/": {
+        "title": "WGCNA: an R package for weighted correlation network analysis - PMC",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2631488/",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      },
+      "https://xgboost.readthedocs.io/en/stable/": {
+        "title": "XGBoost Documentation — xgboost 3.4.2 documentation",
+        "reviewed": "2026-12-04",
+        "access_mode": "primary_record",
+        "http_status": 200,
+        "final_url": "https://xgboost.readthedocs.io/en/stable/",
+        "fragment_present": null,
+        "note": "Primary record retrieved and matched to each linked card; see per-citation support. No empirical replication or artifact qualification."
+      }
+    }
+  },
+  "sources": [
+    {
+      "title": "Single-cell generative models — scvi-tools",
+      "url": "https://docs.scvi-tools.org/en/stable/user_guide/models/index.html",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Classification and method identity; no local replication or readiness promotion."
+    },
+    {
+      "title": "DESeq2 — Bioconductor",
+      "url": "https://bioconductor.org/packages/release/bioc/html/DESeq2.html",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Classification and method identity; no local replication or readiness promotion."
+    },
+    {
+      "title": "Statistical and machine learning methods — scikit-learn",
+      "url": "https://scikit-learn.org/stable/supervised_learning.html",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Classification and method identity; no local replication or readiness promotion."
+    },
+    {
+      "title": "DIABLO multiblock integration — author paper",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6735831/",
+      "checked": "2026-12-05",
+      "status": "primary_or_maintainer_source_reviewed",
+      "scope": "Published method identity and task; no local replication claim."
+    }
+  ],
+  "research": [],
+  "resources": [
+    {
+      "title": "Single-cell generative models — scvi-tools",
+      "href": "https://docs.scvi-tools.org/en/stable/user_guide/models/index.html",
+      "description": "Classification and method identity; no local replication or readiness promotion.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "DESeq2 — Bioconductor",
+      "href": "https://bioconductor.org/packages/release/bioc/html/DESeq2.html",
+      "description": "Classification and method identity; no local replication or readiness promotion.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Statistical and machine learning methods — scikit-learn",
+      "href": "https://scikit-learn.org/stable/supervised_learning.html",
+      "description": "Classification and method identity; no local replication or readiness promotion.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "DIABLO multiblock integration — author paper",
+      "href": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6735831/",
+      "description": "Published method identity and task; no local replication claim.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Advancing regulatory variant effect prediction with AlphaGenome",
+      "href": "https://www.nature.com/articles/s41586-025-10014-0",
+      "description": "Sequence-to-function prediction and regulatory variant-effect modeling; model identity and task scope, not clinical pathogenicity.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "AlphaGenome: official API and model documentation",
+      "href": "https://github.com/google-deepmind/alphagenome",
+      "description": "Author-maintained API usage, supported predictions and release-specific access.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "AlphaGenome 2: single-cell regulatory variant prediction",
+      "href": "https://deepmind.google/science/alphagenome/",
+      "description": "Cell-type-conditioned regulatory predictions and adaptation using single-cell context. Official page links the AlphaGenome 2 preprint.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "AlphaGenome Atlas: a high-resolution map of human DNA",
+      "href": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphagenome-atlas/",
+      "description": "Precomputed variant predictions and AVI score; establishes Atlas as a prediction resource, not another trained model.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "CellGemma model card",
+      "href": "https://gemma.ai/models/cellgemma/model-card/",
+      "description": "Residual gene prediction, baseline inputs, dataset-specific ExpressionDecoders and research-use limitations.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "href": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "description": "December 2026 release, intended perturbation-prediction use and experimentally followed-up research scope.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Predicting Transcriptional Responses to Diverse Perturbations with CellGemma",
+      "href": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf",
+      "description": "December 2026 research report; two-stage perturbation prediction and biological evaluation, not a complete cell simulation.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Effective gene expression prediction from sequence by integrating long-range interactions",
+      "href": "https://www.nature.com/articles/s41592-021-01252-x",
+      "description": "Sequence-to-regulatory-track prediction and long-range regulatory context; not direct patient-level interpretation.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Genome modeling and design across all domains of life with Evo 2",
+      "href": "https://arcinstitute.org/manuscripts/Evo2.pdf",
+      "description": "Genomic sequence modeling and generation; DNA language-model outputs are not perturbational cell-state predictions.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Genome modelling and design across all domains of life with Evo 2",
+      "href": "https://www.nature.com/articles/s41586-026-10176-5",
+      "description": "Published genomic language-model study; distinguished from the 2025 author manuscript.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "AI can now model and design the genetic code for all domains of life with Evo 2",
+      "href": "https://arcinstitute.org/news/evo2",
+      "description": "Author release, model availability and genomic pretraining scope.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Transfer learning enables predictions in network biology",
+      "href": "https://www.nature.com/articles/s41586-023-06139-9",
+      "description": "Rank-based transcriptome representation and context-specific transfer learning.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "PIE: Generalizing perturbation effects across unseen perturbations, contexts and datasets",
+      "href": "https://arcinstitute.org/news/pie",
+      "description": "Knowledge-informed perturbation-effect modeling; author release links the October 2026 preprint, code and checkpoints.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "PIE: official training and inference repository",
+      "href": "https://github.com/ArcInstitute/pie",
+      "description": "Perceiver IO, curated knowledge inputs, population-level perturbation outputs and independent PIE implementation.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "PIE: Generalizing perturbation effects across unseen perturbations, contexts and datasets",
+      "href": "https://doi.org/10.64898/2026.10.02.756297",
+      "description": "Population-level differential-expression classification and effect-size prediction with curated biological knowledge.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Large-scale foundation model on single-cell transcriptomics",
+      "href": "https://www.nature.com/articles/s41592-024-02305-7",
+      "description": "scFoundation expression pretraining and downstream adaptation; publisher metadata/abstract inspected.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "scFoundation: official implementation",
+      "href": "https://github.com/biomap-research/scFoundation",
+      "description": "Gene order, input processing, checkpoint selection and example adaptation interfaces.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "scGPT: toward building a foundation model for single-cell multi-omics using generative AI",
+      "href": "https://www.nature.com/articles/s41592-024-02201-0",
+      "description": "scGPT generative expression pretraining and downstream evaluation; publisher metadata/abstract inspected.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "Predicting cellular responses to perturbation across diverse contexts with State",
+      "href": "https://www.sciencedirect.com/science/article/pii/S0092867426009219",
+      "description": "Perturbation-response prediction across cellular contexts; published model scope and evaluation.",
+      "kind": "Research paper or official method documentation"
+    },
+    {
+      "title": "State: official model and inference repository",
+      "href": "https://github.com/ArcInstitute/state",
+      "description": "Separate State embedding and State transition workflows; code, checkpoint and usage conditions.",
+      "kind": "Research paper or official method documentation"
+    }
+  ],
+  "config": {},
+  "use_cases": [
+    {
+      "name": "Cohort prediction & assay translation",
+      "question": "What can aligned assays predict about a held-out cohort?",
+      "scope": "Subtype classification and cross-view regression require separate target definitions and metrics. Evaluate on independent donors and cohorts with assay, batch and confounding controls.",
+      "checks": [
+        "Group donors/cohorts before preprocessing and tune on validation only.",
+        "For classification use balanced accuracy and class recall; for protein prediction score observed targets in declared transformed units."
+      ],
+      "entries": [
+        {
+          "id": "rna-logistic",
+          "role": "Synthetic RNA baseline",
+          "fit": "Use train-only log-CPM features with logistic classification.",
+          "limit": "Generated subtype labels do not represent a clinical endpoint."
+        },
+        {
+          "id": "pls-da",
+          "role": "Synthetic supervised projection",
+          "fit": "Fit PLS-based subtype prediction.",
+          "limit": "Encoding classes for PLS does not make it an unsupervised integration method."
+        },
+        {
+          "id": "rna-pls-protein",
+          "role": "Synthetic cross-view projection",
+          "fit": "Fit PLS2 from RNA to protein.",
+          "limit": "Score observed protein targets; latent association is not causality."
+        }
+      ]
+    },
+    {
+      "name": "Multi-omics integration",
+      "question": "Which variation is shared across molecular views?",
+      "scope": "Latent factors, joint embeddings and similarity graphs have different fitting and out-of-sample contracts. Validate biological structure independently of batch effects and known simulation labels.",
+      "checks": [
+        "Keep sample identities aligned across assays.",
+        "Separate fitting/selection from subtype-label evaluation; silhouette is representation-sensitive."
+      ],
+      "entries": [
+        {
+          "id": "mofa2",
+          "role": "Probabilistic factor reference",
+          "fit": "Infer interpretable multi-view latent factors.",
+          "limit": "Catalog-only locally; likelihoods and sample overlap must match."
+        },
+        {
+          "id": "snf",
+          "role": "Similarity-fusion reference",
+          "fit": "Fuse sample affinity networks.",
+          "limit": "Joint graph construction is not automatically inductive prediction."
+        },
+        {
+          "id": "jive",
+          "role": "Joint/individual decomposition reference",
+          "fit": "Separate joint from assay-specific low-rank structure.",
+          "limit": "Ranks and preprocessing govern the decomposition; not a causal partition."
+        }
+      ]
+    },
+    {
+      "name": "Single-cell & spatial integration",
+      "question": "What is the biological unit being integrated?",
+      "scope": "Cells, spots and donors differ. RNA counts, protein measurements and chromatin accessibility require compatible observation models; bulk-like matrices are not substitutes for cell assays.",
+      "checks": [
+        "Record organism, feature identifiers, raw-count requirements and paired versus unpaired cells.",
+        "Evaluate donor-held-out biology and batch removal together; check spatial reference mismatch."
+      ],
+      "entries": [
+        {
+          "id": "scvi",
+          "role": "Single-cell count-model reference",
+          "fit": "Model RNA counts with technical covariates.",
+          "limit": "No installed local adapter or trained checkpoint."
+        },
+        {
+          "id": "totalvi",
+          "role": "RNA/protein reference",
+          "fit": "Jointly model single-cell RNA and protein.",
+          "limit": "Requires the specified assay/count and background contract."
+        },
+        {
+          "id": "multivi",
+          "role": "RNA/accessibility reference",
+          "fit": "Integrate paired and unpaired single-cell modalities.",
+          "limit": "Not a generic imputer for arbitrary bulk-omics views."
+        },
+        {
+          "id": "seurat-wnn",
+          "role": "Weighted-neighbor reference",
+          "fit": "Combine modality-specific cell neighborhoods.",
+          "limit": "Neighbor weights do not imply a shared causal representation."
+        }
+      ]
+    },
+    {
+      "name": "Cell representation transfer",
+      "question": "What must match before adapting a cell foundation model?",
+      "scope": "Pretrained representations require a named checkpoint and assay-specific preprocessing. An embedding is not itself a validated phenotype prediction.",
+      "checks": [
+        "Check vocabulary, species, feature ordering, normalization and tokenization.",
+        "Audit pretraining overlap; compare with simpler baselines on held-out donors and cohorts."
+      ],
+      "entries": [
+        {
+          "id": "geneformer",
+          "role": "Rank/token representation reference",
+          "fit": "Inspect pretrained transcriptome representations.",
+          "limit": "Exact vocabulary and tokenizer matter; no local checkpoint imported."
+        },
+        {
+          "id": "scgpt",
+          "role": "Generative cell-model reference",
+          "fit": "Inspect task-specific fine-tuning and reference mapping.",
+          "limit": "Published task scope is not local performance evidence."
+        }
+      ]
+    },
+    {
+      "name": "Differential & cohort analysis",
+      "question": "Which changes survive a valid experimental design?",
+      "scope": "Differential testing and survival analysis are separate from prediction and integration. Biological replicates, confounders and outcome definitions determine the statistical question.",
+      "checks": [
+        "Use biological replicates and declare design/confounders, contrasts and multiplicity handling.",
+        "For survival record time origin, censoring and proportional-hazards assumptions."
+      ],
+      "entries": [
+        {
+          "id": "deseq2",
+          "role": "Count differential-analysis reference",
+          "fit": "Model RNA count differences with a declared design.",
+          "limit": "Do not substitute arbitrary scaled expression for the required count input."
+        },
+        {
+          "id": "edger",
+          "role": "Count differential-analysis reference",
+          "fit": "Inspect dispersion-aware RNA count analysis.",
+          "limit": "Replicate design and normalization must fit the study."
+        },
+        {
+          "id": "limma",
+          "role": "Linear differential-analysis reference",
+          "fit": "Explore linear modeling and voom where appropriate.",
+          "limit": "Precision weights and design assumptions depend on the assay."
+        },
+        {
+          "id": "cox",
+          "role": "Time-to-event reference",
+          "fit": "Fit a proportional-hazards model to survival outcomes.",
+          "limit": "No survival outcome or runnable adapter exists in the local bulk-like generator."
+        }
+      ]
+    },
+    {
+      "id": "regulatory-variant-triage",
+      "name": "Regulatory variant prioritization",
+      "question": "Which variants merit targeted functional follow-up?",
+      "scope": "Reference-build-aligned regulatory variant research.",
+      "checks": [
+        "Check alleles, build and biological context.",
+        "Separate atlas lookup from new model inference.",
+        "Validate priorities using independent functional evidence."
+      ],
+      "limitation": "Predicted regulatory impact is not clinical pathogenicity or causal proof.",
+      "entries": [
+        {
+          "id": "alphagenome",
+          "role": "Regulatory-track and allele-effect predictor",
+          "fit": "Reference or alternate DNA windows, organism, genomic coordinates and requested output tracks.",
+          "limit": "Regulatory scores do not establish disease causality or clinical pathogenicity."
+        },
+        {
+          "id": "alphagenome-atlas",
+          "role": "Precomputed variant-effect lookup resource",
+          "fit": "Human genomic variant identifiers, reference build and biological track/context selection.",
+          "limit": "A lookup score is not experimental confirmation, a causal estimate or a clinical classification."
+        },
+        {
+          "id": "alphagenome-2",
+          "role": "Cell-context regulatory predictor",
+          "fit": "Genomic sequence/variants and the required single-cell context representation.",
+          "limit": "Cell-context transfer is not a whole-cell simulation or evidence of clinical utility."
+        },
+        {
+          "id": "enformer",
+          "role": "Sequence-to-track regulatory baseline",
+          "fit": "Organism-specific DNA sequence windows aligned to genomic coordinates.",
+          "limit": "Long-range sequence context does not make an effect score a clinical or mechanistic conclusion."
+        }
+      ]
+    },
+    {
+      "id": "perturbation-response",
+      "name": "Cellular perturbation-response comparison",
+      "question": "How do response predictors transfer to unseen perturbations and cellular contexts?",
+      "scope": "Compare expression-response models using declared control/mean baselines and matched population-level summaries; CellGemma/State and PIE have different output resolutions.",
+      "checks": [
+        "Hold out perturbations and donor/context groups.",
+        "Check decoder and feature compatibility.",
+        "Compare gene-level changes and differential expression with simple baselines."
+      ],
+      "limitation": "Expression prediction is not whole-cell or patient-level treatment simulation.",
+      "entries": [
+        {
+          "id": "cellgemma",
+          "role": "Residual gene prediction plus a compatible expression decoder",
+          "fit": "Baseline expression, dataset mean-shift prediction and a structured perturbation/context prompt.",
+          "limit": "ExpressionDecoder compatibility and preprocessing matter; generated gene changes are research hypotheses, not treatment recommendations."
+        },
+        {
+          "id": "state",
+          "role": "Set-of-cells state-transition prediction",
+          "fit": "Control-cell expression, perturbation identity and cellular context with the documented feature mapping.",
+          "limit": "SE representation transfer and ST response prediction require different checkpoints and evaluations; gene expression does not describe all cellular processes or establish causal treatment efficacy."
+        },
+        {
+          "id": "pie",
+          "role": "Knowledge-conditioned population differential-expression prediction",
+          "fit": "Baseline cell-state data, perturbation description and the documented biological-knowledge representation.",
+          "limit": "Population-level screen readouts do not reconstruct individual-cell trajectories; performance depends on available knowledge and the held-out generalization setting."
+        }
+      ]
+    },
+    {
+      "id": "genomic-sequence-scoring",
+      "name": "Genomic sequence scoring",
+      "question": "Can a genomic language model rank sequence alternatives for the declared biological task?",
+      "scope": "Checkpoint-compatible genomic sequence likelihood and representation research.",
+      "checks": [
+        "Fix sequence window, strand and scoring convention.",
+        "Hold out homologous loci and compare task-specific baselines.",
+        "Use independent functional assays when interpreting variant scores."
+      ],
+      "limitation": "Sequence likelihood is not clinical pathogenicity or experimental function.",
+      "entries": [
+        {
+          "id": "evo-2",
+          "role": "Genomic language-model sequence scoring",
+          "fit": "Tokenized DNA sequence and a checkpoint-compatible sequence window or generation prefix.",
+          "limit": "Sequence plausibility does not establish regulatory function, safety or a cellular perturbation response."
+        }
+      ]
+    },
+    {
+      "id": "expression-representation-transfer",
+      "name": "Expression representation transfer",
+      "question": "Does an expression representation improve the selected downstream task?",
+      "scope": "Gene-aligned single-cell expression embeddings and adapted task heads.",
+      "checks": [
+        "Use the checkpoint gene vocabulary and normalization.",
+        "Hold out donors, batches and studies rather than individual cells.",
+        "Separate frozen probing from full model adaptation."
+      ],
+      "limitation": "A representation encoder does not itself establish causal perturbation response.",
+      "entries": [
+        {
+          "id": "scfoundation",
+          "role": "Single-cell expression representation encoder",
+          "fit": "Gene-aligned expression profiles with author-prescribed normalization and read-depth handling.",
+          "limit": "A pretrained expression representation does not automatically generalize across assays or validate perturbation responses."
+        }
+      ]
+    }
+  ],
+  "context": {
+    "lpm": "Assays, cells, sequences, cross-modal integration and perturbation models."
+  },
+  "studio_path": "B-Omics/studio/index.html",
+  "studio_sha256": "9d5806c2838672d6b4575cfe24eb38599a07c8495554e7e09a79fb5397896b03"
+}
