@@ -487,6 +487,6 @@
   "context": {
     "lpm": "Encodings, preparation, dynamics and observables with complete error budgets."
   },
-  "studio_path": "B-Quantum-AI/Simulation/studio/index.html",
+  "studio_path": "C-Quantum/Quantum-AI/Simulation/studio/index.html",
   "studio_sha256": "8f04f6030b88dda3f6e7827b9f2e5217f79a923193abf8e150999a6e3c9bbcff"
 }

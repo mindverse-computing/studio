@@ -388,6 +388,6 @@
   "context": {
     "lpm": "Differentiable programming, PINNs, neural operators and checkable scientific workflows."
   },
-  "studio_path": "A-Physics-AI/studio/index.html",
+  "studio_path": "A-Physics/Physics-AI/studio/index.html",
   "studio_sha256": "7b150913f7680a397f03e58676f2dce54cb7771d1356464d7f8086ed385d3766"
 }

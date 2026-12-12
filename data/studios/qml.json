@@ -482,6 +482,6 @@
   "context": {
     "lpm": "Encodings, kernels, measured predictors, quantum data and honest generalization."
   },
-  "studio_path": "B-Quantum-AI/QML/studio/index.html",
+  "studio_path": "C-Quantum/Quantum-AI/QML/studio/index.html",
   "studio_sha256": "2acd4662e6659b7870add4ea8db6ec5fa3fded3ddc6e9ce1f4cf984128b4adc5"
 }

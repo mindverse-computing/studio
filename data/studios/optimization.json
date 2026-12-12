@@ -349,6 +349,6 @@
   "context": {
     "lpm": "Representations, feasibility, circuit methods, annealing and classical controls."
   },
-  "studio_path": "B-Quantum-AI/Optimization/studio/index.html",
+  "studio_path": "C-Quantum/Quantum-AI/Optimization/studio/index.html",
   "studio_sha256": "d2f35bce4a9f7e846c58262b2437feeb96baac18e7af7b67fa669e6039ccef52"
 }

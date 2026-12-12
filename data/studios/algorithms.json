@@ -531,6 +531,6 @@
   "context": {
     "lpm": "Oracles, interference, estimation, matrix access and resource-aware quantum algorithms."
   },
-  "studio_path": "B-Quantum-AI/Algorithms/studio/index.html",
+  "studio_path": "C-Quantum/Quantum-AI/Algorithms/studio/index.html",
   "studio_sha256": "2e28c5ad50311d9d8eb68bbad84722964362a36f9b0ca763feb6404eedc37822"
 }

@@ -215,6 +215,6 @@
   "context": {
     "lpm": "Pricing references, learned surrogates, exercise conventions and hedging."
   },
-  "studio_path": "D-Finance/Options/studio/index.html",
+  "studio_path": "D-Finance/Econophysics-AI/Options/studio/index.html",
   "studio_sha256": "412d17c82c91b8221c0baa1dc8c11e2ad609c5c519816c9759728779298ea675"
 }

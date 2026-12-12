@@ -24,7 +24,7 @@
       "note": "Omics and BCI retain their own data, execution and validation contracts."
     },
     {
-      "id": "quantum-finance",
+      "id": "econophysics-ai",
       "name": "Econophysics AI",
       "color": "#e4b25f",
       "description": "Contracts, valuation, allocation and market mechanisms.",
@@ -35,7 +35,7 @@
       "name": "Math AI",
       "color": "#ed96b4",
       "description": "Mathematical structures, proof methods and quantum algorithm mathematics.",
-      "note": "Planned collections; no model catalog or reviewed implementations are available yet."
+      "note": "Collections in progress; no model catalog or reviewed implementations are available yet."
     }
   ],
   "subjects": [
@@ -84,7 +84,7 @@
     {
       "id": "physics-ai",
       "name": "Physics AI Methods",
-      "path": "A-Physics-AI",
+      "path": "A-Physics/Physics-AI",
       "pillar": "physics-ai",
       "group": "Physics AI Foundations",
       "description": "Differentiable programming, PINNs, neural operators and checkable scientific workflows.",
@@ -381,9 +381,9 @@
             "family": "transformers"
           }
         ],
-        "source_path": "A-Physics-AI/mind-map/model-mind-map/map-data.json",
+        "source_path": "A-Physics/Physics-AI/mind-map/model-mind-map/map-data.json",
         "source_sha256": "6ce1ddcbab37dba0c3b5b6e2f0a878807300a5ca206288b7c40024585964ae2f",
-        "curation_sha256": "a02c5ecb3f4002c4d58b42b0e909a9e5d389fafd3c5fcacb1ccd60dad32c7540",
+        "curation_sha256": "bc3b4c62631c921593c97656d8ea42c5bcfeb2722af6d621ddc09ec7ca0b8bb7",
         "reviewed": "2026-12-06",
         "basis": "Editorial research taxonomy informed by primary literature and official method documentation. Local notebooks, tutorials, project names and implementation infrastructure are excluded.",
         "sources": [
@@ -461,7 +461,7 @@
             "status": "web_reviewed"
           }
         ],
-        "literature_review_path": "W-Websites/Studio/website/tools/literature-review.json",
+        "literature_review_path": "Studio/lab/tools/literature-review.json",
         "literature_review_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df"
       },
       "studio": {
@@ -854,7 +854,7 @@
         "context": {
           "lpm": "Differentiable programming, PINNs, neural operators and checkable scientific workflows."
         },
-        "studio_path": "A-Physics-AI/studio/index.html",
+        "studio_path": "A-Physics/Physics-AI/studio/index.html",
         "studio_sha256": "7b150913f7680a397f03e58676f2dce54cb7771d1356464d7f8086ed385d3766"
       },
       "studio_enriched_models": 0,
@@ -1227,7 +1227,7 @@
         ],
         "source_path": "A-Physics/Fluid/mind-map/model-mind-map/map-data.json",
         "source_sha256": "e62dd1daf8f1789cd49d3e7f73633c3eb0b1d7f36f632ae6fb55481ce0117591",
-        "curation_sha256": "a02c5ecb3f4002c4d58b42b0e909a9e5d389fafd3c5fcacb1ccd60dad32c7540",
+        "curation_sha256": "bc3b4c62631c921593c97656d8ea42c5bcfeb2722af6d621ddc09ec7ca0b8bb7",
         "reviewed": "2026-12-06",
         "basis": "Editorial research taxonomy informed by primary literature and official method documentation. Local notebooks, tutorials, project names and implementation infrastructure are excluded.",
         "sources": [
@@ -1318,7 +1318,7 @@
             "status": "web_reviewed"
           }
         ],
-        "literature_review_path": "W-Websites/Studio/website/tools/literature-review.json",
+        "literature_review_path": "Studio/lab/tools/literature-review.json",
         "literature_review_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df"
       },
       "studio": {
@@ -2376,7 +2376,7 @@
         ],
         "source_path": "A-Physics/Plasma/mind-map/model-mind-map/map-data.json",
         "source_sha256": "b02e538021df56fb0e22b71316bb44ca23038f8d52c2c6260c3ed5bc949b8961",
-        "curation_sha256": "a02c5ecb3f4002c4d58b42b0e909a9e5d389fafd3c5fcacb1ccd60dad32c7540",
+        "curation_sha256": "bc3b4c62631c921593c97656d8ea42c5bcfeb2722af6d621ddc09ec7ca0b8bb7",
         "reviewed": "2026-12-06",
         "basis": "Editorial research taxonomy informed by primary literature and official method documentation. Local notebooks, tutorials, project names and implementation infrastructure are excluded.",
         "sources": [
@@ -2526,7 +2526,7 @@
             "review_origin": "Studio primary-literature review"
           }
         ],
-        "literature_review_path": "W-Websites/Studio/website/tools/literature-review.json",
+        "literature_review_path": "Studio/lab/tools/literature-review.json",
         "literature_review_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df"
       },
       "studio": {
@@ -3291,7 +3291,7 @@
     {
       "id": "algorithms",
       "name": "Quantum Algorithms",
-      "path": "B-Quantum-AI/Algorithms",
+      "path": "C-Quantum/Quantum-AI/Algorithms",
       "pillar": "quantum-ai",
       "group": "Quantum AI Foundations",
       "description": "Oracles, interference, estimation, matrix access and resource-aware quantum algorithms.",
@@ -3514,9 +3514,9 @@
             "family": "matrix"
           }
         ],
-        "source_path": "B-Quantum-AI/Algorithms/mind-map/model-mind-map/map-data.json",
+        "source_path": "C-Quantum/Quantum-AI/Algorithms/mind-map/model-mind-map/map-data.json",
         "source_sha256": "4c0ef381cf142cf44458d84d08dea78f3f74f7ff426d943548a814af9f77e868",
-        "curation_sha256": "a02c5ecb3f4002c4d58b42b0e909a9e5d389fafd3c5fcacb1ccd60dad32c7540",
+        "curation_sha256": "bc3b4c62631c921593c97656d8ea42c5bcfeb2722af6d621ddc09ec7ca0b8bb7",
         "reviewed": "2026-12-06",
         "basis": "Editorial research taxonomy informed by primary literature and official method documentation. Local notebooks, tutorials, project names and implementation infrastructure are excluded.",
         "sources": [
@@ -3561,7 +3561,7 @@
             "status": "web_reviewed"
           }
         ],
-        "literature_review_path": "W-Websites/Studio/website/tools/literature-review.json",
+        "literature_review_path": "Studio/lab/tools/literature-review.json",
         "literature_review_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df"
       },
       "studio": {
@@ -4097,7 +4097,7 @@
         "context": {
           "lpm": "Oracles, interference, estimation, matrix access and resource-aware quantum algorithms."
         },
-        "studio_path": "B-Quantum-AI/Algorithms/studio/index.html",
+        "studio_path": "C-Quantum/Quantum-AI/Algorithms/studio/index.html",
         "studio_sha256": "2e28c5ad50311d9d8eb68bbad84722964362a36f9b0ca763feb6404eedc37822"
       },
       "studio_enriched_models": 0,
@@ -4117,7 +4117,7 @@
     {
       "id": "optimization",
       "name": "Quantum Optimization",
-      "path": "B-Quantum-AI/Optimization",
+      "path": "C-Quantum/Quantum-AI/Optimization",
       "pillar": "quantum-ai",
       "group": "Quantum AI Foundations",
       "description": "Representations, feasibility, circuit methods, annealing and classical controls.",
@@ -4304,9 +4304,9 @@
             "family": "constrained-circuits"
           }
         ],
-        "source_path": "B-Quantum-AI/Optimization/mind-map/model-mind-map/map-data.json",
+        "source_path": "C-Quantum/Quantum-AI/Optimization/mind-map/model-mind-map/map-data.json",
         "source_sha256": "dc030371db46201f40568c97c4d8f620ab9c9f8030c0bb025f787571fbc84b4e",
-        "curation_sha256": "a02c5ecb3f4002c4d58b42b0e909a9e5d389fafd3c5fcacb1ccd60dad32c7540",
+        "curation_sha256": "bc3b4c62631c921593c97656d8ea42c5bcfeb2722af6d621ddc09ec7ca0b8bb7",
         "reviewed": "2026-12-06",
         "basis": "Editorial research taxonomy informed by primary literature and official method documentation. Local notebooks, tutorials, project names and implementation infrastructure are excluded.",
         "sources": [
@@ -4351,7 +4351,7 @@
             "status": "web_reviewed"
           }
         ],
-        "literature_review_path": "W-Websites/Studio/website/tools/literature-review.json",
+        "literature_review_path": "Studio/lab/tools/literature-review.json",
         "literature_review_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df"
       },
       "studio": {
@@ -4705,7 +4705,7 @@
         "context": {
           "lpm": "Representations, feasibility, circuit methods, annealing and classical controls."
         },
-        "studio_path": "B-Quantum-AI/Optimization/studio/index.html",
+        "studio_path": "C-Quantum/Quantum-AI/Optimization/studio/index.html",
         "studio_sha256": "d2f35bce4a9f7e846c58262b2437feeb96baac18e7af7b67fa669e6039ccef52"
       },
       "studio_enriched_models": 0,
@@ -4725,7 +4725,7 @@
     {
       "id": "simulation",
       "name": "Quantum Simulation",
-      "path": "B-Quantum-AI/Simulation",
+      "path": "C-Quantum/Quantum-AI/Simulation",
       "pillar": "quantum-ai",
       "group": "Quantum AI Foundations",
       "description": "Encodings, preparation, dynamics and observables with complete error budgets.",
@@ -4980,9 +4980,9 @@
             "family": "variational"
           }
         ],
-        "source_path": "B-Quantum-AI/Simulation/mind-map/model-mind-map/map-data.json",
+        "source_path": "C-Quantum/Quantum-AI/Simulation/mind-map/model-mind-map/map-data.json",
         "source_sha256": "a06b3af20bec1385c510297adc9ef3169175f89c09b32084c726f01cce9500f0",
-        "curation_sha256": "a02c5ecb3f4002c4d58b42b0e909a9e5d389fafd3c5fcacb1ccd60dad32c7540",
+        "curation_sha256": "bc3b4c62631c921593c97656d8ea42c5bcfeb2722af6d621ddc09ec7ca0b8bb7",
         "reviewed": "2026-12-06",
         "basis": "Editorial research taxonomy informed by primary literature and official method documentation. Local notebooks, tutorials, project names and implementation infrastructure are excluded.",
         "sources": [
@@ -5014,7 +5014,7 @@
             "status": "web_reviewed"
           }
         ],
-        "literature_review_path": "W-Websites/Studio/website/tools/literature-review.json",
+        "literature_review_path": "Studio/lab/tools/literature-review.json",
         "literature_review_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df"
       },
       "studio": {
@@ -5506,7 +5506,7 @@
         "context": {
           "lpm": "Encodings, preparation, dynamics and observables with complete error budgets."
         },
-        "studio_path": "B-Quantum-AI/Simulation/studio/index.html",
+        "studio_path": "C-Quantum/Quantum-AI/Simulation/studio/index.html",
         "studio_sha256": "8f04f6030b88dda3f6e7827b9f2e5217f79a923193abf8e150999a6e3c9bbcff"
       },
       "studio_enriched_models": 0,
@@ -5530,7 +5530,7 @@
     {
       "id": "qml",
       "name": "Quantum Machine Learning",
-      "path": "B-Quantum-AI/QML",
+      "path": "C-Quantum/Quantum-AI/QML",
       "pillar": "quantum-ai",
       "group": "Quantum AI Foundations",
       "description": "Encodings, kernels, measured predictors, quantum data and honest generalization.",
@@ -5739,9 +5739,9 @@
             "family": "hybrid"
           }
         ],
-        "source_path": "B-Quantum-AI/QML/mind-map/model-mind-map/map-data.json",
+        "source_path": "C-Quantum/Quantum-AI/QML/mind-map/model-mind-map/map-data.json",
         "source_sha256": "ad1ce0e440f33402590da3c0cba22c99208c82977cf7314aca5e4ebd61e7eace",
-        "curation_sha256": "a02c5ecb3f4002c4d58b42b0e909a9e5d389fafd3c5fcacb1ccd60dad32c7540",
+        "curation_sha256": "bc3b4c62631c921593c97656d8ea42c5bcfeb2722af6d621ddc09ec7ca0b8bb7",
         "reviewed": "2026-12-06",
         "basis": "Editorial research taxonomy informed by primary literature and official method documentation. Local notebooks, tutorials, project names and implementation infrastructure are excluded.",
         "sources": [
@@ -5805,7 +5805,7 @@
             "status": "web_reviewed"
           }
         ],
-        "literature_review_path": "W-Websites/Studio/website/tools/literature-review.json",
+        "literature_review_path": "Studio/lab/tools/literature-review.json",
         "literature_review_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df"
       },
       "studio": {
@@ -6292,7 +6292,7 @@
         "context": {
           "lpm": "Encodings, kernels, measured predictors, quantum data and honest generalization."
         },
-        "studio_path": "B-Quantum-AI/QML/studio/index.html",
+        "studio_path": "C-Quantum/Quantum-AI/QML/studio/index.html",
         "studio_sha256": "2acd4662e6659b7870add4ea8db6ec5fa3fded3ddc6e9ce1f4cf984128b4adc5"
       },
       "studio_enriched_models": 0,
@@ -6625,7 +6625,7 @@
         ],
         "source_path": "C-Quantum/Error-Correction/mind-map/model-mind-map/map-data.json",
         "source_sha256": "8b77c42ec01dcf89d941caefa432364fc9d6dbaf87c998d8de13dcb75465dc22",
-        "curation_sha256": "a02c5ecb3f4002c4d58b42b0e909a9e5d389fafd3c5fcacb1ccd60dad32c7540",
+        "curation_sha256": "bc3b4c62631c921593c97656d8ea42c5bcfeb2722af6d621ddc09ec7ca0b8bb7",
         "reviewed": "2026-12-06",
         "basis": "Editorial research taxonomy informed by primary literature and official method documentation. Local notebooks, tutorials, project names and implementation infrastructure are excluded.",
         "sources": [
@@ -6717,7 +6717,7 @@
             "review_origin": "Studio primary-literature review"
           }
         ],
-        "literature_review_path": "W-Websites/Studio/website/tools/literature-review.json",
+        "literature_review_path": "Studio/lab/tools/literature-review.json",
         "literature_review_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df"
       },
       "studio": {
@@ -7757,7 +7757,7 @@
         ],
         "source_path": "C-Quantum/Generative-Quantum/mind-map/model-mind-map/map-data.json",
         "source_sha256": "d2f2f57279cec277248a556f78598f496a464b7066ec703f318544d68e30609e",
-        "curation_sha256": "a02c5ecb3f4002c4d58b42b0e909a9e5d389fafd3c5fcacb1ccd60dad32c7540",
+        "curation_sha256": "bc3b4c62631c921593c97656d8ea42c5bcfeb2722af6d621ddc09ec7ca0b8bb7",
         "reviewed": "2026-12-06",
         "basis": "Editorial research taxonomy informed by primary literature and official method documentation. Local notebooks, tutorials, project names and implementation infrastructure are excluded.",
         "sources": [
@@ -7886,7 +7886,7 @@
             "status": "web_reviewed"
           }
         ],
-        "literature_review_path": "W-Websites/Studio/website/tools/literature-review.json",
+        "literature_review_path": "Studio/lab/tools/literature-review.json",
         "literature_review_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df"
       },
       "studio": {
@@ -8895,7 +8895,7 @@
         ],
         "source_path": "C-Quantum/Chemistry/mind-map/model-mind-map/map-data.json",
         "source_sha256": "68b159085f79d277406c84cf7eb70692d47ef3c36cb9769afb4aa6e544ecb00e",
-        "curation_sha256": "a02c5ecb3f4002c4d58b42b0e909a9e5d389fafd3c5fcacb1ccd60dad32c7540",
+        "curation_sha256": "bc3b4c62631c921593c97656d8ea42c5bcfeb2722af6d621ddc09ec7ca0b8bb7",
         "reviewed": "2026-12-06",
         "basis": "Editorial research taxonomy informed by primary literature and official method documentation. Local notebooks, tutorials, project names and implementation infrastructure are excluded.",
         "sources": [
@@ -8992,7 +8992,7 @@
             "status": "web_reviewed"
           }
         ],
-        "literature_review_path": "W-Websites/Studio/website/tools/literature-review.json",
+        "literature_review_path": "Studio/lab/tools/literature-review.json",
         "literature_review_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df"
       },
       "studio": {
@@ -10275,7 +10275,7 @@
         ],
         "source_path": "C-Quantum/Matter/mind-map/model-mind-map/map-data.json",
         "source_sha256": "eb97016a401ad1f675cc2be1ca360c20d37f052842d4c15bf83b0edcb24aa60e",
-        "curation_sha256": "a02c5ecb3f4002c4d58b42b0e909a9e5d389fafd3c5fcacb1ccd60dad32c7540",
+        "curation_sha256": "bc3b4c62631c921593c97656d8ea42c5bcfeb2722af6d621ddc09ec7ca0b8bb7",
         "reviewed": "2026-12-06",
         "basis": "Editorial research taxonomy informed by primary literature and official method documentation. Local notebooks, tutorials, project names and implementation infrastructure are excluded.",
         "sources": [
@@ -10346,7 +10346,7 @@
             "status": "web_reviewed"
           }
         ],
-        "literature_review_path": "W-Websites/Studio/website/tools/literature-review.json",
+        "literature_review_path": "Studio/lab/tools/literature-review.json",
         "literature_review_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df"
       },
       "studio": {
@@ -11108,7 +11108,7 @@
       "source_reviewed": "2026-12-05"
     },
     {
-      "id": "quantum-field",
+      "id": "quantum-fields",
       "name": "Quantum Fields",
       "path": "C-Quantum/Fields",
       "pillar": "quantum-ai",
@@ -11449,7 +11449,7 @@
         ],
         "source_path": "B-Omics/mind-map/mind-map-ml/map-data.json",
         "source_sha256": "301fef2c8852131d8f20d79d3c2f4c61dd14e86b854756e87919cc34b1a56d3d",
-        "curation_sha256": "a02c5ecb3f4002c4d58b42b0e909a9e5d389fafd3c5fcacb1ccd60dad32c7540",
+        "curation_sha256": "bc3b4c62631c921593c97656d8ea42c5bcfeb2722af6d621ddc09ec7ca0b8bb7",
         "reviewed": "2026-12-06",
         "basis": "Editorial research taxonomy informed by primary literature and official method documentation. Local notebooks, tutorials, project names and implementation infrastructure are excluded.",
         "sources": [
@@ -11742,7 +11742,7 @@
             "status": "web_reviewed"
           }
         ],
-        "literature_review_path": "W-Websites/Studio/website/tools/literature-review.json",
+        "literature_review_path": "Studio/lab/tools/literature-review.json",
         "literature_review_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df"
       },
       "studio": {
@@ -13355,7 +13355,7 @@
         ],
         "source_path": "B-BCI/mind-map/BCI/mind-map-BCI-ml/map-data.json",
         "source_sha256": "f73d09e934dae8c51493c4a87553ccc469c5e3f2374844ff9ef0e5dc83045cd9",
-        "curation_sha256": "a02c5ecb3f4002c4d58b42b0e909a9e5d389fafd3c5fcacb1ccd60dad32c7540",
+        "curation_sha256": "bc3b4c62631c921593c97656d8ea42c5bcfeb2722af6d621ddc09ec7ca0b8bb7",
         "reviewed": "2026-12-06",
         "basis": "Editorial research taxonomy informed by primary literature and official method documentation. Local notebooks, tutorials, project names and implementation infrastructure are excluded.",
         "sources": [
@@ -13569,7 +13569,7 @@
             "status": "web_reviewed"
           }
         ],
-        "literature_review_path": "W-Websites/Studio/website/tools/literature-review.json",
+        "literature_review_path": "Studio/lab/tools/literature-review.json",
         "literature_review_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df"
       },
       "studio": {
@@ -15029,7 +15029,7 @@
     {
       "id": "econometrics",
       "name": "Econometrics",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "group": "Econophysics AI Foundation",
       "description": "A planned collection for regression, time series, identification and statistical inference in economic data.",
       "status": "planned",
@@ -15043,8 +15043,8 @@
     {
       "id": "options",
       "name": "Derivative Pricing",
-      "path": "D-Finance/Options",
-      "pillar": "quantum-finance",
+      "path": "D-Finance/Econophysics-AI/Options",
+      "pillar": "econophysics-ai",
       "group": "Econophysics AI Foundation",
       "description": "Pricing references, learned surrogates, exercise conventions and hedging.",
       "status": "connected",
@@ -15194,9 +15194,9 @@
             "family": "simulation"
           }
         ],
-        "source_path": "D-Finance/Options/mind-map/model-mind-map/map-data.json",
+        "source_path": "D-Finance/Econophysics-AI/Options/mind-map/model-mind-map/map-data.json",
         "source_sha256": "b2e5b74936145111ee4debc027aceca390bff29bb4af33f042b434956d6dfbd4",
-        "curation_sha256": "a02c5ecb3f4002c4d58b42b0e909a9e5d389fafd3c5fcacb1ccd60dad32c7540",
+        "curation_sha256": "bc3b4c62631c921593c97656d8ea42c5bcfeb2722af6d621ddc09ec7ca0b8bb7",
         "reviewed": "2026-12-06",
         "basis": "Editorial research taxonomy informed by primary literature and official method documentation. Local notebooks, tutorials, project names and implementation infrastructure are excluded.",
         "sources": [
@@ -15241,7 +15241,7 @@
             "status": "web_reviewed"
           }
         ],
-        "literature_review_path": "W-Websites/Studio/website/tools/literature-review.json",
+        "literature_review_path": "Studio/lab/tools/literature-review.json",
         "literature_review_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df"
       },
       "studio": {
@@ -15461,7 +15461,7 @@
         "context": {
           "lpm": "Pricing references, learned surrogates, exercise conventions and hedging."
         },
-        "studio_path": "D-Finance/Options/studio/index.html",
+        "studio_path": "D-Finance/Econophysics-AI/Options/studio/index.html",
         "studio_sha256": "412d17c82c91b8221c0baa1dc8c11e2ad609c5c519816c9759728779298ea675"
       },
       "studio_enriched_models": 0,
@@ -15481,8 +15481,8 @@
     {
       "id": "portfolio",
       "name": "Portfolio Optimization",
-      "path": "D-Finance/Portfolio",
-      "pillar": "quantum-finance",
+      "path": "D-Finance/Econophysics-AI/Portfolio",
+      "pillar": "econophysics-ai",
       "group": "Econophysics AI Foundation",
       "description": "Risk estimation, constrained allocation, costs and sequential decisions.",
       "status": "connected",
@@ -15684,9 +15684,9 @@
             "family": "rl"
           }
         ],
-        "source_path": "D-Finance/Portfolio/mind-map/model-mind-map/map-data.json",
+        "source_path": "D-Finance/Econophysics-AI/Portfolio/mind-map/model-mind-map/map-data.json",
         "source_sha256": "a2cad05f38bb500fe01e8a0443619a8f3678b5594c7e37a151ab0010deaf7e47",
-        "curation_sha256": "a02c5ecb3f4002c4d58b42b0e909a9e5d389fafd3c5fcacb1ccd60dad32c7540",
+        "curation_sha256": "bc3b4c62631c921593c97656d8ea42c5bcfeb2722af6d621ddc09ec7ca0b8bb7",
         "reviewed": "2026-12-06",
         "basis": "Editorial research taxonomy informed by primary literature and official method documentation. Local notebooks, tutorials, project names and implementation infrastructure are excluded.",
         "sources": [
@@ -15718,7 +15718,7 @@
             "status": "web_reviewed"
           }
         ],
-        "literature_review_path": "W-Websites/Studio/website/tools/literature-review.json",
+        "literature_review_path": "Studio/lab/tools/literature-review.json",
         "literature_review_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df"
       },
       "studio": {
@@ -15950,7 +15950,7 @@
         "context": {
           "lpm": "Risk estimation, constrained allocation, costs and sequential decisions."
         },
-        "studio_path": "D-Finance/Portfolio/studio/index.html",
+        "studio_path": "D-Finance/Econophysics-AI/Portfolio/studio/index.html",
         "studio_sha256": "02d1442281a48985c41d7e734118e1f9f198848a495baa9b71b9ce6282aba927"
       },
       "studio_enriched_models": 0,
@@ -15973,7 +15973,7 @@
       "id": "market",
       "name": "Market Surrogates",
       "path": "D-Finance/Market",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "group": "Econophysics Systems",
       "description": "Forecasts, macro states, synthetic agents and conditional scenario mechanisms.",
       "status": "connected",
@@ -16143,7 +16143,7 @@
         ],
         "source_path": "D-Finance/Market/mind-map/model-mind-map/map-data.json",
         "source_sha256": "d1a940266c5186664cbc88341b6b6d4ec24394bcdc84a9e763a2ff3a0b002a22",
-        "curation_sha256": "a02c5ecb3f4002c4d58b42b0e909a9e5d389fafd3c5fcacb1ccd60dad32c7540",
+        "curation_sha256": "bc3b4c62631c921593c97656d8ea42c5bcfeb2722af6d621ddc09ec7ca0b8bb7",
         "reviewed": "2026-12-06",
         "basis": "Editorial research taxonomy informed by primary literature and official method documentation. Local notebooks, tutorials, project names and implementation infrastructure are excluded.",
         "sources": [
@@ -16227,7 +16227,7 @@
             "status": "web_reviewed"
           }
         ],
-        "literature_review_path": "W-Websites/Studio/website/tools/literature-review.json",
+        "literature_review_path": "Studio/lab/tools/literature-review.json",
         "literature_review_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df"
       },
       "studio": {
@@ -16507,7 +16507,7 @@
       "id": "futures",
       "name": "Futures & Systematic Trading",
       "path": "D-Finance/Futures",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "group": "Econophysics Systems",
       "description": "Causal signals, contract accounting, volatility, term structure and execution research.",
       "status": "connected",
@@ -16689,7 +16689,7 @@
         ],
         "source_path": "D-Finance/Futures/model-mind-map/map-data.json",
         "source_sha256": "9587c5d1f658a7433a18b5d19880bc3bd067dd4481f6d72d3a566d81ed0af7e7",
-        "curation_sha256": "a02c5ecb3f4002c4d58b42b0e909a9e5d389fafd3c5fcacb1ccd60dad32c7540",
+        "curation_sha256": "bc3b4c62631c921593c97656d8ea42c5bcfeb2722af6d621ddc09ec7ca0b8bb7",
         "reviewed": "2026-12-06",
         "basis": "Editorial research taxonomy informed by primary literature and official method documentation. Local notebooks, tutorials, project names and implementation infrastructure are excluded.",
         "sources": [
@@ -16794,7 +16794,7 @@
             "status": "web_reviewed"
           }
         ],
-        "literature_review_path": "W-Websites/Studio/website/tools/literature-review.json",
+        "literature_review_path": "Studio/lab/tools/literature-review.json",
         "literature_review_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df"
       },
       "studio": {
@@ -17123,7 +17123,7 @@
     {
       "id": "quantum-finance",
       "name": "Quantum Finance",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "group": "Econophysics Systems",
       "description": "A planned collection for quantum and hybrid financial modeling with classical benchmarks and resource accounting.",
       "status": "planned",
@@ -17269,7 +17269,7 @@
         "shift_evaluation"
       ],
       "source_sha256": "a90cbf1e3f45b14d9268a19f99b2d015fd15590a43cc771d0fa078569a24463e",
-      "source_path": "A-Physics-AI/model-registry/registry.json",
+      "source_path": "A-Physics/Physics-AI/model-registry/registry.json",
       "local_sources": [
         "projects/UQ/UQ.md",
         "picture-book/docs/chapter-19-source-review.md"
@@ -17342,7 +17342,7 @@
         "marginal_coverage"
       ],
       "source_sha256": "9b81dfe3c254f7e003657eed5255e4f99b4386f9ba91e787fea7caad299c561e",
-      "source_path": "A-Physics-AI/model-registry/registry.json",
+      "source_path": "A-Physics/Physics-AI/model-registry/registry.json",
       "local_sources": [
         "projects/UQ/UQ.md",
         "picture-book/docs/chapter-19-source-review.md"
@@ -17415,7 +17415,7 @@
         "physics_residual_trial"
       ],
       "source_sha256": "5016c71655ba6efcee64037a694544c9bdb3074da93d4231b26f2e4aaacf52f4",
-      "source_path": "A-Physics-AI/model-registry/registry.json",
+      "source_path": "A-Physics/Physics-AI/model-registry/registry.json",
       "local_sources": [
         "picture-book/latex/chapters/02-multilayer-perceptrons.tex"
       ],
@@ -17486,7 +17486,7 @@
         "coordinate_field_regression"
       ],
       "source_sha256": "a54d795350d96098cd8c3e385948da8252617008fa6a7a639585ebb1cfac7c6f",
-      "source_path": "A-Physics-AI/model-registry/registry.json",
+      "source_path": "A-Physics/Physics-AI/model-registry/registry.json",
       "local_sources": [],
       "architecture": "Use γ(x)=[cos(2πBx), sin(2πBx)] or a stated equivalent convention before a coordinate MLP. B may be fixed random, deterministic or learned; those choices change the hypothesis and training task. Frequencies multiply spatial derivatives, so useful value-fitting bandwidth can simultaneously worsen residual conditioning.",
       "objective": "Fit values, derivatives or a composite physics loss under the same units and frequency convention; frequency selection is not evidence that the governing equation was enforced.",
@@ -17555,7 +17555,7 @@
         "coordinate_derivative_learning"
       ],
       "source_sha256": "faaeff8629cb296e8d48afbf478ad4662599eb45abc2b09c03a43df663c66726",
-      "source_path": "A-Physics-AI/model-registry/registry.json",
+      "source_path": "A-Physics/Physics-AI/model-registry/registry.json",
       "local_sources": [],
       "architecture": "Hidden activations are sin(ωWx+b), with initialization chosen to control activation statistics rather than reusing arbitrary ReLU settings. Periodic nonlinearities can represent high-frequency structure and differentiable derivative fields. A SIREN can be a field ansatz inside different inverse or PDE objectives; the architecture alone supplies neither a boundary condition nor a unique physical solution.",
       "objective": "Choose supervised signal loss, derivative fitting or a declared PDE residual. Compare all relevant terms at their physical scales; a lower value loss does not certify derivative fidelity.",
@@ -17624,7 +17624,7 @@
         "feature_backbone"
       ],
       "source_sha256": "bf5141fd7d796a71256910cac7757f9cac776439ab8a5d0286853f25863b2900",
-      "source_path": "A-Physics-AI/model-registry/registry.json",
+      "source_path": "A-Physics/Physics-AI/model-registry/registry.json",
       "local_sources": [],
       "architecture": "A block computes h_next=h+Fθ(h), optionally projecting the skip when dimensions change. The identity pathway changes optimization and gradient propagation. Its residual is a learned feature correction, not automatically a time derivative, PDE residual or integrator increment. Physical semantics must be assigned by the task and output head.",
       "objective": "Use task-specific supervised field/rate loss or a separately defined physics regularizer. Keep latent residual connections distinct from errors measured against equations.",
@@ -17693,7 +17693,7 @@
         "multiscale_backbone"
       ],
       "source_sha256": "73c25e5ca476fc51def7901c47a542d99f4f53e378ad695bdba9ebfa0442c2ac",
-      "source_path": "A-Physics-AI/model-registry/registry.json",
+      "source_path": "A-Physics/Physics-AI/model-registry/registry.json",
       "local_sources": [],
       "architecture": "A contracting path aggregates local context; an expanding path reconstructs spatial detail with encoder skip features. Cropping/padding and upsampling determine output alignment. For physics regression, field components, masks and boundary treatment must be added explicitly; the original segmentation setting does not supply PDE correctness.",
       "objective": "Fit supervised grid loss, optionally with a task-defined conservative/residual term. Use quadrature or component scaling when raw pixel MSE is not the scientific target.",
@@ -17762,7 +17762,7 @@
         "field_regression"
       ],
       "source_sha256": "b7679e28328075251efd41e762358f3dce12182a0c74f1ceedca360870357573",
-      "source_path": "A-Physics-AI/model-registry/registry.json",
+      "source_path": "A-Physics/Physics-AI/model-registry/registry.json",
       "local_sources": [],
       "architecture": "Scaled dot-product attention forms softmax(QKᵀ/√d_k)V, combined in multihead blocks with feed-forward maps and residual pathways. Scientific tokens may represent samples, patches, mesh entities or time steps. Positional features and masks determine what physical information the model can use. Generic attention does not itself enforce locality, causality, conservation or mesh invariance.",
       "objective": "Fit the declared task loss with target-appropriate masks. Temporal forecasting must exclude future target information; steady parameter-to-field tasks have a different information boundary.",
@@ -17832,7 +17832,7 @@
         "structured_input_output_regression"
       ],
       "source_sha256": "d3689a359fd4ac8f395261ae8c8b2596503d98cf7f50efb0c1d5d3c3bfc1946b",
-      "source_path": "A-Physics-AI/model-registry/registry.json",
+      "source_path": "A-Physics/Physics-AI/model-registry/registry.json",
       "local_sources": [],
       "architecture": "Input cross-attention writes information into a smaller latent set; latent self-attention processes that representation; output cross-attention reads latent information using query descriptors. Queries can encode requested positions or output types, but their semantics must be defined for the scientific task. A finite bottleneck limits retained information even when array sizes are flexible.",
       "objective": "Optimize task-conditioned output loss and any separately defined physical constraints. Query flexibility is an interface property, not a guarantee of unresolved-scale reconstruction.",
@@ -17902,7 +17902,7 @@
         "linear_attention_operator"
       ],
       "source_sha256": "5006cbb4cc4edb4988cc4acd4d0d6dffe1f20be8c9cf9957f509ddc7a9da6a46",
-      "source_path": "A-Physics-AI/model-registry/registry.json",
+      "source_path": "A-Physics/Physics-AI/model-registry/registry.json",
       "local_sources": [],
       "architecture": "The paper studies Fourier/Galerkin-inspired attention formulations. A representative Galerkin contraction is Q(KᵀV)/n with normalization choices, rather than applying a row-wise softmax to QKᵀ. Feature normalization and discrete sampling determine the interpreted bilinear aggregation. Calling an implementation Galerkin does not make it a conventional finite-element Galerkin solver.",
       "objective": "Train on instance-to-function outputs under a task-defined loss; optionally add physics terms as a separate experiment. Keep the exact attention variant fixed when comparing costs.",
@@ -17972,7 +17972,7 @@
         "slice_attention_operator"
       ],
       "source_sha256": "147366b2e3101eff0e4b01f451e590bca9835aaec765697314c6cfc30a186e19",
-      "source_path": "A-Physics-AI/model-registry/registry.json",
+      "source_path": "A-Physics/Physics-AI/model-registry/registry.json",
       "local_sources": [],
       "architecture": "Learned assignments pool points into a finite number of slice tokens intended to summarize physical states; attention acts among slices; deslicing maps processed token information back to points. The slice count and assignment normalization control the information bottleneck. Geometry flexibility in the representation does not prove extrapolation to arbitrary shapes or boundary conditions.",
       "objective": "Fit a supervised PDE-solution task or a clearly declared extension with physics losses. Distinguish learned slicing from a physical partition or derived coarse-graining law.",
@@ -18055,7 +18055,7 @@
         "query_field_prediction"
       ],
       "source_sha256": "1b4703940618eab2ae5d2a22d7614f94acd7a56a19350ccccba567838199f913",
-      "source_path": "A-Physics-AI/model-registry/registry.json",
+      "source_path": "A-Physics/Physics-AI/model-registry/registry.json",
       "local_sources": [
         "projects/DeepONet/DeepONet.md",
         "picture-book/latex/chapters/17-deeponet.tex"
@@ -18146,7 +18146,7 @@
         "field_family_prediction"
       ],
       "source_sha256": "6763175d72592a94fe94468f69c40c500dcb2fab1ea853edfc5cd6bbe0f5d047",
-      "source_path": "A-Physics-AI/model-registry/registry.json",
+      "source_path": "A-Physics/Physics-AI/model-registry/registry.json",
       "local_sources": [
         "projects/FNO/FNO.md",
         "picture-book/latex/chapters/15-fourier-neural-operators.tex"
@@ -18230,7 +18230,7 @@
         "grid_field_regression"
       ],
       "source_sha256": "100503d605160ecb420bf58021a6fa200c5960a1950ce392c7e5ca4fd4491d6b",
-      "source_path": "A-Physics-AI/model-registry/registry.json",
+      "source_path": "A-Physics/Physics-AI/model-registry/registry.json",
       "local_sources": [],
       "architecture": "AFNO uses Fourier-domain token mixing with block-diagonal channel structure, weight sharing and sparsification/shrinkage. It is related to FNO but is a distinct mixer design rather than a synonym for arbitrary spectral convolution. The original paper emphasizes efficient token mixing; a scientific PDE model adds inputs, outputs, physical objectives and validation.",
       "objective": "Fit the downstream task while recording regularization and shrinkage settings. Compare task quality and cost with attention and FNO alternatives under matched token/feature sizes.",
@@ -18299,7 +18299,7 @@
         "field_family_prediction"
       ],
       "source_sha256": "246dfa063f53d9133054aea6faf7c6878dfb771a6a9d5b2bafb49e663bd5eaa9",
-      "source_path": "A-Physics-AI/model-registry/registry.json",
+      "source_path": "A-Physics/Physics-AI/model-registry/registry.json",
       "local_sources": [
         "picture-book/latex/chapters/16-adding-physics-to-neural-operators.tex"
       ],
@@ -18372,7 +18372,7 @@
         "field_family_prediction"
       ],
       "source_sha256": "dd7c3d8df6e3969847bb4f62ebd85572e0fabeb67bb921cec9839da7706fbb37",
-      "source_path": "A-Physics-AI/model-registry/registry.json",
+      "source_path": "A-Physics/Physics-AI/model-registry/registry.json",
       "local_sources": [],
       "architecture": "A U-shaped sequence reduces and expands latent spatial resolutions with skip connections, using neural-operator components instead of treating the entire design as an ordinary segmentation U-Net. The architecture encourages multiscale information exchange; interpolation, channel changes and skip compatibility still need explicit implementation. A variable-resolution interface is distinct from measured discretization transfer.",
       "objective": "Optimize supervised operator loss or a separately introduced physics objective. Compare with FNO, U-Net and reduced/simple references without selecting only favorable grids.",
@@ -18441,7 +18441,7 @@
         "integral_kernel_approximation"
       ],
       "source_sha256": "f220989d7eaf81117cb4d8eca625036694c21014bf61794daaf23e7afcfe16b7",
-      "source_path": "A-Physics-AI/model-registry/registry.json",
+      "source_path": "A-Physics/Physics-AI/model-registry/registry.json",
       "local_sources": [],
       "architecture": "A representative layer forms v_next(x)=σ(Wv(x)+Σ_j w_j κθ(x, x_j, a(x), a(x_j))v(x_j)). The weights w_j encode integration or sampling assumptions. Shared kernels support a function-space modeling intent, but omitting density/volume information can change the effective operator as points are refined or redistributed. This is distinct from generic adjacency-only classification GNNs.",
       "objective": "Train paired operator outputs or a declared physics-informed objective. Keep the numerical integration convention fixed when claiming discretization-consistent behavior.",
@@ -18511,7 +18511,7 @@
         "rollout_prediction"
       ],
       "source_sha256": "04e28323666c813b634c729f2138b885fd5073e5d5a3dad9455182db7d0fab08",
-      "source_path": "A-Physics-AI/model-registry/registry.json",
+      "source_path": "A-Physics/Physics-AI/model-registry/registry.json",
       "local_sources": [
         "projects/MeshGraphNet/MeshGraphNet.md",
         "picture-book/latex/chapters/18-graphs-meshes-and-physical-interaction.tex"
@@ -18584,7 +18584,7 @@
         "geometric_field_regression"
       ],
       "source_sha256": "53e9cb8f3e5a417f1a147ee0e381b08ea5b7c7c8fbb75da3f0362582f706c2ce",
-      "source_path": "A-Physics-AI/model-registry/registry.json",
+      "source_path": "A-Physics/Physics-AI/model-registry/registry.json",
       "local_sources": [
         "physics-AI-book/latex/part03-physical-structure-in-learned-models/chapters/ch08-conservation-symmetry-and-equivariance.tex"
       ],
@@ -18656,7 +18656,7 @@
         "localized_multiscale_regression"
       ],
       "source_sha256": "6d0b0b1e90d3b8865398049b40a2db58d03d4ca83b728c0147a9742269183356",
-      "source_path": "A-Physics-AI/model-registry/registry.json",
+      "source_path": "A-Physics/Physics-AI/model-registry/registry.json",
       "local_sources": [],
       "architecture": "Wavelet transforms separate coarse approximation and localized detail coefficients; learned kernel/mixing operations act in that representation before inverse reconstruction and nonlinear processing. The basis, filter lengths, level count and boundary extension alter represented features. A wavelet description does not eliminate discrete grid dependence or make discontinuities automatically accurate.",
       "objective": "Fit an operator regression or separately stated physics loss. Compare reconstructed fields and localized/physical observables rather than coefficient loss alone.",
@@ -18725,7 +18725,7 @@
         "grid_backbone"
       ],
       "source_sha256": "b71f4bb9ab0210baec618f8c8068f4ab93d5ed15a2f3b5c84b3d2202088f7e1a",
-      "source_path": "A-Physics-AI/model-registry/registry.json",
+      "source_path": "A-Physics/Physics-AI/model-registry/registry.json",
       "local_sources": [],
       "architecture": "Partition a grid into patches, flatten each patch and project it into an embedding; add positional information and transformer blocks. A scientific field decoder must reconstruct physical outputs rather than assume an image-classification head is suitable. Patch size controls the compression of local information and the attention token budget.",
       "objective": "Fit the declared scientific output loss. A classification pretraining objective is separate from a PDE surrogate or inverse-problem objective.",
@@ -18794,7 +18794,7 @@
         "latent_continuous_time_prediction"
       ],
       "source_sha256": "0ccf1f481945f46ccbf3c44981078e920d638d4c36a0e28ec7ec31059a7cad12",
-      "source_path": "A-Physics-AI/model-registry/registry.json",
+      "source_path": "A-Physics/Physics-AI/model-registry/registry.json",
       "local_sources": [],
       "architecture": "A neural CDE models dz_t=fθ(z_t)dX_t, where X is a chosen continuous interpolation of observed data. The control path allows later observations to affect latent dynamics, unlike a latent autonomous ODE specified only by its initial state. Interpolation, solver tolerances and observation availability define the actual model; using future observations to interpolate an online query can leak information.",
       "objective": "Fit forecast/classification/reconstruction loss with acquisition and temporal information contracts stated. Account for numerical-solver and interpolation sensitivities.",
@@ -18876,7 +18876,7 @@
         "forward_equation_constrained_field_fit"
       ],
       "source_sha256": "bd2a3c2ef548b6ba747a92246f337260a564b53d10925fbb21156f9f0ef5bf73",
-      "source_path": "A-Physics-AI/model-registry/registry.json",
+      "source_path": "A-Physics/Physics-AI/model-registry/registry.json",
       "local_sources": [
         "projects/PINN/PINN.md",
         "projects/PINN/PINN.ipynb",
@@ -18963,7 +18963,7 @@
         "identifiability_analysis"
       ],
       "source_sha256": "ce4832b2d2e46d3db8d285f5fddcc773385cc8ff9e797c71eef7eab6a0fd2229",
-      "source_path": "A-Physics-AI/model-registry/registry.json",
+      "source_path": "A-Physics/Physics-AI/model-registry/registry.json",
       "local_sources": [
         "projects/InversePINN/InversePINN.md",
         "projects/InversePINN/InversePINN.ipynb",
@@ -19038,7 +19038,7 @@
         "admissible_field_representation"
       ],
       "source_sha256": "4d23c4f1c0c6c894aba518bb1e6caa85ded1bf9b4bca3259677e3db5b1ac3f39",
-      "source_path": "A-Physics-AI/model-registry/registry.json",
+      "source_path": "A-Physics/Physics-AI/model-registry/registry.json",
       "local_sources": [
         "projects/PINN/PINN.md",
         "physics-AI-book/latex/part02-physics-informed-neural-networks/chapters/ch05-constraints-and-alternative-formulations.tex",
@@ -19113,7 +19113,7 @@
         "test_space_validation"
       ],
       "source_sha256": "8f999b2403986e341bfcaa2f0634bcf9cc27aa6da136e0663a7bf87d634e00a6",
-      "source_path": "A-Physics-AI/model-registry/registry.json",
+      "source_path": "A-Physics/Physics-AI/model-registry/registry.json",
       "local_sources": [
         "physics-AI-book/latex/part02-physics-informed-neural-networks/chapters/ch05-constraints-and-alternative-formulations.tex",
         "physics-AI-book/latex/README.md"
@@ -19187,7 +19187,7 @@
         "interface_coupling"
       ],
       "source_sha256": "e253fb43801183b2fcbc747b04af3d55b67f41798d9e9ccf17d552e861d707b8",
-      "source_path": "A-Physics-AI/model-registry/registry.json",
+      "source_path": "A-Physics/Physics-AI/model-registry/registry.json",
       "local_sources": [
         "physics-AI-book/latex/part02-physics-informed-neural-networks/chapters/ch05-constraints-and-alternative-formulations.tex"
       ],
@@ -19259,7 +19259,7 @@
         "interface_flux_matching"
       ],
       "source_sha256": "f868f62a61a954a943f4dd86ca4562abd033c3d602f545af6d45d1ffd426294d",
-      "source_path": "A-Physics-AI/model-registry/registry.json",
+      "source_path": "A-Physics/Physics-AI/model-registry/registry.json",
       "local_sources": [
         "Problems-100/13-TwoMaterialSlab/TwoMaterialSlab.md",
         "physics-AI-book/latex/part02-physics-informed-neural-networks/chapters/ch05-constraints-and-alternative-formulations.tex"
@@ -19332,7 +19332,7 @@
         "forward_or_inverse_field_fit"
       ],
       "source_sha256": "3980408c16ff6e5d5a43a5ec2e854faa8ca27c5f53be7cb92b6a29d48cb18467",
-      "source_path": "A-Physics-AI/model-registry/registry.json",
+      "source_path": "A-Physics/Physics-AI/model-registry/registry.json",
       "local_sources": [
         "projects/PINN/PINN.md",
         "projects/AdaptivePINN/AdaptivePINN.md"
@@ -19405,7 +19405,7 @@
         "field_fit_design"
       ],
       "source_sha256": "386aa6073291982fa32d9c832e6124f9992e5e17e3afeb4cf13da8b0c9576bd6",
-      "source_path": "A-Physics-AI/model-registry/registry.json",
+      "source_path": "A-Physics/Physics-AI/model-registry/registry.json",
       "local_sources": [
         "projects/AdaptivePINN/AdaptivePINN.md",
         "projects/AdaptivePINN/AdaptivePINN-runs/illustrated-demo/run.json"
@@ -19478,7 +19478,7 @@
         "minimax_field_fit"
       ],
       "source_sha256": "14783b9db31c028fccf1d90e7974c0b2fe7e31fb9dd7c7db875add561982c6f3",
-      "source_path": "A-Physics-AI/model-registry/registry.json",
+      "source_path": "A-Physics/Physics-AI/model-registry/registry.json",
       "local_sources": [
         "projects/AdaptivePINN/AdaptivePINN.md"
       ],
@@ -19550,7 +19550,7 @@
         "weak_library_regression"
       ],
       "source_sha256": "39b821f871237ed4c734bc8463d04f16ad539ddaaa1e9c54f930ada4a2797f36",
-      "source_path": "A-Physics-AI/model-registry/registry.json",
+      "source_path": "A-Physics/Physics-AI/model-registry/registry.json",
       "local_sources": [
         "physics-AI-book/latex/part05-hybrid-models-and-scientific-discovery/chapters/ch17-discovering-equations-and-interpretable-models.tex"
       ],
@@ -19623,7 +19623,7 @@
         "candidate_library_selection"
       ],
       "source_sha256": "8084b6ce10a89730438a7537a88a241f604554706317d6eca7068a0350a02bbe",
-      "source_path": "A-Physics-AI/model-registry/registry.json",
+      "source_path": "A-Physics/Physics-AI/model-registry/registry.json",
       "local_sources": [
         "physics-AI-book/latex/part05-hybrid-models-and-scientific-discovery/chapters/ch17-discovering-equations-and-interpretable-models.tex"
       ],
@@ -19695,7 +19695,7 @@
         "canonical_dynamics_prediction"
       ],
       "source_sha256": "967c3b55d4b80b64fa46c8ce06c1be40ce457a3e2c5dd7f18d5f7f9b25c3d560",
-      "source_path": "A-Physics-AI/model-registry/registry.json",
+      "source_path": "A-Physics/Physics-AI/model-registry/registry.json",
       "local_sources": [
         "physics-AI-book/latex/part03-physical-structure-in-learned-models/chapters/ch09-learning-mechanical-and-dynamical-structure.tex",
         "physics-AI-book/latex/part03-physical-structure-in-learned-models/codes/reference_hamiltonian.py"
@@ -19768,7 +19768,7 @@
         "generalized_dynamics_prediction"
       ],
       "source_sha256": "e9aafa5f8d61812b5d7a660696a0b275fe88783ba12e58cb4d966dd008c77e2e",
-      "source_path": "A-Physics-AI/model-registry/registry.json",
+      "source_path": "A-Physics/Physics-AI/model-registry/registry.json",
       "local_sources": [
         "physics-AI-book/latex/part03-physical-structure-in-learned-models/chapters/ch09-learning-mechanical-and-dynamical-structure.tex"
       ],
@@ -19840,7 +19840,7 @@
         "trajectory_prediction"
       ],
       "source_sha256": "0f3a80d2c9b6c15688ae2dae914600b5c1a4b2c1507552e63dfc0275c264ad78",
-      "source_path": "A-Physics-AI/model-registry/registry.json",
+      "source_path": "A-Physics/Physics-AI/model-registry/registry.json",
       "local_sources": [
         "physics-AI-book/latex/part03-physical-structure-in-learned-models/chapters/ch09-learning-mechanical-and-dynamical-structure.tex",
         "physics-AI-book/latex/part05-hybrid-models-and-scientific-discovery/chapters/ch15-differentiable-simulation-and-physical-sensitivities.tex"
@@ -19914,7 +19914,7 @@
         "projected_dynamics_prediction"
       ],
       "source_sha256": "63c631c9c233a3b385b2a3d83a05786d94848a9caa26e68c67ab2d3f676c2416",
-      "source_path": "A-Physics-AI/model-registry/registry.json",
+      "source_path": "A-Physics/Physics-AI/model-registry/registry.json",
       "local_sources": [
         "physics-AI-book/latex/part04-surrogates-operators-and-geometric-learning/chapters/ch11-surrogate-models-and-reduced-descriptions.tex",
         "physics-AI-book/latex/part04-surrogates-operators-and-geometric-learning/data/pod-domain-fields.npz"
@@ -19988,7 +19988,7 @@
         "modal_analysis"
       ],
       "source_sha256": "24f57d110dbfd2f2c6f5e409e070931b3dc5e4abf1a57cb22b9c1526fba389cc",
-      "source_path": "A-Physics-AI/model-registry/registry.json",
+      "source_path": "A-Physics/Physics-AI/model-registry/registry.json",
       "local_sources": [
         "physics-AI-book/latex/part05-hybrid-models-and-scientific-discovery/chapters/ch17-discovering-equations-and-interpretable-models.tex",
         "physics-AI-book/latex/part04-surrogates-operators-and-geometric-learning/chapters/ch11-surrogate-models-and-reduced-descriptions.tex"
@@ -20061,7 +20061,7 @@
         "cross-domain adaptation"
       ],
       "source_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df",
-      "source_path": "W-Websites/Studio/website/tools/literature-review.json",
+      "source_path": "Studio/lab/tools/literature-review.json",
       "local_sources": [],
       "architecture": "Compute-adaptive continuum transformer with rollout-stabilization techniques.",
       "objective": "Cross-domain pretraining; distinguish frozen use from target-task fine-tuning.",
@@ -23319,7 +23319,7 @@
         "operator transfer learning"
       ],
       "source_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df",
-      "source_path": "W-Websites/Studio/website/tools/literature-review.json",
+      "source_path": "Studio/lab/tools/literature-review.json",
       "local_sources": [],
       "architecture": "Multiscale operator transformer with time-conditioned layers and semigroup-based training.",
       "objective": "Pretrain solution operators, then adapt on explicit downstream task data.",
@@ -26637,7 +26637,7 @@
         "plasma-field time evolution"
       ],
       "source_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df",
-      "source_path": "W-Websites/Studio/website/tools/literature-review.json",
+      "source_path": "Studio/lab/tools/literature-review.json",
       "local_sources": [],
       "architecture": "Sparsified Fourier-operator connectivity informed by coupled evolution structure.",
       "objective": "Fit the sparsified operator on matched simulation trajectories.",
@@ -26714,7 +26714,7 @@
         "search"
       ],
       "source_sha256": "bcb043f0268e5459bf1bfb8c08efc920e16a912ba7a54c45fd9ed1bfdc88fc03",
-      "source_path": "B-Quantum-AI/Algorithms/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Algorithms/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -26773,7 +26773,7 @@
         "estimation"
       ],
       "source_sha256": "4cef51545f869cc5eeb46cc3e0fd899e33288b328c610d4a75f11aa6317b02b1",
-      "source_path": "B-Quantum-AI/Algorithms/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Algorithms/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -26832,7 +26832,7 @@
         "fourier"
       ],
       "source_sha256": "060822a79cb497f51e72ef007f2b9d334965e53d8f19f6ed48fa3717aff3f62e",
-      "source_path": "B-Quantum-AI/Algorithms/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Algorithms/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -26891,7 +26891,7 @@
         "query"
       ],
       "source_sha256": "3f782679b454b3a865301f04e07e9751d2fb54425c082d0084f0a546ee8570ee",
-      "source_path": "B-Quantum-AI/Algorithms/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Algorithms/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -26950,7 +26950,7 @@
         "matrix"
       ],
       "source_sha256": "2e2d7087659f9db52d50d295a952b6f0d52b644c255732790f04dd1f3db9e0d8",
-      "source_path": "B-Quantum-AI/Algorithms/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Algorithms/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -27009,7 +27009,7 @@
         "query"
       ],
       "source_sha256": "9e4f2211c91e4f0791037e4cc3a7643fb51d2071e130827d13a11d4a1b14f9ea",
-      "source_path": "B-Quantum-AI/Algorithms/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Algorithms/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -27068,7 +27068,7 @@
         "query"
       ],
       "source_sha256": "1c9ef5bc5f6fb85d6f8762852c5c81caf4fd004c208c893c6a6cd1f3b5576947",
-      "source_path": "B-Quantum-AI/Algorithms/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Algorithms/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -27127,7 +27127,7 @@
         "fourier"
       ],
       "source_sha256": "31e09ae59ec56b8f6a869f4d4806f68a738397a2d7d88787873327ab22d55c17",
-      "source_path": "B-Quantum-AI/Algorithms/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Algorithms/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -27186,7 +27186,7 @@
         "search"
       ],
       "source_sha256": "ce7781982680e8b765c8fa917d092ca2c64812aa9395d8be0b7abdc0093a525e",
-      "source_path": "B-Quantum-AI/Algorithms/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Algorithms/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -27245,7 +27245,7 @@
         "estimation"
       ],
       "source_sha256": "ec35e189b9db3018853915808c192e3eec50c3c0104d43264cdf37f5e32f5b5e",
-      "source_path": "B-Quantum-AI/Algorithms/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Algorithms/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -27304,7 +27304,7 @@
         "linear-systems"
       ],
       "source_sha256": "495fb9567bcb6044c02aea95a75a9d71425d6e17ca8c5facf0ca6511e8afe417",
-      "source_path": "B-Quantum-AI/Algorithms/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Algorithms/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -27363,7 +27363,7 @@
         "estimation"
       ],
       "source_sha256": "701d6722e3083d115b393c242c49ce3868752a1f410bfab09678b89ebaeb954e",
-      "source_path": "B-Quantum-AI/Algorithms/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Algorithms/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -27422,7 +27422,7 @@
         "fourier"
       ],
       "source_sha256": "5f5f08731367c4c519bc1819dd7c9055ef7822dcd60271a454d62aa03b87d0f3",
-      "source_path": "B-Quantum-AI/Algorithms/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Algorithms/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -27481,7 +27481,7 @@
         "matrix"
       ],
       "source_sha256": "57155ca909c969b67fddc86b5c74f908f74201e52839e845a2d632519351165a",
-      "source_path": "B-Quantum-AI/Algorithms/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Algorithms/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -27540,7 +27540,7 @@
         "search"
       ],
       "source_sha256": "41f030568b03804768be9a75ae2c12531ed1b922176e9dde346dfb5694ddbe57",
-      "source_path": "B-Quantum-AI/Algorithms/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Algorithms/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -27605,7 +27605,7 @@
         "variational"
       ],
       "source_sha256": "90af305459cfa33e7367a7521861c11e4145eb8d34f7dc9cc20f18563e304218",
-      "source_path": "B-Quantum-AI/Algorithms/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Algorithms/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -27676,7 +27676,7 @@
         "fourier"
       ],
       "source_sha256": "e7426d88f86da2a687ff09824ab4fa87f3aa7f289255779338992f42ed3aae74",
-      "source_path": "B-Quantum-AI/Algorithms/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Algorithms/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -27735,7 +27735,7 @@
         "fourier"
       ],
       "source_sha256": "248a670f19da2694f8af31c3627e4f7254491da8c4be590ceeedbec5697b6308",
-      "source_path": "B-Quantum-AI/Algorithms/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Algorithms/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -27794,7 +27794,7 @@
         "matrix"
       ],
       "source_sha256": "66e1abb13b01db4c56af958ae73d0ea58bf1416bcc36fcebb05910adb8f75bbc",
-      "source_path": "B-Quantum-AI/Algorithms/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Algorithms/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -27859,7 +27859,7 @@
         "matrix"
       ],
       "source_sha256": "c318f0aeefc951cf9d648d303e98ea63c2425e6c679d7fcdeb1daf07b45c5117",
-      "source_path": "B-Quantum-AI/Algorithms/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Algorithms/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -27930,7 +27930,7 @@
         "estimation"
       ],
       "source_sha256": "4018980f3405921a41aa289f79687376ffd59e3d30b45aaf177ffd485c3f689c",
-      "source_path": "B-Quantum-AI/Algorithms/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Algorithms/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -27989,7 +27989,7 @@
         "search"
       ],
       "source_sha256": "caf8b022ac4f62f17478a8514e59964a95a4342665422640ea02453f82efae1d",
-      "source_path": "B-Quantum-AI/Algorithms/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Algorithms/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -28048,7 +28048,7 @@
         "matrix"
       ],
       "source_sha256": "a3ac994c5ed78ee30c057dd5d97643763be36f04757b73645158a78a6e4e76c5",
-      "source_path": "B-Quantum-AI/Algorithms/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Algorithms/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -28107,7 +28107,7 @@
         "fourier"
       ],
       "source_sha256": "3fc2eb96aab8c516a712efc4ab8a28ef8f4162f37812afad131dbbd0537eb297",
-      "source_path": "B-Quantum-AI/Algorithms/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Algorithms/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -28166,7 +28166,7 @@
         "query"
       ],
       "source_sha256": "01f9888ce7c13b405e549503427a0026b9e4793b717b7b7a939fb4ef45760821",
-      "source_path": "B-Quantum-AI/Algorithms/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Algorithms/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -28225,7 +28225,7 @@
         "estimation"
       ],
       "source_sha256": "96c35006c6b56e82b08bd13c6b7b399e0f7aecb95239249c6433056b6d7a697c",
-      "source_path": "B-Quantum-AI/Algorithms/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Algorithms/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -28284,7 +28284,7 @@
         "variational"
       ],
       "source_sha256": "376a0b547843b95de9c70cddb702527dc2280758f373bb30187090e25ec7f128",
-      "source_path": "B-Quantum-AI/Algorithms/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Algorithms/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -28343,7 +28343,7 @@
         "variational"
       ],
       "source_sha256": "04cd4a415b39d660000b309855484f5809ffbd806a465d47ef996f835a426cc5",
-      "source_path": "B-Quantum-AI/Algorithms/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Algorithms/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -28402,7 +28402,7 @@
         "variational"
       ],
       "source_sha256": "74ab7ace1d6b0f9fa9a054e335a6001874f8c02c8b46a8cdb3a1a0f3b7acc1bd",
-      "source_path": "B-Quantum-AI/Algorithms/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Algorithms/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -28467,7 +28467,7 @@
         "quantum signal processing"
       ],
       "source_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df",
-      "source_path": "W-Websites/Studio/website/tools/literature-review.json",
+      "source_path": "Studio/lab/tools/literature-review.json",
       "local_sources": [],
       "architecture": "Generalized SU(2) signal-processing sequence.",
       "objective": "Classically synthesize rotation parameters for a bounded target polynomial; no statistical model fitting is implied.",
@@ -28541,7 +28541,7 @@
         "hybrid"
       ],
       "source_sha256": "b1a3cf68823fe44fd81da6e6ca5d4be9d73cb0a18cc24b060105c507f79144ce",
-      "source_path": "B-Quantum-AI/Optimization/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Optimization/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -28600,7 +28600,7 @@
         "constrained-circuits"
       ],
       "source_sha256": "8ec91b8f6d26a5cb9e8ae9ffdf9767cbbe30066c841fde5a5d636fa9e24af70e",
-      "source_path": "B-Quantum-AI/Optimization/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Optimization/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -28659,7 +28659,7 @@
         "embedding"
       ],
       "source_sha256": "ac5a3acc0cfd619bc586bd9dba69eb5f52c0dbde334bb2bd09e8c8bcd23399dd",
-      "source_path": "B-Quantum-AI/Optimization/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Optimization/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -28718,7 +28718,7 @@
         "formulations"
       ],
       "source_sha256": "5689920d2c04b089e86880156f7aaef04b5b28b41c8956e1d01559af11e49316",
-      "source_path": "B-Quantum-AI/Optimization/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Optimization/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -28777,7 +28777,7 @@
         "circuit-methods"
       ],
       "source_sha256": "c72f1e36669ed41594912e38fe8a481f078560944ae12ebd627537378c4fb118",
-      "source_path": "B-Quantum-AI/Optimization/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Optimization/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -28836,7 +28836,7 @@
         "formulations"
       ],
       "source_sha256": "4c7241adea1f3deb8397bf3ffc08bda22bd267f9ab23f503570cfa8f241fac6c",
-      "source_path": "B-Quantum-AI/Optimization/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Optimization/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -28895,7 +28895,7 @@
         "classical-controls"
       ],
       "source_sha256": "0ded4899a94f9ce23f16b969b009cb2758dfe408a138d293b02e96e22fd762f0",
-      "source_path": "B-Quantum-AI/Optimization/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Optimization/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -28954,7 +28954,7 @@
         "annealing"
       ],
       "source_sha256": "f9944ffa806831c3accd2340e94004f7ede64f8027fd0c71315ca8f074f917d8",
-      "source_path": "B-Quantum-AI/Optimization/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Optimization/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -29013,7 +29013,7 @@
         "circuit-methods"
       ],
       "source_sha256": "5e807f2bba3221210fa7337c29b965468ca82fdca4ffe292383bcc593394a668",
-      "source_path": "B-Quantum-AI/Optimization/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Optimization/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -29072,7 +29072,7 @@
         "formulations"
       ],
       "source_sha256": "acf203bcf5e287c4ad865f6d3dd2f1d7434c32ac6254b6c459dc092769ef9e4d",
-      "source_path": "B-Quantum-AI/Optimization/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Optimization/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -29131,7 +29131,7 @@
         "classical-controls"
       ],
       "source_sha256": "485d34dd2ef1852695876b4eda638e1e2a1fc009a982b3a398e8aa0569662ac7",
-      "source_path": "B-Quantum-AI/Optimization/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Optimization/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -29190,7 +29190,7 @@
         "embedding"
       ],
       "source_sha256": "8a54751b68e1cd699cbfcb98ec99562d2039a474997c9cfe0e2c14812a7caaed",
-      "source_path": "B-Quantum-AI/Optimization/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Optimization/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -29249,7 +29249,7 @@
         "classical-controls"
       ],
       "source_sha256": "193fad252b6b37bb77b0fb01bf5cdcd92743d0ad67ed45ace8c8c7f98688a0fa",
-      "source_path": "B-Quantum-AI/Optimization/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Optimization/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -29308,7 +29308,7 @@
         "formulations"
       ],
       "source_sha256": "f3eedd87fa5301f4bbf821f7ba66a6c039bea7b7eb748fc7c19c39ddf07c1b91",
-      "source_path": "B-Quantum-AI/Optimization/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Optimization/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -29373,7 +29373,7 @@
         "circuit-methods"
       ],
       "source_sha256": "32e497704548eaed26fb992faf29e19f75ebacd05387ec4ea9a570d447073e4d",
-      "source_path": "B-Quantum-AI/Optimization/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Optimization/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -29444,7 +29444,7 @@
         "circuit-methods"
       ],
       "source_sha256": "4e5f1cd409eedfd2a7053d02f77c6a749d843d04e5f5dbc7cdb70a6c7563e58a",
-      "source_path": "B-Quantum-AI/Optimization/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Optimization/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -29503,7 +29503,7 @@
         "annealing"
       ],
       "source_sha256": "dcfd5d144229e569633de3bfa0716b3dc7e29f75b11cf1240416f50dd3c602b1",
-      "source_path": "B-Quantum-AI/Optimization/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Optimization/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -29562,7 +29562,7 @@
         "formulations"
       ],
       "source_sha256": "41f4674c6281eb917f1eb7f24bdaba6e261cdcf1bad7d62e6dabf5766d6cd7ce",
-      "source_path": "B-Quantum-AI/Optimization/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Optimization/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -29621,7 +29621,7 @@
         "hybrid"
       ],
       "source_sha256": "0a3db85edfc5fe66b8a6abb16c99cccc4cfbd190a8fdaa7e40b17b664908da13",
-      "source_path": "B-Quantum-AI/Optimization/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Optimization/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -29680,7 +29680,7 @@
         "annealing"
       ],
       "source_sha256": "45e0cc1a804d7e4abb9fd772674886db51d4755c3bbf3d57fdee2f45d2e41857",
-      "source_path": "B-Quantum-AI/Optimization/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Optimization/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -29739,7 +29739,7 @@
         "circuit-methods"
       ],
       "source_sha256": "a54d697c61b9638c373bf0830cd34513fc56f9952b3864288bde22645d44eedf",
-      "source_path": "B-Quantum-AI/Optimization/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Optimization/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -29798,7 +29798,7 @@
         "classical-controls"
       ],
       "source_sha256": "5dc63cc53c1f442cb65ca22963cf38b6633f8dd5a74cdc6a03272fbbde805966",
-      "source_path": "B-Quantum-AI/Optimization/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Optimization/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -29870,7 +29870,7 @@
         "circuit-methods"
       ],
       "source_sha256": "337bec99bcb4222caca288cb965b601309af25cf9ad7bbf92672d3e506abc36f",
-      "source_path": "B-Quantum-AI/Optimization/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Optimization/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -29941,7 +29941,7 @@
         "constrained-circuits"
       ],
       "source_sha256": "d342540c0402862f6ba45eebd8487245e7921a19b702e46fe7b99961febd8ad4",
-      "source_path": "B-Quantum-AI/Optimization/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Optimization/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -30000,7 +30000,7 @@
         "representation"
       ],
       "source_sha256": "cf45637627b17645d17950e3b445ecb83453fe3a2b638ba94257fb0e4c5e6fbf",
-      "source_path": "B-Quantum-AI/Simulation/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Simulation/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -30059,7 +30059,7 @@
         "spectroscopy"
       ],
       "source_sha256": "d5243ba06126635663b36387ef9fcec1e682d2cd2f9e1a4b46087415e8ed4c96",
-      "source_path": "B-Quantum-AI/Simulation/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Simulation/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -30118,7 +30118,7 @@
         "classical-controls"
       ],
       "source_sha256": "7aa023078db82628218011e2c2579cf89035fb564e9874b361403643cdd69302",
-      "source_path": "B-Quantum-AI/Simulation/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Simulation/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -30177,7 +30177,7 @@
         "physical-targets"
       ],
       "source_sha256": "230eb0df8b67b6324a3b4e2f279a34e0c86f3c243b508c00ae8061e079647a05",
-      "source_path": "B-Quantum-AI/Simulation/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Simulation/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -30236,7 +30236,7 @@
         "driven-dynamics"
       ],
       "source_sha256": "7be0e06c1a8983d07e3dc5b4debf934ce869ed69b84fd941a834f10d3e155284",
-      "source_path": "B-Quantum-AI/Simulation/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Simulation/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -30295,7 +30295,7 @@
         "spectroscopy"
       ],
       "source_sha256": "d93b40187c45a580c6e91878c46e04b226a844d0905cdf2ba4f322dc8bb242a8",
-      "source_path": "B-Quantum-AI/Simulation/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Simulation/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -30354,7 +30354,7 @@
         "physical-targets"
       ],
       "source_sha256": "f23939adcf5569f0e1ab92544f81e4a2bda9d3ec5b8c5b95c8393faab376aa89",
-      "source_path": "B-Quantum-AI/Simulation/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Simulation/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -30413,7 +30413,7 @@
         "physical-targets"
       ],
       "source_sha256": "ff9b4bec26429be3ea7c396b1a61e7603bd0bb67b170f2f6ff2af431af8a152b",
-      "source_path": "B-Quantum-AI/Simulation/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Simulation/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -30472,7 +30472,7 @@
         "representation"
       ],
       "source_sha256": "81b9fefbf18379af73eafe8699713072d526f7a7424efa51972e677e73f64c4e",
-      "source_path": "B-Quantum-AI/Simulation/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Simulation/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -30531,7 +30531,7 @@
         "open-systems"
       ],
       "source_sha256": "a93b237334aa17d967bbff5ca3696007c3eab306be208cfaaf2e814161f69ceb",
-      "source_path": "B-Quantum-AI/Simulation/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Simulation/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -30590,7 +30590,7 @@
         "fault-tolerant"
       ],
       "source_sha256": "242dc627bd89b7223004834f477521a33427cbff74bbd6df37d3eac879dfda9c",
-      "source_path": "B-Quantum-AI/Simulation/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Simulation/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -30649,7 +30649,7 @@
         "time-evolution"
       ],
       "source_sha256": "caf74fdd1c8d96f4ea4984db9902345c70457bb04873d6c8396d94b76d06af5f",
-      "source_path": "B-Quantum-AI/Simulation/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Simulation/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -30708,7 +30708,7 @@
         "open-systems"
       ],
       "source_sha256": "c50d62251b3d7b66194d659c75dc15b1ce44e3d9a58fbd0c69cf3fbc49198a73",
-      "source_path": "B-Quantum-AI/Simulation/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Simulation/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -30767,7 +30767,7 @@
         "classical-controls"
       ],
       "source_sha256": "1fdc38c069105747fb2a5640a187e475b8dc7864bffd0fd8b64ac72fe1f08522",
-      "source_path": "B-Quantum-AI/Simulation/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Simulation/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -30826,7 +30826,7 @@
         "representation"
       ],
       "source_sha256": "2d06ded6619a8dd33cbc1825fcd55aba50a4f1b6587b0dc4a773bd23a0c472bb",
-      "source_path": "B-Quantum-AI/Simulation/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Simulation/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -30885,7 +30885,7 @@
         "representation"
       ],
       "source_sha256": "2dd45e2cde05be550b1931469ddbb0fa0fb47b63c437e419d690d2a45d8407b6",
-      "source_path": "B-Quantum-AI/Simulation/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Simulation/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -30950,7 +30950,7 @@
         "time-evolution"
       ],
       "source_sha256": "40b47c48e69b20a21c5a57d512e6a82f42430528d079ec0c5ffd30770c37845b",
-      "source_path": "B-Quantum-AI/Simulation/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Simulation/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -31021,7 +31021,7 @@
         "variational"
       ],
       "source_sha256": "c0b417599a4a33670b8c08f91cd928b26516e72b4d6a23eec8a393a717e19762",
-      "source_path": "B-Quantum-AI/Simulation/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Simulation/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -31080,7 +31080,7 @@
         "spectroscopy"
       ],
       "source_sha256": "a49f0d85ef703ae0bedc470f06b6e18c5af09036f713836ff902c41b96bc6028",
-      "source_path": "B-Quantum-AI/Simulation/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Simulation/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -31139,7 +31139,7 @@
         "fault-tolerant"
       ],
       "source_sha256": "4a7058c8f1889cc26ac3f8bf430930c04751813015fd91dbf030e7cb650c2b59",
-      "source_path": "B-Quantum-AI/Simulation/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Simulation/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -31204,7 +31204,7 @@
         "fault-tolerant"
       ],
       "source_sha256": "b51e9208d3bd6dee2254f9b00c2e7b01e5484c1994f1a766655765c93f8530b0",
-      "source_path": "B-Quantum-AI/Simulation/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Simulation/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -31275,7 +31275,7 @@
         "fault-tolerant"
       ],
       "source_sha256": "5aad4b0e492ca560490f299cf3b5496a18f983ae95d28ec4c8b0fcd383f4e3cc",
-      "source_path": "B-Quantum-AI/Simulation/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Simulation/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -31334,7 +31334,7 @@
         "classical-controls"
       ],
       "source_sha256": "68666d444f1bd485bda13882aa15ab0400a1b58f2ea61c5bf3faf9c8e8dc48ae",
-      "source_path": "B-Quantum-AI/Simulation/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Simulation/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -31393,7 +31393,7 @@
         "classical-controls"
       ],
       "source_sha256": "2dc8ab26eb3038bca966caf3f81edcaea08744de2e0b7b4a88ab2f52fe15ad41",
-      "source_path": "B-Quantum-AI/Simulation/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Simulation/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -31452,7 +31452,7 @@
         "open-systems"
       ],
       "source_sha256": "c4193c0de3073597dc724015c39a0e5a1de1f44bcd60793b33054ef32649ae36",
-      "source_path": "B-Quantum-AI/Simulation/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Simulation/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -31511,7 +31511,7 @@
         "time-evolution"
       ],
       "source_sha256": "778e34b425e8b6ac2fad9d7dd842db8ddc9081ee96764f422b2e66ef75a8cf9a",
-      "source_path": "B-Quantum-AI/Simulation/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Simulation/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -31570,7 +31570,7 @@
         "physical-targets"
       ],
       "source_sha256": "e84e207f3676ae5ed0ce2ab12dd27a25cdfb3da4855c1ceb6d8e1ae00153c919",
-      "source_path": "B-Quantum-AI/Simulation/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Simulation/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -31629,7 +31629,7 @@
         "thermal-preparation"
       ],
       "source_sha256": "0388663f854a0fe8c97a9c7d58b63679b98acc96488958b8ed2f99f23324c84b",
-      "source_path": "B-Quantum-AI/Simulation/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Simulation/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -31688,7 +31688,7 @@
         "variational"
       ],
       "source_sha256": "68ada9d010599d2e9efec47aa24cd847994b515dbc5a6696cdc9c3116fea7277",
-      "source_path": "B-Quantum-AI/Simulation/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Simulation/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -31747,7 +31747,7 @@
         "variational"
       ],
       "source_sha256": "faff0491041afe706c62ac3aa324c996f72c89ab5c402e727d2027dee27c76e0",
-      "source_path": "B-Quantum-AI/Simulation/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Simulation/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -31806,7 +31806,7 @@
         "physical-targets"
       ],
       "source_sha256": "8913d4bdf3de21f60c31ff1374459874ca4d5f43cf39f698c8ce76162f2d380f",
-      "source_path": "B-Quantum-AI/Simulation/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Simulation/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -31865,7 +31865,7 @@
         "variational"
       ],
       "source_sha256": "77834ee5e14c4a0a856870bc2c9a5e8f61491dd17c8c353071eaeccc227561b7",
-      "source_path": "B-Quantum-AI/Simulation/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/Simulation/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -31924,7 +31924,7 @@
         "encoding"
       ],
       "source_sha256": "bf6cba5e14826a71e41d7aca10904d39c351ef05f5cbdb60139ce27a593ee953",
-      "source_path": "B-Quantum-AI/QML/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/QML/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -31983,7 +31983,7 @@
         "encoding"
       ],
       "source_sha256": "7aa58e4974026bc80a01929307a0b309a3ecd2ca2a3a6485d13f989a5f4239dd",
-      "source_path": "B-Quantum-AI/QML/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/QML/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -32042,7 +32042,7 @@
         "quantum-data"
       ],
       "source_sha256": "98a583803e31f1ca8d87c04a4cfe2a9a53cc65929d710851402fc2e5f3bbc4f5",
-      "source_path": "B-Quantum-AI/QML/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/QML/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -32101,7 +32101,7 @@
         "encoding"
       ],
       "source_sha256": "a3c47961acb0510af8f74b01080dc962cabbcc85ce205959628570df55ed63f0",
-      "source_path": "B-Quantum-AI/QML/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/QML/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -32160,7 +32160,7 @@
         "probabilistic-inference"
       ],
       "source_sha256": "6b93e1b6b23f1b14e66a9ae397612fa6a6cda823223e9c3f1093d43fabe60700",
-      "source_path": "B-Quantum-AI/QML/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/QML/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -32219,7 +32219,7 @@
         "generative"
       ],
       "source_sha256": "436aed5b1c0e6d64adb9abf3e40735b9639bdda588fe6957e502b8cad8adae86",
-      "source_path": "B-Quantum-AI/QML/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/QML/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -32278,7 +32278,7 @@
         "quantum-data"
       ],
       "source_sha256": "5fa615f9c6cb5fba22f82ae8f48dd53718bc3113b380811feff42883aa4d7442",
-      "source_path": "B-Quantum-AI/QML/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/QML/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -32337,7 +32337,7 @@
         "variational"
       ],
       "source_sha256": "cbe013a13bdb9339872edca182ffe08a5d0bbeef7785ff9b5c6d091d2e57cd28",
-      "source_path": "B-Quantum-AI/QML/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/QML/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -32396,7 +32396,7 @@
         "variational"
       ],
       "source_sha256": "2e6ec14d68c7720fbd52b5cee9a5766853665cf54e34ad940099e45528ade60f",
-      "source_path": "B-Quantum-AI/QML/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/QML/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -32468,7 +32468,7 @@
         "kernels"
       ],
       "source_sha256": "5b5b5f3f9322cf2907f00918a189b3a5af8e4d8e265ba1089bb4cc809ab14ecb",
-      "source_path": "B-Quantum-AI/QML/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/QML/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -32539,7 +32539,7 @@
         "hybrid"
       ],
       "source_sha256": "571f765d844c1fa3886acaffb7299db55929e422773b7f4fd58b0d07801a0f8f",
-      "source_path": "B-Quantum-AI/QML/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/QML/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -32598,7 +32598,7 @@
         "kernels"
       ],
       "source_sha256": "9a137b80fd27a720ac776a30243150a711cf49e0a279c4bedae722cbef697bd7",
-      "source_path": "B-Quantum-AI/QML/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/QML/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -32657,7 +32657,7 @@
         "quantum-data"
       ],
       "source_sha256": "90bf85abcbde1a78bcd693b4e16b9920ee7150b6dddb59a26ccdcb7ffd6f9599",
-      "source_path": "B-Quantum-AI/QML/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/QML/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -32716,7 +32716,7 @@
         "training"
       ],
       "source_sha256": "b33e9c8a88611535941a1ccbba5dbb9fd369da1efaef39b3b6775bfd6ea5510e",
-      "source_path": "B-Quantum-AI/QML/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/QML/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -32775,7 +32775,7 @@
         "kernels"
       ],
       "source_sha256": "ba1fd7326ccdf6c7ab8e13b64db5a8e4908371c7c95642e746795b742a20cbc0",
-      "source_path": "B-Quantum-AI/QML/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/QML/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -32834,7 +32834,7 @@
         "quantum-data"
       ],
       "source_sha256": "a084830edcfb5a8ebbbc5b66adbc352feaa247666c2e0526ef5f4c2c0a07e7a3",
-      "source_path": "B-Quantum-AI/QML/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/QML/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -32893,7 +32893,7 @@
         "generative"
       ],
       "source_sha256": "642cdceffd132b2b647e57efc7273ab992e187c208d811441f8841e70eff7e89",
-      "source_path": "B-Quantum-AI/QML/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/QML/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -32952,7 +32952,7 @@
         "training"
       ],
       "source_sha256": "a5964afb015fa1866cec4262b500b6339b8e05440686f2c93c13505dbb1f3475",
-      "source_path": "B-Quantum-AI/QML/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/QML/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -33011,7 +33011,7 @@
         "kernels"
       ],
       "source_sha256": "73f3b17906da6495900e8473d5294011b04edee4b076b6e1b44f4dcdcff37297",
-      "source_path": "B-Quantum-AI/QML/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/QML/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -33070,7 +33070,7 @@
         "kernels"
       ],
       "source_sha256": "af764ab7cd51c04db52597985c9c77732551a35ffaba5c1c93e521b3ce105928",
-      "source_path": "B-Quantum-AI/QML/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/QML/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -33129,7 +33129,7 @@
         "variational"
       ],
       "source_sha256": "3b82d0b11261c67c1fc9d2bbf24bf90234016489472aa4770a9e0c6b6900a023",
-      "source_path": "B-Quantum-AI/QML/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/QML/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -33188,7 +33188,7 @@
         "training"
       ],
       "source_sha256": "2ebdbcafa3da8cb7ecc54a5e5621dd5d773b65471499aca587f2fa99566b5e88",
-      "source_path": "B-Quantum-AI/QML/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/QML/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -33247,7 +33247,7 @@
         "kernels"
       ],
       "source_sha256": "b7990e1ada09cf5629eb5ffe4713915cbb1d135d83012ce7d10ecc52a11181a2",
-      "source_path": "B-Quantum-AI/QML/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/QML/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -33306,7 +33306,7 @@
         "variational"
       ],
       "source_sha256": "50a5a237133b9ef8a6bc90418aa76b92b0cabc95686563ca4d053ca19965771c",
-      "source_path": "B-Quantum-AI/QML/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/QML/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -33365,7 +33365,7 @@
         "variational"
       ],
       "source_sha256": "d6350791eb600599895141b42fd68670d3405622931df90e9c5de3bb6de80f32",
-      "source_path": "B-Quantum-AI/QML/model-registry/registry.json",
+      "source_path": "C-Quantum/Quantum-AI/QML/model-registry/registry.json",
       "local_sources": [],
       "architecture": null,
       "objective": null,
@@ -33455,7 +33455,7 @@
         "QPU calibration assistance"
       ],
       "source_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df",
-      "source_path": "W-Websites/Studio/website/tools/literature-review.json",
+      "source_path": "Studio/lab/tools/literature-review.json",
       "local_sources": [],
       "architecture": "Classical vision-language model integrated with calibration tools.",
       "objective": "Use or adapt the named calibration model and task-specific data.",
@@ -35835,7 +35835,7 @@
         "quantum error decoding"
       ],
       "source_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df",
-      "source_path": "W-Websites/Studio/website/tools/literature-review.json",
+      "source_path": "Studio/lab/tools/literature-review.json",
       "local_sources": [],
       "architecture": "Spatiotemporal neural syndrome processing with streaming temporal/spatial structure.",
       "objective": "Train/fine-tune on the specified code and noise distribution.",
@@ -35943,7 +35943,7 @@
         "quantum syndrome predecoding"
       ],
       "source_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df",
-      "source_path": "W-Websites/Studio/website/tools/literature-review.json",
+      "source_path": "Studio/lab/tools/literature-review.json",
       "local_sources": [],
       "architecture": "Classical neural pre-decoding pipeline, including 3D convolutional variants.",
       "objective": "Use the author data generation and code/noise-specific training recipe.",
@@ -37050,7 +37050,7 @@
         "variational ground-state search"
       ],
       "source_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df",
-      "source_path": "W-Websites/Studio/website/tools/literature-review.json",
+      "source_path": "Studio/lab/tools/literature-review.json",
       "local_sources": [],
       "architecture": "Conditional normalizing flow coupled to variational quantum-circuit evaluation.",
       "objective": "Fit the conditional normalizing flow through preference-based feedback within the VQE loop.",
@@ -40055,7 +40055,7 @@
         "force prediction"
       ],
       "source_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df",
-      "source_path": "W-Websites/Studio/website/tools/literature-review.json",
+      "source_path": "Studio/lab/tools/literature-review.json",
       "local_sources": [],
       "architecture": "Cross-domain atomic graph network; selected variants use mixture-of-linear-experts layers.",
       "objective": "Use a published checkpoint or explicitly fine-tune against matching electronic-structure references.",
@@ -40162,7 +40162,7 @@
         "force prediction"
       ],
       "source_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df",
-      "source_path": "W-Websites/Studio/website/tools/literature-review.json",
+      "source_path": "Studio/lab/tools/literature-review.json",
       "local_sources": [],
       "architecture": "Equivariant atomic-cluster/message-passing force field.",
       "objective": "Use a released OFF23 model; any adaptation needs compatible reference labels.",
@@ -42291,7 +42291,7 @@
         "force prediction"
       ],
       "source_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df",
-      "source_path": "W-Websites/Studio/website/tools/literature-review.json",
+      "source_path": "Studio/lab/tools/literature-review.json",
       "local_sources": [],
       "architecture": "Cross-domain atomic graph network; selected variants use mixture-of-linear-experts layers.",
       "objective": "Use a published checkpoint or explicitly fine-tune against matching electronic-structure references.",
@@ -42373,7 +42373,7 @@
         "molecular dynamics surrogates"
       ],
       "source_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df",
-      "source_path": "W-Websites/Studio/website/tools/literature-review.json",
+      "source_path": "Studio/lab/tools/literature-review.json",
       "local_sources": [],
       "architecture": "Graph-based interatomic models with architecture-specific conservation choices.",
       "objective": "Use or adapt a named checkpoint with matching electronic-structure references.",
@@ -44242,7 +44242,7 @@
         "variant effect prediction"
       ],
       "source_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df",
-      "source_path": "W-Websites/Studio/website/tools/literature-review.json",
+      "source_path": "Studio/lab/tools/literature-review.json",
       "local_sources": [],
       "architecture": "Sequence-to-function neural architecture with multiple molecular output heads.",
       "objective": "Use the released model; adaptation or training is a separately specified task.",
@@ -44337,7 +44337,7 @@
         "precomputed prediction lookup"
       ],
       "source_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df",
-      "source_path": "W-Websites/Studio/website/tools/literature-review.json",
+      "source_path": "Studio/lab/tools/literature-review.json",
       "local_sources": [],
       "architecture": "Precomputed prediction index over genomic variants; underlying model and resource are distinct.",
       "objective": "No user-side fitting for atlas lookup; the underlying predictions come from AlphaGenome.",
@@ -44432,7 +44432,7 @@
         "variant effect prediction"
       ],
       "source_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df",
-      "source_path": "W-Websites/Studio/website/tools/literature-review.json",
+      "source_path": "Studio/lab/tools/literature-review.json",
       "local_sources": [],
       "architecture": "Regulatory sequence model conditioned on single-cell biological context.",
       "objective": "Use the official release workflow; record whether context adaptation uses supplied single-cell data.",
@@ -44541,7 +44541,7 @@
         "differential expression prediction"
       ],
       "source_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df",
-      "source_path": "W-Websites/Studio/website/tools/literature-review.json",
+      "source_path": "Studio/lab/tools/literature-review.json",
       "local_sources": [],
       "architecture": "Gemma-based autoregressive gene-output model plus dataset-specific expression reconstruction decoder.",
       "objective": "Biological pretraining followed by perturbation fine-tuning; a new expression decoder may need dataset-specific fitting.",
@@ -44649,7 +44649,7 @@
         "sequence generation"
       ],
       "source_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df",
-      "source_path": "W-Websites/Studio/website/tools/literature-review.json",
+      "source_path": "Studio/lab/tools/literature-review.json",
       "local_sources": [],
       "architecture": "Long-context genomic sequence model; not a single-cell expression integration model.",
       "objective": "Autoregressive genomic pretraining; downstream adaptation must identify the selected checkpoint and labels.",
@@ -44743,7 +44743,7 @@
         "cell-state representation"
       ],
       "source_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df",
-      "source_path": "W-Websites/Studio/website/tools/literature-review.json",
+      "source_path": "Studio/lab/tools/literature-review.json",
       "local_sources": [],
       "architecture": "State Embedding (SE) encodes gene expression; State Transition (ST) uses a transformer over sets of cells to predict conditional perturbation responses.",
       "objective": "Use or adapt State embedding and transition models with explicit control/perturbed training pairs.",
@@ -44848,7 +44848,7 @@
         "perturbation response prediction"
       ],
       "source_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df",
-      "source_path": "W-Websites/Studio/website/tools/literature-review.json",
+      "source_path": "Studio/lab/tools/literature-review.json",
       "local_sources": [],
       "architecture": "Perceiver IO over curated biological knowledge, gene descriptions, control-cell summaries and training-set response evidence.",
       "objective": "Follow the author training and adaptation recipe with explicit dataset and context splits.",
@@ -44941,7 +44941,7 @@
         "transfer learning"
       ],
       "source_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df",
-      "source_path": "W-Websites/Studio/website/tools/literature-review.json",
+      "source_path": "Studio/lab/tools/literature-review.json",
       "local_sources": [],
       "architecture": "Asymmetric expression encoder–decoder with gene-scale representations.",
       "objective": "Expression pretraining followed by a documented frozen-probe or fine-tuning task.",
@@ -45020,7 +45020,7 @@
         "variant effect prediction"
       ],
       "source_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df",
-      "source_path": "W-Websites/Studio/website/tools/literature-review.json",
+      "source_path": "Studio/lab/tools/literature-review.json",
       "local_sources": [],
       "architecture": "Convolutional sequence processing with transformer-based long-range context.",
       "objective": "Supervised sequence-to-track pretraining; record task heads and organism/checkpoint.",
@@ -46786,7 +46786,7 @@
         "downstream EEG classification"
       ],
       "source_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df",
-      "source_path": "W-Websites/Studio/website/tools/literature-review.json",
+      "source_path": "Studio/lab/tools/literature-review.json",
       "local_sources": [],
       "architecture": "Masked autoencoder with versatile spatiotemporal positional encoding.",
       "objective": "Masked EEG pretraining followed by frozen probing or task-specific fine-tuning.",
@@ -46879,7 +46879,7 @@
         "cross-configuration adaptation"
       ],
       "source_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df",
-      "source_path": "W-Websites/Studio/website/tools/literature-review.json",
+      "source_path": "Studio/lab/tools/literature-review.json",
       "local_sources": [],
       "architecture": "BrainTokenizer and sensor encoder feeding a shared pretrained signal model.",
       "objective": "Self-supervised joint-modality pretraining and declared downstream adaptation.",
@@ -46960,7 +46960,7 @@
         "downstream EEG classification"
       ],
       "source_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df",
-      "source_path": "W-Websites/Studio/website/tools/literature-review.json",
+      "source_path": "Studio/lab/tools/literature-review.json",
       "local_sources": [],
       "architecture": "Parallel spatial/temporal attention with asymmetric conditional positional encoding.",
       "objective": "Patch-based masked EEG reconstruction followed by downstream tuning.",
@@ -47039,7 +47039,7 @@
         "EEG and language modeling"
       ],
       "source_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df",
-      "source_path": "W-Websites/Studio/website/tools/literature-review.json",
+      "source_path": "Studio/lab/tools/literature-review.json",
       "local_sources": [],
       "architecture": "Vector-quantized EEG tokenizer and autoregressive language backbone.",
       "objective": "Temporal-frequency token learning, autoregressive pretraining and multi-task instruction tuning.",
@@ -47132,7 +47132,7 @@
         "session adaptation"
       ],
       "source_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df",
-      "source_path": "W-Websites/Studio/website/tools/literature-review.json",
+      "source_path": "Studio/lab/tools/literature-review.json",
       "local_sources": [],
       "architecture": "Event tokenization and Perceiver-style latent cross-attention.",
       "objective": "Multi-session pretraining followed by session/readout adaptation.",
@@ -47225,7 +47225,7 @@
         "session adaptation"
       ],
       "source_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df",
-      "source_path": "W-Websites/Studio/website/tools/literature-review.json",
+      "source_path": "Studio/lab/tools/literature-review.json",
       "local_sources": [],
       "architecture": "Autoregressive transformer over neural and low-dimensional behavioral tokens.",
       "objective": "Joint neural/behavioral pretraining followed by controlled motor-task adaptation.",
@@ -47320,7 +47320,7 @@
         "transfer evaluation"
       ],
       "source_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df",
-      "source_path": "W-Websites/Studio/website/tools/literature-review.json",
+      "source_path": "Studio/lab/tools/literature-review.json",
       "local_sources": [],
       "architecture": "Transformer over multitaper spectrogram tokens with contrastive clinical alignment.",
       "objective": "Signal pretraining followed by report/EHR contrastive alignment and task evaluation.",
@@ -47399,7 +47399,7 @@
         "scaling and transfer evaluation"
       ],
       "source_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df",
-      "source_path": "W-Websites/Studio/website/tools/literature-review.json",
+      "source_path": "Studio/lab/tools/literature-review.json",
       "local_sources": [],
       "architecture": "LaBraM-style EEG encoder scaling study with protocol-dependent downstream adaptation.",
       "objective": "Scaled EEG pretraining; distinguish frozen probes, full fine-tuning and shared language-model readouts.",
@@ -47434,7 +47434,7 @@
       "local_id": "bsm-reference",
       "name": "Black–Scholes–Merton",
       "subject": "options",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "analytical",
       "entry_type": "method",
       "summary": "Analytical constant-volatility European spot-option reference. Delta/gamma and declared-unit Greeks are included.",
@@ -47469,7 +47469,7 @@
         "european_pricing"
       ],
       "source_sha256": "7bf0cd7a7b4119f1b80629e0765d0c04ee3a008729ea37c679a73cfcafad0dc8",
-      "source_path": "D-Finance/Options/model-registry/registry.json",
+      "source_path": "D-Finance/Econophysics-AI/Options/model-registry/registry.json",
       "local_sources": [
         "agentome/LQM/catalog.json",
         "agentome/LQM/ALGORITHMS.md",
@@ -47494,7 +47494,7 @@
       "local_id": "black76",
       "name": "Black 76 futures-option pricing",
       "subject": "options",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "analytical",
       "entry_type": "method",
       "summary": "Futures-option pricing needs a futures input, discounting and the correct contract multiplier.",
@@ -47529,7 +47529,7 @@
         "futures_options"
       ],
       "source_sha256": "af75f1084b91f0346a435891497c6edf019fd132a1104aed9818f2bd66bd17e7",
-      "source_path": "D-Finance/Options/model-registry/registry.json",
+      "source_path": "D-Finance/Econophysics-AI/Options/model-registry/registry.json",
       "local_sources": [
         "agentome/LQM/catalog.json",
         "agentome/LQM/ALGORITHMS.md"
@@ -47551,7 +47551,7 @@
       "local_id": "implied-vol",
       "name": "Implied-volatility inversion",
       "subject": "options",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "analytical",
       "entry_type": "method",
       "summary": "Root-find implied volatility only for eligible prices and a specified exercise/underlying model.",
@@ -47586,7 +47586,7 @@
         "european_pricing"
       ],
       "source_sha256": "69bfd72a8a55032e80449aeaa606db8d616f6a6cc95b9737a4c7de896d0fc945",
-      "source_path": "D-Finance/Options/model-registry/registry.json",
+      "source_path": "D-Finance/Econophysics-AI/Options/model-registry/registry.json",
       "local_sources": [
         "agentome/LQM/catalog.json",
         "agentome/LQM/ALGORITHMS.md"
@@ -47608,7 +47608,7 @@
       "local_id": "crr-european-100",
       "name": "Cox–Ross–Rubinstein tree",
       "subject": "options",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "trees",
       "entry_type": "method",
       "summary": "Recombining binomial spot-option pricer with continuous dividend yield.",
@@ -47643,7 +47643,7 @@
         "european_pricing"
       ],
       "source_sha256": "d883b2dceaf24d7261ec2f3d645b9590b9f0ec93491496be6a268efbf6d94fae",
-      "source_path": "D-Finance/Options/model-registry/registry.json",
+      "source_path": "D-Finance/Econophysics-AI/Options/model-registry/registry.json",
       "local_sources": [
         "agentome/LQM/catalog.json",
         "agentome/LQM/ALGORITHMS.md",
@@ -47668,7 +47668,7 @@
       "local_id": "mc-antithetic",
       "name": "Antithetic Monte Carlo",
       "subject": "options",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "simulation",
       "entry_type": "method",
       "summary": "4096 terminal GBM paths as 2048 antithetic pairs; reports paired-sample standard errors.",
@@ -47703,7 +47703,7 @@
         "european_pricing"
       ],
       "source_sha256": "f7feb9726e9874903a3920f03e69c6430496a5cd14f63006c8d6a9711aa47e8c",
-      "source_path": "D-Finance/Options/model-registry/registry.json",
+      "source_path": "D-Finance/Econophysics-AI/Options/model-registry/registry.json",
       "local_sources": [
         "agentome/LQM/catalog.json",
         "agentome/LQM/ALGORITHMS.md",
@@ -47728,7 +47728,7 @@
       "local_id": "lsm",
       "name": "Longstaff-Schwartz Monte Carlo",
       "subject": "options",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "simulation",
       "entry_type": "method",
       "summary": "Regression-based optimal-stopping approximation; separate training/exercise evaluation required.",
@@ -47763,7 +47763,7 @@
         "american_pricing"
       ],
       "source_sha256": "b4035a2b41f4587142f335abf2313ab4db703efcdbed2ae4c987c0cbd15f0671",
-      "source_path": "D-Finance/Options/model-registry/registry.json",
+      "source_path": "D-Finance/Econophysics-AI/Options/model-registry/registry.json",
       "local_sources": [
         "agentome/LQM/catalog.json",
         "agentome/LQM/ALGORITHMS.md"
@@ -47785,7 +47785,7 @@
       "local_id": "polynomial-surrogate",
       "name": "Polynomial regression surrogate",
       "subject": "options",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "surrogates",
       "entry_type": "method",
       "summary": "Train-only cubic normalized features approximate BSM reference prices; predictions are not clipped.",
@@ -47820,7 +47820,7 @@
         "european_pricing"
       ],
       "source_sha256": "85d448ed32a23f8f60fcbf6c75c848bf8827c25e194278a43d033ee17529d0d4",
-      "source_path": "D-Finance/Options/model-registry/registry.json",
+      "source_path": "D-Finance/Econophysics-AI/Options/model-registry/registry.json",
       "local_sources": [
         "agentome/LQM/catalog.json",
         "agentome/LQM/ALGORITHMS.md",
@@ -47845,7 +47845,7 @@
       "local_id": "rbf-surrogate",
       "name": "RBF kernel pricing surrogate",
       "subject": "options",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "surrogates",
       "entry_type": "method",
       "summary": "Fixed RBF kernel learns normalized BSM training prices; reports extrapolation and bound violations.",
@@ -47880,7 +47880,7 @@
         "european_pricing"
       ],
       "source_sha256": "bf42760a91200beb46640988a5d1ddf56de1b8edb7efeff9fff68e7d752eef5c",
-      "source_path": "D-Finance/Options/model-registry/registry.json",
+      "source_path": "D-Finance/Econophysics-AI/Options/model-registry/registry.json",
       "local_sources": [
         "agentome/LQM/catalog.json",
         "agentome/LQM/ALGORITHMS.md",
@@ -47905,7 +47905,7 @@
       "local_id": "neural-pricer",
       "name": "Neural-network pricing",
       "subject": "options",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "surrogates",
       "entry_type": "method",
       "summary": "Neural approximation of declared reference prices; no trained neural weights supplied.",
@@ -47940,7 +47940,7 @@
         "european_pricing"
       ],
       "source_sha256": "89aa2daca19e2186e49e690c6470961f0886536f1a51af7e044e4c1a518c2b19",
-      "source_path": "D-Finance/Options/model-registry/registry.json",
+      "source_path": "D-Finance/Econophysics-AI/Options/model-registry/registry.json",
       "local_sources": [
         "agentome/LQM/catalog.json",
         "agentome/LQM/ALGORITHMS.md"
@@ -47962,7 +47962,7 @@
       "local_id": "heston",
       "name": "Heston stochastic volatility",
       "subject": "options",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "volatility",
       "entry_type": "method",
       "summary": "Stochastic-variance pricing and calibration; no Heston adapter or surface calibration supplied.",
@@ -47997,7 +47997,7 @@
         "european_pricing"
       ],
       "source_sha256": "e2fd0e121de847a409a1b9ba3d4c59784b03fe721924561cccdcb3d9f866588a",
-      "source_path": "D-Finance/Options/model-registry/registry.json",
+      "source_path": "D-Finance/Econophysics-AI/Options/model-registry/registry.json",
       "local_sources": [
         "agentome/LQM/catalog.json",
         "agentome/LQM/ALGORITHMS.md"
@@ -48019,7 +48019,7 @@
       "local_id": "sabr",
       "name": "SABR smile approximation",
       "subject": "options",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "volatility",
       "entry_type": "method",
       "summary": "Volatility-smile parameterization with declared approximation domain and calibration.",
@@ -48054,7 +48054,7 @@
         "european_pricing"
       ],
       "source_sha256": "f1731dce338418287946497896ffbceecc0bdc7331d5e163bc1fd56cd61f040f",
-      "source_path": "D-Finance/Options/model-registry/registry.json",
+      "source_path": "D-Finance/Econophysics-AI/Options/model-registry/registry.json",
       "local_sources": [
         "agentome/LQM/catalog.json",
         "agentome/LQM/ALGORITHMS.md"
@@ -48076,7 +48076,7 @@
       "local_id": "dupire",
       "name": "Dupire local volatility",
       "subject": "options",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "volatility",
       "entry_type": "method",
       "summary": "Requires a smooth arbitrage-aware option surface and derivatives; no market surface provided.",
@@ -48111,7 +48111,7 @@
         "european_pricing"
       ],
       "source_sha256": "cd7156220db8bb911c4858464294d605aa0b9c80957f56a99eeb46aaa4f01836",
-      "source_path": "D-Finance/Options/model-registry/registry.json",
+      "source_path": "D-Finance/Econophysics-AI/Options/model-registry/registry.json",
       "local_sources": [
         "agentome/LQM/catalog.json",
         "agentome/LQM/ALGORITHMS.md"
@@ -48133,7 +48133,7 @@
       "local_id": "merton-jumps",
       "name": "Merton jump diffusion",
       "subject": "options",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "volatility",
       "entry_type": "method",
       "summary": "Jump-diffusion valuation with separately calibrated jump parameters.",
@@ -48168,7 +48168,7 @@
         "european_pricing"
       ],
       "source_sha256": "5888f0ee85e4c50f26a02558301445c34c87f7291cad58ac65de85b355feba30",
-      "source_path": "D-Finance/Options/model-registry/registry.json",
+      "source_path": "D-Finance/Econophysics-AI/Options/model-registry/registry.json",
       "local_sources": [
         "agentome/LQM/catalog.json",
         "agentome/LQM/ALGORITHMS.md"
@@ -48190,7 +48190,7 @@
       "local_id": "variance-gamma",
       "name": "Variance Gamma pricing",
       "subject": "options",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "volatility",
       "entry_type": "method",
       "summary": "Non-Gaussian return model requiring its own parameter and calibration assumptions.",
@@ -48225,7 +48225,7 @@
         "european_pricing"
       ],
       "source_sha256": "afd50cead0fc4344a4ffd5384348c26e6bcc4d3b4b0e97e97223faa9c5d06d14",
-      "source_path": "D-Finance/Options/model-registry/registry.json",
+      "source_path": "D-Finance/Econophysics-AI/Options/model-registry/registry.json",
       "local_sources": [
         "agentome/LQM/catalog.json",
         "agentome/LQM/ALGORITHMS.md"
@@ -48247,7 +48247,7 @@
       "local_id": "finite-difference",
       "name": "Finite-difference option PDE",
       "subject": "options",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "pde",
       "entry_type": "method",
       "summary": "Grid/boundary/obstacle discretization for early exercise; convergence checks required.",
@@ -48282,7 +48282,7 @@
         "american_pricing"
       ],
       "source_sha256": "9b8278ac51302fbcfa3ac1baae05a4ef14bc2407bd89aad0a17934bfde7ef0b6",
-      "source_path": "D-Finance/Options/model-registry/registry.json",
+      "source_path": "D-Finance/Econophysics-AI/Options/model-registry/registry.json",
       "local_sources": [
         "agentome/LQM/catalog.json",
         "agentome/LQM/ALGORITHMS.md"
@@ -48304,7 +48304,7 @@
       "local_id": "deep-bsde",
       "name": "Deep BSDE solver",
       "subject": "options",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "pde",
       "entry_type": "method",
       "summary": "Neural BSDE approximation needs a specified stochastic model and numerical convergence study.",
@@ -48339,7 +48339,7 @@
         "european_pricing"
       ],
       "source_sha256": "9ce97949fe7b27adadaac648d22f89fa498466ad706c8a7934024a700870e212",
-      "source_path": "D-Finance/Options/model-registry/registry.json",
+      "source_path": "D-Finance/Econophysics-AI/Options/model-registry/registry.json",
       "local_sources": [
         "agentome/LQM/catalog.json",
         "agentome/LQM/ALGORITHMS.md"
@@ -48361,7 +48361,7 @@
       "local_id": "deep-hedging",
       "name": "Deep Hedging",
       "subject": "options",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "simulation",
       "entry_type": "hedging_method",
       "summary": "Learned derivative-hedging policy under specified transaction costs and risk preferences.",
@@ -48404,7 +48404,7 @@
         "transaction-cost-aware derivative hedging"
       ],
       "source_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df",
-      "source_path": "W-Websites/Studio/website/tools/literature-review.json",
+      "source_path": "Studio/lab/tools/literature-review.json",
       "local_sources": [],
       "architecture": "Neural policies trained across a pathwise hedging objective.",
       "objective": "Optimize the chosen convex risk/loss objective on simulated or empirically specified training paths.",
@@ -48440,7 +48440,7 @@
       "local_id": "deep-optimal-stopping",
       "name": "Deep Optimal Stopping",
       "subject": "options",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "simulation",
       "entry_type": "stopping_method",
       "summary": "Neural stopping-policy method for simulated finite-exercise valuation problems.",
@@ -48484,7 +48484,7 @@
         "American-style option valuation"
       ],
       "source_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df",
-      "source_path": "W-Websites/Studio/website/tools/literature-review.json",
+      "source_path": "Studio/lab/tools/literature-review.json",
       "local_sources": [],
       "architecture": "Neural decision rules for optimal stopping over a finite time grid.",
       "objective": "Fit exercise/stopping decisions using training Monte Carlo samples.",
@@ -48520,7 +48520,7 @@
       "local_id": "equal-weight",
       "name": "Equal-weight allocation",
       "subject": "portfolio",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "references",
       "entry_type": "method",
       "summary": "One-sixth in each risky asset, rebalance every twenty days; pay entry and rebalance costs.",
@@ -48557,7 +48557,7 @@
         "crisis_regime"
       ],
       "source_sha256": "454ace6b3892c1e2c9366e44fcd0452617e6027a78e5ee2bf706faf8e7da82af",
-      "source_path": "D-Finance/Portfolio/model-registry/registry.json",
+      "source_path": "D-Finance/Econophysics-AI/Portfolio/model-registry/registry.json",
       "local_sources": [
         "agentome/LQM/catalog.json",
         "agentome/LQM/ALGORITHMS.md",
@@ -48582,7 +48582,7 @@
       "local_id": "inverse-volatility",
       "name": "Inverse volatility",
       "subject": "portfolio",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "covariance",
       "entry_type": "method",
       "summary": "Frozen training volatility allocation across six risky assets, with a forty-percent risky target cap.",
@@ -48619,7 +48619,7 @@
         "crisis_regime"
       ],
       "source_sha256": "bac69900ce8b91b541078de2e245c9c0c3f7d80cdab1175b49d00927613aabea",
-      "source_path": "D-Finance/Portfolio/model-registry/registry.json",
+      "source_path": "D-Finance/Econophysics-AI/Portfolio/model-registry/registry.json",
       "local_sources": [
         "agentome/LQM/catalog.json",
         "agentome/LQM/ALGORITHMS.md",
@@ -48644,7 +48644,7 @@
       "local_id": "ledoit-wolf",
       "name": "Ledoit–Wolf shrinkage",
       "subject": "portfolio",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "covariance",
       "entry_type": "method",
       "summary": "Analytical covariance shrinkage; local optimizer uses a stabilized sample covariance, not this estimator.",
@@ -48681,7 +48681,7 @@
         "crisis_regime"
       ],
       "source_sha256": "6552791893d1dd96d408410c9fd10af3065a3c795ac2ea827fcf8af62faba055",
-      "source_path": "D-Finance/Portfolio/model-registry/registry.json",
+      "source_path": "D-Finance/Econophysics-AI/Portfolio/model-registry/registry.json",
       "local_sources": [
         "agentome/LQM/catalog.json",
         "agentome/LQM/ALGORITHMS.md"
@@ -48703,7 +48703,7 @@
       "local_id": "minimum-variance",
       "name": "Minimum-variance optimization",
       "subject": "portfolio",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "optimization",
       "entry_type": "method",
       "summary": "Training sample covariance, long-only fully funded, forty-percent bound including cash in the optimizer.",
@@ -48740,7 +48740,7 @@
         "crisis_regime"
       ],
       "source_sha256": "a8d067237f20b374c6cc633a6f1b8011f24a7ece718cd83b449f31a25f8b3c43",
-      "source_path": "D-Finance/Portfolio/model-registry/registry.json",
+      "source_path": "D-Finance/Econophysics-AI/Portfolio/model-registry/registry.json",
       "local_sources": [
         "agentome/LQM/catalog.json",
         "agentome/LQM/ALGORITHMS.md",
@@ -48765,7 +48765,7 @@
       "local_id": "mean-variance",
       "name": "Mean–variance optimization",
       "subject": "portfolio",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "optimization",
       "entry_type": "method",
       "summary": "Frozen training means/covariance; annualized mean minus five times annualized variance.",
@@ -48802,7 +48802,7 @@
         "crisis_regime"
       ],
       "source_sha256": "17ae50667a68a21eb003ee673dcbbf4d66ef672bb15e9e45cd62e65a0d72112c",
-      "source_path": "D-Finance/Portfolio/model-registry/registry.json",
+      "source_path": "D-Finance/Econophysics-AI/Portfolio/model-registry/registry.json",
       "local_sources": [
         "agentome/LQM/catalog.json",
         "agentome/LQM/ALGORITHMS.md",
@@ -48827,7 +48827,7 @@
       "local_id": "maximum-diversification",
       "name": "Maximum diversification",
       "subject": "portfolio",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "optimization",
       "entry_type": "method",
       "summary": "Maximize a declared diversification ratio with solver and constraint checks.",
@@ -48864,7 +48864,7 @@
         "crisis_regime"
       ],
       "source_sha256": "10303a2e0edb2288e2d7797b914432c567fd4b418e0ef755db15be07338fb717",
-      "source_path": "D-Finance/Portfolio/model-registry/registry.json",
+      "source_path": "D-Finance/Econophysics-AI/Portfolio/model-registry/registry.json",
       "local_sources": [
         "agentome/LQM/catalog.json",
         "agentome/LQM/ALGORITHMS.md"
@@ -48886,7 +48886,7 @@
       "local_id": "robust-optimization",
       "name": "Robust mean–variance",
       "subject": "portfolio",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "optimization",
       "entry_type": "method",
       "summary": "Uncertainty sets must be specified and justified before solving.",
@@ -48923,7 +48923,7 @@
         "crisis_regime"
       ],
       "source_sha256": "db7dcaf4b6c882a2e3f74464fb8dc659c8f1568bd9da00504194df366c424e2f",
-      "source_path": "D-Finance/Portfolio/model-registry/registry.json",
+      "source_path": "D-Finance/Econophysics-AI/Portfolio/model-registry/registry.json",
       "local_sources": [
         "agentome/LQM/catalog.json",
         "agentome/LQM/ALGORITHMS.md"
@@ -48945,7 +48945,7 @@
       "local_id": "scenario-stochastic",
       "name": "Scenario-based stochastic allocation",
       "subject": "portfolio",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "optimization",
       "entry_type": "method",
       "summary": "Multi-stage scenario trees and non-anticipativity constraints.",
@@ -48982,7 +48982,7 @@
         "crisis_regime"
       ],
       "source_sha256": "d7b1cc6c1b0573d8a85617fb28540d58416f7198282e884fc1a818511409c396",
-      "source_path": "D-Finance/Portfolio/model-registry/registry.json",
+      "source_path": "D-Finance/Econophysics-AI/Portfolio/model-registry/registry.json",
       "local_sources": [
         "agentome/LQM/catalog.json",
         "agentome/LQM/ALGORITHMS.md"
@@ -49004,7 +49004,7 @@
       "local_id": "risk-parity",
       "name": "Equal risk contribution",
       "subject": "portfolio",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "risk",
       "entry_type": "method",
       "summary": "SLSQP equalizes training variance contributions among six risky assets; cash weight zero.",
@@ -49041,7 +49041,7 @@
         "crisis_regime"
       ],
       "source_sha256": "8a48a55e0a34fadd307423ae7292b8be5aee9422e40f4bcdf4a31b04168d9a45",
-      "source_path": "D-Finance/Portfolio/model-registry/registry.json",
+      "source_path": "D-Finance/Econophysics-AI/Portfolio/model-registry/registry.json",
       "local_sources": [
         "agentome/LQM/catalog.json",
         "agentome/LQM/ALGORITHMS.md",
@@ -49066,7 +49066,7 @@
       "local_id": "hrp",
       "name": "Hierarchical risk parity",
       "subject": "portfolio",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "risk",
       "entry_type": "method",
       "summary": "Hierarchical covariance clustering and recursive bisection.",
@@ -49116,7 +49116,7 @@
         "crisis_regime"
       ],
       "source_sha256": "bc42e16863581feae513ca3b91b28a3eddbbed48cce0dd12bf99808ffc89ed7e",
-      "source_path": "D-Finance/Portfolio/model-registry/registry.json",
+      "source_path": "D-Finance/Econophysics-AI/Portfolio/model-registry/registry.json",
       "local_sources": [
         "agentome/LQM/catalog.json",
         "agentome/LQM/ALGORITHMS.md"
@@ -49150,7 +49150,7 @@
       "local_id": "herc",
       "name": "Hierarchical equal risk contribution",
       "subject": "portfolio",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "risk",
       "entry_type": "method",
       "summary": "Hierarchical clustering with explicit risk budgets and cluster allocation.",
@@ -49187,7 +49187,7 @@
         "crisis_regime"
       ],
       "source_sha256": "9214e6f5c76420e747718e5542fd7dfa1424f0877effce55353e886325ac2609",
-      "source_path": "D-Finance/Portfolio/model-registry/registry.json",
+      "source_path": "D-Finance/Econophysics-AI/Portfolio/model-registry/registry.json",
       "local_sources": [
         "agentome/LQM/catalog.json",
         "agentome/LQM/ALGORITHMS.md"
@@ -49209,7 +49209,7 @@
       "local_id": "risk-budgeting",
       "name": "General risk budgets",
       "subject": "portfolio",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "risk",
       "entry_type": "method",
       "summary": "User-defined risk contribution budgets require an explicit risk measure.",
@@ -49246,7 +49246,7 @@
         "crisis_regime"
       ],
       "source_sha256": "eae2e6d382a813ddcfa8ad64b5661c044f845b0c0c77834a3cfae0bd26350caa",
-      "source_path": "D-Finance/Portfolio/model-registry/registry.json",
+      "source_path": "D-Finance/Econophysics-AI/Portfolio/model-registry/registry.json",
       "local_sources": [
         "agentome/LQM/catalog.json",
         "agentome/LQM/ALGORITHMS.md"
@@ -49268,7 +49268,7 @@
       "local_id": "cvar-minimization",
       "name": "Empirical CVaR minimization",
       "subject": "portfolio",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "tail-views",
       "entry_type": "method",
       "summary": "HiGHS solves the training historical 95% CVaR linear program under long-only forty-percent bounds.",
@@ -49305,7 +49305,7 @@
         "crisis_regime"
       ],
       "source_sha256": "56b9d5fa3ec13cb8eaeb8426d388b629a394f0d7404d188125da93c0a55fabf9",
-      "source_path": "D-Finance/Portfolio/model-registry/registry.json",
+      "source_path": "D-Finance/Econophysics-AI/Portfolio/model-registry/registry.json",
       "local_sources": [
         "agentome/LQM/catalog.json",
         "agentome/LQM/ALGORITHMS.md",
@@ -49330,7 +49330,7 @@
       "local_id": "black-litterman",
       "name": "Black–Litterman",
       "subject": "portfolio",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "tail-views",
       "entry_type": "method",
       "summary": "Requires equilibrium prior, market weights and investor views; no invented views.",
@@ -49367,7 +49367,7 @@
         "crisis_regime"
       ],
       "source_sha256": "e610fb2cbb5db1981a6fa32d19eb1272171ad0e53fc60eb4b9cbf7cce5e22146",
-      "source_path": "D-Finance/Portfolio/model-registry/registry.json",
+      "source_path": "D-Finance/Econophysics-AI/Portfolio/model-registry/registry.json",
       "local_sources": [
         "agentome/LQM/catalog.json",
         "agentome/LQM/ALGORITHMS.md"
@@ -49389,7 +49389,7 @@
       "local_id": "ridge-allocation",
       "name": "Ridge predictive allocation",
       "subject": "portfolio",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "supervised",
       "entry_type": "method",
       "summary": "Train-only trailing features predict next-day risky returns; fixed softmax mapping to capped weights.",
@@ -49426,7 +49426,7 @@
         "crisis_regime"
       ],
       "source_sha256": "f0b2c049689f756ac31e92a73afd8b44e4324f38bcebd9d790167c2842b8acdb",
-      "source_path": "D-Finance/Portfolio/model-registry/registry.json",
+      "source_path": "D-Finance/Econophysics-AI/Portfolio/model-registry/registry.json",
       "local_sources": [
         "agentome/LQM/catalog.json",
         "agentome/LQM/ALGORITHMS.md",
@@ -49451,7 +49451,7 @@
       "local_id": "random-forest",
       "name": "Random forest allocation",
       "subject": "portfolio",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "supervised",
       "entry_type": "method",
       "summary": "Forecast-to-weights policy requires train-only fitting and cost-aware evaluation.",
@@ -49488,7 +49488,7 @@
         "crisis_regime"
       ],
       "source_sha256": "67a62f5fd406f896011e098b2c299a6eacbc39b7ef8107cecf616262ebcddfc4",
-      "source_path": "D-Finance/Portfolio/model-registry/registry.json",
+      "source_path": "D-Finance/Econophysics-AI/Portfolio/model-registry/registry.json",
       "local_sources": [
         "agentome/LQM/catalog.json",
         "agentome/LQM/ALGORITHMS.md"
@@ -49510,7 +49510,7 @@
       "local_id": "xgboost",
       "name": "Boosted return allocation",
       "subject": "portfolio",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "supervised",
       "entry_type": "method",
       "summary": "Chronological boosting and a specified allocation layer.",
@@ -49547,7 +49547,7 @@
         "crisis_regime"
       ],
       "source_sha256": "ec8959a1b17ca0baec839570ee55ef4436ee651fed2d2f9b654b6086e6b7f6fe",
-      "source_path": "D-Finance/Portfolio/model-registry/registry.json",
+      "source_path": "D-Finance/Econophysics-AI/Portfolio/model-registry/registry.json",
       "local_sources": [
         "agentome/LQM/catalog.json",
         "agentome/LQM/ALGORITHMS.md"
@@ -49569,7 +49569,7 @@
       "local_id": "lstm",
       "name": "LSTM allocation",
       "subject": "portfolio",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "temporal",
       "entry_type": "method",
       "summary": "Temporal forecast/allocation with purged overlapping sequences.",
@@ -49606,7 +49606,7 @@
         "crisis_regime"
       ],
       "source_sha256": "eaad886a1bc759ab5e02343045bef47364a9ae7e7d4189c445eb7ee8ca5ea22c",
-      "source_path": "D-Finance/Portfolio/model-registry/registry.json",
+      "source_path": "D-Finance/Econophysics-AI/Portfolio/model-registry/registry.json",
       "local_sources": [
         "agentome/LQM/catalog.json",
         "agentome/LQM/ALGORITHMS.md"
@@ -49628,7 +49628,7 @@
       "local_id": "online-portfolio",
       "name": "Online universal portfolio",
       "subject": "portfolio",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "temporal",
       "entry_type": "method",
       "summary": "Sequential allocation with explicit cost and information timing.",
@@ -49665,7 +49665,7 @@
         "crisis_regime"
       ],
       "source_sha256": "7095bd5ece0fab5ee82dced9aca0f55d5ffa1c69baf2a58b6c939252abb38037",
-      "source_path": "D-Finance/Portfolio/model-registry/registry.json",
+      "source_path": "D-Finance/Econophysics-AI/Portfolio/model-registry/registry.json",
       "local_sources": [
         "agentome/LQM/catalog.json",
         "agentome/LQM/ALGORITHMS.md"
@@ -49687,7 +49687,7 @@
       "local_id": "mpc",
       "name": "Model predictive allocation",
       "subject": "portfolio",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "temporal",
       "entry_type": "method",
       "summary": "Multi-period scenario, cost and constraint model with receding-horizon controls.",
@@ -49724,7 +49724,7 @@
         "crisis_regime"
       ],
       "source_sha256": "3cd9040102b4981a6914fc03d1ac72740c620fa6927e890afb439034dff2d151",
-      "source_path": "D-Finance/Portfolio/model-registry/registry.json",
+      "source_path": "D-Finance/Econophysics-AI/Portfolio/model-registry/registry.json",
       "local_sources": [
         "agentome/LQM/catalog.json",
         "agentome/LQM/ALGORITHMS.md"
@@ -49746,7 +49746,7 @@
       "local_id": "ppo",
       "name": "Proximal policy optimization",
       "subject": "portfolio",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "rl",
       "entry_type": "method",
       "summary": "No PPO adapter or pretrained policy supplied; not interchangeable with local tabular Q.",
@@ -49783,7 +49783,7 @@
         "crisis_regime"
       ],
       "source_sha256": "101be714afa236790eaac138d4a4a03a55cfea5d12e02ca0598439de1f8e4b75",
-      "source_path": "D-Finance/Portfolio/model-registry/registry.json",
+      "source_path": "D-Finance/Econophysics-AI/Portfolio/model-registry/registry.json",
       "local_sources": [
         "agentome/LQM/catalog.json",
         "agentome/LQM/ALGORITHMS.md"
@@ -49805,7 +49805,7 @@
       "local_id": "sac",
       "name": "Soft actor–critic",
       "subject": "portfolio",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "rl",
       "entry_type": "method",
       "summary": "Continuous-action stochastic policy needs cost-aware constrained allocation and independent evaluation.",
@@ -49842,7 +49842,7 @@
         "crisis_regime"
       ],
       "source_sha256": "4e13382b35c38fad958d71318ecc82445644b30daca71fdaf744cc36ef8bae60",
-      "source_path": "D-Finance/Portfolio/model-registry/registry.json",
+      "source_path": "D-Finance/Econophysics-AI/Portfolio/model-registry/registry.json",
       "local_sources": [
         "agentome/LQM/catalog.json",
         "agentome/LQM/ALGORITHMS.md"
@@ -49864,7 +49864,7 @@
       "local_id": "ddpg",
       "name": "DDPG allocation",
       "subject": "portfolio",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "rl",
       "entry_type": "method",
       "summary": "Deterministic actor–critic; execution constraints and seed stability need dedicated testing.",
@@ -49901,7 +49901,7 @@
         "crisis_regime"
       ],
       "source_sha256": "36f076a18c7eaa400eeddb9267ca948522cb5cacc218951df362c8febd096d10",
-      "source_path": "D-Finance/Portfolio/model-registry/registry.json",
+      "source_path": "D-Finance/Econophysics-AI/Portfolio/model-registry/registry.json",
       "local_sources": [
         "agentome/LQM/catalog.json",
         "agentome/LQM/ALGORITHMS.md"
@@ -49923,7 +49923,7 @@
       "local_id": "td3",
       "name": "TD3 allocation",
       "subject": "portfolio",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "rl",
       "entry_type": "method",
       "summary": "Twin-critic policy; no installed policy or trained weights.",
@@ -49960,7 +49960,7 @@
         "crisis_regime"
       ],
       "source_sha256": "1653d8658dbb3f897c800138b31b87d852b74c3ad18a08c68442e09f5182fd3f",
-      "source_path": "D-Finance/Portfolio/model-registry/registry.json",
+      "source_path": "D-Finance/Econophysics-AI/Portfolio/model-registry/registry.json",
       "local_sources": [
         "agentome/LQM/catalog.json",
         "agentome/LQM/ALGORITHMS.md"
@@ -49982,7 +49982,7 @@
       "local_id": "distributional-rl",
       "name": "Distributional risk-aware RL",
       "subject": "portfolio",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "rl",
       "entry_type": "method",
       "summary": "Distributional return estimates require calibration and tail-risk objectives.",
@@ -50019,7 +50019,7 @@
         "crisis_regime"
       ],
       "source_sha256": "0d012632a5ace59f1a369687f65409373748f3942621abe2fcd327b206bfce2a",
-      "source_path": "D-Finance/Portfolio/model-registry/registry.json",
+      "source_path": "D-Finance/Econophysics-AI/Portfolio/model-registry/registry.json",
       "local_sources": [
         "agentome/LQM/catalog.json",
         "agentome/LQM/ALGORITHMS.md"
@@ -50041,7 +50041,7 @@
       "local_id": "sector-ar1",
       "name": "Autoregressive forecasting",
       "subject": "market",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "references",
       "entry_type": "method",
       "summary": "Multivariate one-lag sector regression with ridge regularization; not a separately estimated scalar AR per sector.",
@@ -50105,7 +50105,7 @@
       "local_id": "random-forest",
       "name": "Random forest regression",
       "subject": "market",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "supervised",
       "entry_type": "method",
       "summary": "Chronological supervised sector return model with train-only feature selection.",
@@ -50166,7 +50166,7 @@
       "local_id": "xgboost",
       "name": "Gradient-boosted trees",
       "subject": "market",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "supervised",
       "entry_type": "method",
       "summary": "Boosted trees need fixed temporal tuning and regime stress tests.",
@@ -50227,7 +50227,7 @@
       "local_id": "gaussian-process",
       "name": "Gaussian process regression",
       "subject": "market",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "supervised",
       "entry_type": "method",
       "summary": "Kernel posterior uncertainty requires specified likelihood and calibration.",
@@ -50288,7 +50288,7 @@
       "local_id": "lstm",
       "name": "Long short-term memory",
       "subject": "market",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "deep",
       "entry_type": "method",
       "summary": "Sequence models need window-purge and honest future-time validation.",
@@ -50349,7 +50349,7 @@
       "local_id": "tft",
       "name": "Temporal Fusion Transformer",
       "subject": "market",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "deep",
       "entry_type": "method",
       "summary": "Multi-horizon forecast architecture; no pretrained market model supplied.",
@@ -50410,7 +50410,7 @@
       "local_id": "gnn",
       "name": "Graph neural network",
       "subject": "market",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "deep",
       "entry_type": "method",
       "summary": "Requires a justified graph and graph/temporal leakage controls.",
@@ -50471,7 +50471,7 @@
       "local_id": "var",
       "name": "Vector autoregression",
       "subject": "market",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "macro",
       "entry_type": "method",
       "summary": "Full VAR lag selection and stability diagnostics; no dedicated VAR adapter.",
@@ -50532,7 +50532,7 @@
       "local_id": "svar",
       "name": "Structural VAR",
       "subject": "market",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "macro",
       "entry_type": "method",
       "summary": "Identification restrictions are required before interpreting shocks as real causal effects.",
@@ -50593,7 +50593,7 @@
       "local_id": "bayesian-var",
       "name": "Bayesian VAR",
       "subject": "market",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "macro",
       "entry_type": "method",
       "summary": "Prior-shrunk multivariate macro forecasting requires explicit priors and posterior checks.",
@@ -50654,7 +50654,7 @@
       "local_id": "dsge",
       "name": "DSGE model",
       "subject": "market",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "macro",
       "entry_type": "method",
       "summary": "Equilibrium structural macro framework; the local reduced-form twin is not DSGE.",
@@ -50715,7 +50715,7 @@
       "local_id": "hank",
       "name": "Heterogeneous-agent New Keynesian model",
       "subject": "market",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "macro",
       "entry_type": "method",
       "summary": "Distributional households and monetary transmission require separate equilibrium solution.",
@@ -50776,7 +50776,7 @@
       "local_id": "dynamic-factor",
       "name": "Dynamic factor model",
       "subject": "market",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "latent",
       "entry_type": "method",
       "summary": "Latent common macro/sector drivers; synthetic generator factors are not estimated latent-factor discovery.",
@@ -50837,7 +50837,7 @@
       "local_id": "kalman",
       "name": "Kalman state-space filtering",
       "subject": "market",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "latent",
       "entry_type": "method",
       "summary": "Sequential latent state estimation with specified measurement equations and release timing.",
@@ -50898,7 +50898,7 @@
       "local_id": "hmm-regimes",
       "name": "Hidden Markov regimes",
       "subject": "market",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "latent",
       "entry_type": "method",
       "summary": "Separate real-time filtering from hindsight smoothing.",
@@ -50959,7 +50959,7 @@
       "local_id": "input-output",
       "name": "Input-output sector network",
       "subject": "market",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "networks",
       "entry_type": "method",
       "summary": "Supply-chain accounting and propagation require calibrated inter-industry flows.",
@@ -51020,7 +51020,7 @@
       "local_id": "network-contagion",
       "name": "Financial network contagion",
       "subject": "market",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "networks",
       "entry_type": "method",
       "summary": "Balance-sheet exposures and default propagation are not in the reduced-form price-impact generator.",
@@ -51081,7 +51081,7 @@
       "local_id": "hawkes",
       "name": "Hawkes event intensity",
       "subject": "market",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "networks",
       "entry_type": "method",
       "summary": "Self-exciting event model requires transaction/event timestamps absent from daily synthetic returns.",
@@ -51142,7 +51142,7 @@
       "local_id": "causal-discovery",
       "name": "Time-series causal discovery",
       "subject": "market",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "networks",
       "entry_type": "method",
       "summary": "Observational identification assumptions and confounding checks are separate from synthetic paired interventions.",
@@ -51203,7 +51203,7 @@
       "local_id": "chronos-2",
       "name": "Chronos-2",
       "subject": "market",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "deep",
       "entry_type": "pretrained_forecaster",
       "summary": "Multivariate foundation forecaster considered as a candidate for market-state research.",
@@ -51273,7 +51273,7 @@
         "covariate-conditioned forecasting"
       ],
       "source_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df",
-      "source_path": "W-Websites/Studio/website/tools/literature-review.json",
+      "source_path": "Studio/lab/tools/literature-review.json",
       "local_sources": [],
       "architecture": "Encoder-only time-series transformer with grouped attention across related series and covariates.",
       "objective": "Use a frozen checkpoint or separately documented adaptation; fit local transforms on training history only.",
@@ -51312,7 +51312,7 @@
       "local_id": "timesfm-3",
       "name": "TimesFM-3",
       "subject": "market",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "deep",
       "entry_type": "pretrained_forecaster",
       "summary": "Multivariate foundation forecaster considered as a candidate for market-state research.",
@@ -51368,7 +51368,7 @@
         "multivariate time-series forecasting"
       ],
       "source_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df",
-      "source_path": "W-Websites/Studio/website/tools/literature-review.json",
+      "source_path": "Studio/lab/tools/literature-review.json",
       "local_sources": [],
       "architecture": "Time-series transformer with temporal and cross-variate attention.",
       "objective": "Use a frozen checkpoint or separately documented adaptation; fit local transforms on training history only.",
@@ -51407,7 +51407,7 @@
       "local_id": "ema-cross",
       "name": "Moving-average crossover",
       "subject": "futures",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "trend",
       "entry_type": "method",
       "summary": "Fixed causal fast/slow EMA direction, with next-bar execution.",
@@ -51469,7 +51469,7 @@
       "local_id": "momentum",
       "name": "Time-series momentum",
       "subject": "futures",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "trend",
       "entry_type": "method",
       "summary": "Sign of trailing eight-bar log price movement; fixed horizon.",
@@ -51531,7 +51531,7 @@
       "local_id": "macd",
       "name": "MACD strategy",
       "subject": "futures",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "trend",
       "entry_type": "method",
       "summary": "Trend/momentum recipe requiring declared indicator settings, execution and cost tests.",
@@ -51590,7 +51590,7 @@
       "local_id": "adx-trend",
       "name": "ADX trend filter",
       "subject": "futures",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "trend",
       "entry_type": "method",
       "summary": "Directional-strength filter; no local executable adapter is supplied.",
@@ -51649,7 +51649,7 @@
       "local_id": "rsi-reversion",
       "name": "Relative strength index",
       "subject": "futures",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "reversion",
       "entry_type": "method",
       "summary": "Fixed rolling-mean gain/loss oscillator; local variant, not Wilder smoothing parity.",
@@ -51711,7 +51711,7 @@
       "local_id": "bollinger-reversion",
       "name": "Bollinger bands",
       "subject": "futures",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "reversion",
       "entry_type": "method",
       "summary": "Causal close deviation from a trailing mean, with fixed 1.5-standard-deviation entries.",
@@ -51773,7 +51773,7 @@
       "local_id": "stochastic",
       "name": "Stochastic oscillator",
       "subject": "futures",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "reversion",
       "entry_type": "method",
       "summary": "Range-position oscillator whose thresholds and execution must be fixed before testing.",
@@ -51832,7 +51832,7 @@
       "local_id": "vwap-reversion",
       "name": "Session VWAP reversion",
       "subject": "futures",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "reversion",
       "entry_type": "method",
       "summary": "Volume-weighted intraday reference; session boundaries and look-ahead must be specified.",
@@ -51891,7 +51891,7 @@
       "local_id": "donchian-breakout",
       "name": "Donchian channel breakout",
       "subject": "futures",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "trend",
       "entry_type": "method",
       "summary": "Compare close with the previous twenty highs/lows, excluding the current bar.",
@@ -51953,7 +51953,7 @@
       "local_id": "atr-trend",
       "name": "ATR-filtered trend",
       "subject": "futures",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "volatility",
       "entry_type": "method",
       "summary": "Gate EMA direction using a training-only median ATR threshold.",
@@ -52015,7 +52015,7 @@
       "local_id": "garch",
       "name": "GARCH",
       "subject": "futures",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "volatility",
       "entry_type": "method",
       "summary": "Conditional volatility model; a volatility forecast is not itself a profitable direction strategy.",
@@ -52074,7 +52074,7 @@
       "local_id": "ridge-return",
       "name": "Ridge regression",
       "subject": "futures",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "supervised",
       "entry_type": "method",
       "summary": "Train-only scaled causal features predict next open-to-close return; fixed position threshold.",
@@ -52136,7 +52136,7 @@
       "local_id": "logistic-direction",
       "name": "Logistic regression",
       "subject": "futures",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "supervised",
       "entry_type": "method",
       "summary": "Train-only binary next-bar direction model; fixed 0.55/0.45 entry bands.",
@@ -52198,7 +52198,7 @@
       "local_id": "random-forest",
       "name": "Random forest",
       "subject": "futures",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "supervised",
       "entry_type": "method",
       "summary": "Tree ensemble on causal features, with chronological training/validation.",
@@ -52257,7 +52257,7 @@
       "local_id": "xgboost",
       "name": "XGBoost",
       "subject": "futures",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "supervised",
       "entry_type": "method",
       "summary": "Boosted trees; time-aware tuning and cost-aware test evaluation required.",
@@ -52316,7 +52316,7 @@
       "local_id": "svm",
       "name": "Support vector machine",
       "subject": "futures",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "supervised",
       "entry_type": "method",
       "summary": "Margin classifier on training-normalized trailing features.",
@@ -52375,7 +52375,7 @@
       "local_id": "lstm",
       "name": "LSTM forecast",
       "subject": "futures",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "temporal",
       "entry_type": "method",
       "summary": "Recurrent forecast model; overlapping-window leakage and validation policy must be addressed.",
@@ -52434,7 +52434,7 @@
       "local_id": "tft",
       "name": "Temporal Fusion Transformer",
       "subject": "futures",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "temporal",
       "entry_type": "method",
       "summary": "Temporal attention forecasting architecture; no trained weights provided.",
@@ -52493,7 +52493,7 @@
       "local_id": "arima",
       "name": "ARIMA",
       "subject": "futures",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "temporal",
       "entry_type": "method",
       "summary": "Autoregressive differenced moving-average baseline fitted to a declared time window.",
@@ -52552,7 +52552,7 @@
       "local_id": "hidden-markov",
       "name": "Hidden Markov regimes",
       "subject": "futures",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "policies",
       "entry_type": "method",
       "summary": "Latent regime model; real-time filtering must be separated from hindsight smoothing.",
@@ -52611,7 +52611,7 @@
       "local_id": "ppo",
       "name": "Proximal policy optimization",
       "subject": "futures",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "policies",
       "entry_type": "method",
       "summary": "Policy optimization requires a credible execution environment and independent evaluation.",
@@ -52670,7 +52670,7 @@
       "local_id": "chronos-2",
       "name": "Chronos-2",
       "subject": "futures",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "temporal",
       "entry_type": "pretrained_forecaster",
       "summary": "Multivariate foundation forecaster considered as a candidate for futures forecasting research.",
@@ -52740,7 +52740,7 @@
         "covariate-conditioned forecasting"
       ],
       "source_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df",
-      "source_path": "W-Websites/Studio/website/tools/literature-review.json",
+      "source_path": "Studio/lab/tools/literature-review.json",
       "local_sources": [],
       "architecture": "Encoder-only time-series transformer with grouped attention across related series and covariates.",
       "objective": "Use a frozen checkpoint or separately documented adaptation; fit local transforms on training history only.",
@@ -52779,7 +52779,7 @@
       "local_id": "timesfm-3",
       "name": "TimesFM-3",
       "subject": "futures",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "family": "temporal",
       "entry_type": "pretrained_forecaster",
       "summary": "Multivariate foundation forecaster considered as a candidate for futures forecasting research.",
@@ -52835,7 +52835,7 @@
         "multivariate time-series forecasting"
       ],
       "source_sha256": "d4db251258b39846c5db95431d47af1ff91ccf937083add53782f2f0740723df",
-      "source_path": "W-Websites/Studio/website/tools/literature-review.json",
+      "source_path": "Studio/lab/tools/literature-review.json",
       "local_sources": [],
       "architecture": "Time-series transformer with temporal and cross-variate attention.",
       "objective": "Use a frozen checkpoint or separately documented adaptation; fit local transforms on training history only.",
@@ -59751,7 +59751,7 @@
     {
       "id": "options::reference",
       "subject": "options",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "name": "Anchor the pricing contract",
       "question": "Do numerical prices converge to a compatible analytical reference?",
       "scope": "Spot, strike, maturity in years, decimal rates/yield/volatility and European exercise.",
@@ -59814,7 +59814,7 @@
     {
       "id": "options::surrogate",
       "subject": "options",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "name": "A fast surrogate with a domain",
       "question": "Where does approximation error grow beyond training support?",
       "scope": "Training-only reference prices and declared moneyness, maturity and volatility ranges.",
@@ -59865,7 +59865,7 @@
     {
       "id": "options::exercise",
       "subject": "options",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "name": "Early exercise changes the target",
       "question": "Does an American approximation agree across resolution and exercise regimes?",
       "scope": "Exercise calendar, payoff, dividend conventions and independent numerical reference.",
@@ -59916,7 +59916,7 @@
     {
       "id": "options::surface",
       "subject": "options",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "name": "Calibrate a consistent surface",
       "question": "Can prices fit observed quotes without violating static consistency?",
       "scope": "Dated bid/ask quotes, forwards, discount curve and compatible strike/expiry conventions.",
@@ -59991,7 +59991,7 @@
     {
       "id": "options::learned-stopping-hedging",
       "subject": "options",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "name": "Learned exercise and hedge policies",
       "question": "What value and hedge-risk estimates survive independent simulation?",
       "scope": "Specified payoff, exercise dates, simulator and transaction costs.",
@@ -60048,7 +60048,7 @@
     {
       "id": "portfolio::controls",
       "subject": "portfolio",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "name": "Make the control investable",
       "question": "Do active decisions improve on controls under common accounting?",
       "scope": "Total-return proxies, initial holdings/cash, rebalance dates and fee units.",
@@ -60087,7 +60087,7 @@
     {
       "id": "portfolio::covariance",
       "subject": "portfolio",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "name": "Covariance is an estimated input",
       "question": "How sensitive is allocation to the risk estimator?",
       "scope": "Training-only aligned returns, sample length and annualization convention.",
@@ -60162,7 +60162,7 @@
     {
       "id": "portfolio::budgets",
       "subject": "portfolio",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "name": "Explain the risk budget",
       "question": "Do component contributions match the intended allocation?",
       "scope": "A declared covariance/risk measure, budgets and feasible-set constraints.",
@@ -60225,7 +60225,7 @@
     {
       "id": "portfolio::turnover",
       "subject": "portfolio",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "name": "Optimize the decision after costs",
       "question": "How much does turnover control change feasible allocations?",
       "scope": "Current holdings, forecast/risk inputs, trade costs and hard bounds.",
@@ -60288,7 +60288,7 @@
     {
       "id": "portfolio::tail",
       "subject": "portfolio",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "name": "Tail loss and liabilities",
       "question": "What changes when the objective includes scenarios or liabilities?",
       "scope": "Loss scenarios, confidence level, liability dates and funding/discount conventions.",
@@ -60339,7 +60339,7 @@
     {
       "id": "portfolio::policy",
       "subject": "portfolio",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "name": "Sequential policy evidence",
       "question": "Is the proposed policy supported by observed actions and costs?",
       "scope": "Causal state histories, logged actions, transition and cost assumptions.",
@@ -60390,7 +60390,7 @@
     {
       "id": "market::forecast",
       "subject": "market",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "name": "Beat the simplest forecast first",
       "question": "What incremental information improves next-day sector prediction?",
       "scope": "Causal sector/macro inputs and next-day simple-return targets.",
@@ -60429,7 +60429,7 @@
     {
       "id": "market::vintage",
       "subject": "market",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "name": "Use the data that actually existed",
       "question": "How do revisions and release timing affect a historical nowcast?",
       "scope": "Vintage datasets, release timestamps, mixed frequencies and observation availability.",
@@ -60480,7 +60480,7 @@
     {
       "id": "market::exchange",
       "subject": "market",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "name": "From additive contributions to an exchange",
       "question": "What extra machinery is needed for order-driven agent research?",
       "scope": "Message events, agent inventories, funding, venue rules and latency assumptions.",
@@ -60519,7 +60519,7 @@
     {
       "id": "market::identify",
       "subject": "market",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "name": "Forecast versus structural explanation",
       "question": "Which assumptions identify the shock of interest?",
       "scope": "Information timing, explicit structural restrictions and observables consistent with the hypothesis.",
@@ -60606,7 +60606,7 @@
     {
       "id": "market::calibrate",
       "subject": "market",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "name": "Fit the mechanism, reserve the evidence",
       "question": "Can several parameter settings explain the same observed moments?",
       "scope": "Calibration targets, parameter priors, repeated simulations and reserved validation moments/regimes.",
@@ -60657,7 +60657,7 @@
     {
       "id": "market::foundation-forecasts",
       "subject": "market",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "name": "Pretrained forecaster evaluation",
       "question": "Do current foundation forecasters beat simple controls on the held-out financial task?",
       "scope": "As-of data and rolling-origin forecasting; no live execution.",
@@ -60714,7 +60714,7 @@
     {
       "id": "futures::causal-signal",
       "subject": "futures",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "name": "Does the signal survive execution?",
       "question": "Does a causal trend recipe improve on flat and long-only after identical costs?",
       "scope": "Timestamped OHLC, session boundaries, contract multiplier and executed-side cost units.",
@@ -60777,7 +60777,7 @@
     {
       "id": "futures::volatility",
       "subject": "futures",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "name": "Forecast uncertainty before direction",
       "question": "Does a conditional volatility model improve risk calibration across regimes?",
       "scope": "Past-only returns with declared percent/decimal convention and forecast horizon.",
@@ -60828,7 +60828,7 @@
     {
       "id": "futures::execution",
       "subject": "futures",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "name": "A policy with an accounting contract",
       "question": "Can a learned execution policy reduce shortfall within position and time constraints?",
       "scope": "State/action definitions, participation limits, inventory, latency and a calibrated fill simulator.",
@@ -60867,7 +60867,7 @@
     {
       "id": "futures::selection",
       "subject": "futures",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "name": "Selection without hindsight",
       "question": "How stable is a selected recipe under validation and regime changes?",
       "scope": "Chronological train/validation/test boundaries and a complete record of tried settings.",
@@ -60930,7 +60930,7 @@
     {
       "id": "futures::foundation-forecasts",
       "subject": "futures",
-      "pillar": "quantum-finance",
+      "pillar": "econophysics-ai",
       "name": "Pretrained forecaster evaluation",
       "question": "Do current foundation forecasters beat simple controls on the held-out financial task?",
       "scope": "As-of data and rolling-origin forecasting; no live execution.",
